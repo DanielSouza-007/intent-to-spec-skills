@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Cannot work without an account on the notes service. The MCP server's code is not in these files.",
+      "why": "The second sentence does not finish \"It cannot ...\". It is a separate fact squeezed into the Cannot line, so it is unclear whether it is meant as a limitation of the plugin or a note about what the reviewer could inspect."
+    },
+    {
+      "line": "- The digest depends on the activity feed that the hook fills (`skills/weekly-digest/SKILL.md`).",
+      "why": "This sits under 'Where the docs fall short' but does not say what the docs get wrong. It could mean the README omits this dependency, or that the digest breaks without the hook. The intended shortcoming has to be guessed."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- `skills/action-items/scripts/sync.js` posts the list and your API key to `api.teamnotes.example`. It ignores errors and the response, so a failed sync may go unnoticed.",
+      "why": "sync.js does ignore the response (no callback), but it has no `req.on(\"error\")` handler. A network error would raise an unhandled error event and crash the script rather than being silently ignored. Only `hooks/log_activity.js` swallows errors with an empty handler."
+    }
+  ]
+}

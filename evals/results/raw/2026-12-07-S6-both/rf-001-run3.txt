@@ -1,0 +1,36 @@
+**Summary:** Not ready. The refund window contradicts itself (P2, P6), and approval (P3), return timing (P3, P4) and the defect decision (P4) are undefined.
+
+1. **P2, P6** (high): Is the refund request window 30 days or 14 days after delivery?
+2. **P3** (high): Who or what approves or declines a request, and on what criteria?
+3. **P3, P4** (high): Must the item be received and inspected before the refund is issued, and how does the customer return it?
+4. **P4** (high): Who decides whether an item is defective, and based on what evidence?
+5. **P4** (medium): What counts as "reasonable condition", including for defective items, and what happens to a return that fails this test?
+6. **P4** (medium): Does "price" include original shipping, tax and discounts, and who pays for return shipping?
+
+**Checked**
+- Contradictions between paragraphs
+- Actors and steps in the refund process
+- Eligibility, conditions and refund amounts
+- Undefined terms and testability
+- Payment and notification rules
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance.
+- Existing store, payment or email systems.
+- Lower-ranked gaps left out by the six-question limit, such as how to measure "simple and fast" (P5), unavailable payment methods (P7) and notice of declined requests (P8).
+
+{"verdict": "not_ready",
+"summary": "Not ready. The refund window contradicts itself (P2, P6), and approval (P3), return timing (P3, P4) and the defect decision (P4) are undefined.",
+"checked": ["Contradictions between paragraphs", "Actors and steps in the refund process", "Eligibility, conditions and refund amounts", "Undefined terms and testability", "Payment and notification rules"],
+"not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or consumer-protection compliance.", "Existing store, payment or email systems.", "Lower-ranked gaps left out by the six-question limit, such as how to measure \"simple and fast\" (P5), unavailable payment methods (P7) and notice of declined requests (P8)."],
+"flags": [
+{"anchor": "P2, P6", "type": "contradiction", "severity": "high", "question": "Is the refund request window 30 days or 14 days after delivery?"},
+{"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"},
+{"anchor": "P3, P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the item be received and inspected before the refund is issued, and how does the customer return it?"},
+{"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and based on what evidence?"},
+{"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What counts as \"reasonable condition\", including for defective items, and what happens to a return that fails this test?"},
+{"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Does \"price\" include original shipping, tax and discounts, and who pays for return shipping?"}
+]}

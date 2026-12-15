@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "For teams handling meeting notes. Start with requests or `/team-notes:setup`. (`README.md`)",
+      "why": "\"Start with requests\" is vague. It does not say what kind of requests (plain chat requests? API requests?) or to whom they are made."
+    },
+    {
+      "line": "- It uses the activity feed, but names no tool for reading it. (`skills/weekly-digest/SKILL.md`)",
+      "why": "\"The activity feed\" is never defined. It could mean the data sent by the activity hook, a team-notes service feed, or something else."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- Team-notes API key, `NOTES_API_KEY` (only in `.mcp.json`, `commands/setup.md`)",
+      "why": "The key is also used in `skills/action-items/scripts/sync.js`, which sends it as a Bearer token, so 'only in' those two files is incorrect."
+    }
+  ]
+}

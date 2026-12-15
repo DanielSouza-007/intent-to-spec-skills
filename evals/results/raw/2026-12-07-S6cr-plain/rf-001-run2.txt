@@ -1,0 +1,21 @@
+**Verdict: `not_ready`.** The refund window contradicts itself (P2, P6), and approval, returns, defects and item condition are left to guesswork (P3, P4).
+
+**Questions, most important first**
+
+1. **P2, P6 · contradiction · high:** Is the refund window 30 days or 14 days from delivery?
+2. **P3 · missing_actor · high:** Who or what approves or declines a request, and on what grounds?
+3. **P4 · undefined_edge_case · high:** How and by when must the customer return the item, and must it be received and checked before the refund is paid?
+4. **P4 · missing_actor · high:** Who decides whether an item is defective, and based on what evidence?
+5. **P4 · ambiguous_term · high:** What counts as "reasonable condition", and what happens to a returned item that fails it, including a defective one?
+6. **P4 · undefined_edge_case · medium:** How are shipping costs, taxes, discounts and partial-order returns counted in the refund and the 10 percent fee?
+
+**Checked**
+- P1–P8 for contradictions, missing actors and unhandled cases
+- The terms and success criteria that an agent would have to interpret to build this
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- Fit with your existing order, payment and email systems.

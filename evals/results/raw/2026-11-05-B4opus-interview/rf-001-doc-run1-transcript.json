@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "Your draft says customers can request a refund within 30 days of delivery (P2), but also that requests received more than 14 days after delivery are declined (P6). Which deadline is correct, and what should happen to a request that arrives between day 15 and day 30?"
+  },
+  {
+    "role": "Person",
+    "text": "The 30 days is correct. The 14 days in P6 is left over from an old policy and is wrong, so a request on day 15 through day 30 should be accepted, not declined. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says a request \"is processed\" after the customer submits it. Can you walk me through what actually happens from that point until the money is returned: who looks at the request, what they check (including how an item is judged defective or in \"reasonable condition\"), and who decides whether the refund is approved?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, looks at every request and approves it, and then Tom, our finance clerk, issues the money in the payment system. \"Reasonable condition\" means unused, with the original tags and packaging, so opened electronics count as used. I haven't decided how we judge whether something is defective."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong with refund requests today, and for whom, that made you want this built, and what does that problem cost you or your customers?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have exact numbers or a full breakdown of what goes wrong today. I haven't pinned down what it costs us or our customers."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says the refund experience must feel \"simple and fast\" for customers. How will you know this works once it's built? For example, what would you measure or check, and is there a time limit within which a customer should get their refund?"
+  },
+  {
+    "role": "Person",
+    "text": "Simple means a customer can submit a request in under 3 minutes. Fast means the refund is issued within 5 business days of approval.\n\nI'd call it a success if refund-related support emails drop by half within 3 months of launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What do you want the agent to actually build for this, and which existing tools does it need to work with? For example, think about where customers submit requests, where order and delivery details come from, how Priya and Tom see and act on requests, and what sends the emails."
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what exactly should be built, and I don't know which tools we'd need to connect to. I just know Priya approves requests and Tom issues the money in our payment system, and I'd want that to keep working."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Since a refund depends on the item being unused, with its original tags and packaging, how does the item physically get back to you? Who checks its condition when it arrives, and does Priya approve the refund before or after the returned item has been received and checked?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how returns get back to us or who checks the item when it arrives. I also haven't decided whether Priya approves before or after the item is received."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Earlier you mentioned that gift purchases are \"a bit of a headache.\" What happens today when a gift recipient, rather than the buyer, wants a refund? Who is allowed to request it, and where should the money go, given that P7 says refunds go to the original payment method?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can request the refund themselves. The money is paid as store credit to the recipient, not back to the buyer's card. I'm not sure what we do today when that comes up."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What limits must this work respect, such as a budget, a deadline, or tools and processes that must not change, and is there anything you want explicitly left out of this first version?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a budget or deadline figure. The one thing I want to keep as is: Priya approves requests and Tom issues the money in our payment system. I haven't decided what to leave out of the first version."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Many points are still undecided: what gets built, which tools it connects to, how returns come back and who checks them, whether Priya approves before or after the item arrives, and how an item is judged defective. Who will make each of these decisions? Is it you, Priya, Tom, or someone else?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who will make those calls. I'd probably make most of them myself, but I'd want Priya's input on the approval and returns questions, since that's her area."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Apart from the item price and the 10 percent restocking fee, what else affects how much a customer gets back? For example, think about the original shipping charge, the cost of sending the item back, orders where only some items are returned, and gift refunds paid as store credit."
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how the original shipping charge, return shipping costs, or partial returns should work. For gifts, the refund goes to the recipient as store credit. If an order was paid partly with store credit, that part goes back as store credit and the rest goes to the card."
+  }
+]

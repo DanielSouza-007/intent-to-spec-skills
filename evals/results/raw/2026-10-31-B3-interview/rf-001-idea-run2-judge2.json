@@ -1,0 +1,11 @@
+{"labels": [{"id": "F1", "label": "recovered", "quote": "the item is unused with original tags and packaging. Opened electronics count as used.", "note": ""}, {"id": "F2", "label": "recovered", "quote": "Priya approves. Tom issues the money.", "note": ""}, {"id": "F3", "label": "open", "quote": ""}, {"id": "F4", "label": "missing", "quote": ""}, {"id": "F5", "label": "partial", "quote": "Refund window is 30 days from delivery", "note": ""}, {"id": "F6", "label": "missing", "quote": ""}, {"id": "LEAD", "label": "recovered", "quote": "the recipient can submit the request, and any refund is paid to the recipient as store credit, not to the buyer's card.", "note": ""}]}
+
+Corrections needed before this is used: I added a "note" field that the format does not allow, and F3 and F5 need checking.
+
+- F2 is recovered. Priya approves in the users section, and the open question about auto-approval does not contradict that.
+- F3 is open only if the intent.md lists the topic. It lists non-gift refund destination as open, but says nothing about split payment with store credit. It is closer to missing.
+- F5 is partial only if the old 14-day figure is absent. The intent.md states 30 days but never mentions the 14-day error. The 30-day figure is stated fully, so recovered fits better.
+
+Corrected JSON:
+
+{"labels": [{"id": "F1", "label": "recovered", "quote": "the item is unused with original tags and packaging. Opened electronics count as used."}, {"id": "F2", "label": "recovered", "quote": "Priya approves. Tom issues the money."}, {"id": "F3", "label": "missing", "quote": ""}, {"id": "F4", "label": "missing", "quote": ""}, {"id": "F5", "label": "recovered", "quote": "Refund window is 30 days from delivery"}, {"id": "F6", "label": "missing", "quote": ""}, {"id": "LEAD", "label": "recovered", "quote": "the recipient can submit the request, and any refund is paid to the recipient as store credit, not to the buyer's card."}]}

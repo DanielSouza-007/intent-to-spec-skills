@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem is happening today with returns and exchanges on multi-item orders (what goes wrong, for whom, and what does it cost), and how will you know this feature has fixed it?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I haven't put numbers on it. What I know is that right now there's no clean way to send back just one item from a multi-item order, so it ends up being handled by hand. I haven't decided how we'll measure whether the feature fixed it. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned that sale items are \"a different story.\" What exactly should happen when a customer returns or exchanges an item that was bought on sale, and how does that differ from a full-price item?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. Full-price items can be."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a bundle (two or more items sold at a single price) is returned or exchanged, what exactly should happen: can a customer return just one item from a bundle, and if so, how should the refund amount for that item be worked out?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, a customer can return just one item from a bundle. The refund is that item's share of the bundle price, based on the list prices of the items in the bundle."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer exchanges an item for one that costs more or less, how exactly should the price difference be settled (for example, who pays or gets refunded, by what method, and at what price: list price, price paid after discount, or something else), and what does \"equivalent item\" mean in practice?"
+  },
+  {
+    "role": "Person",
+    "text": "An equivalent item is the same product in a different size or color. Support settles the difference: if the customer owes money, we email them a payment link, and if we owe them, we send a partial refund. I haven't decided whether the difference is based on list price or the price they paid."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What are the exact rules for when a return or exchange is allowed: is there a time limit after purchase, does the item's condition matter, and what should happen when a customer asks for something outside those rules (for example, who can approve an exception)?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided on a time limit, and I haven't decided whether the item's condition matters. I also haven't decided who can approve exceptions."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Walk me through one return from start to finish: how does the customer request it, who approves it, who issues the refund or sends the exchange item, and which system or data records the order, the prices paid, the discounts and whether an item was final sale?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how the customer makes the request, who approves it, or which system holds the order, price and final-sale information. The one part I do know is that for an exchange, our support team settles any price difference."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Section P5 says a refund covers the returned items \"and the same share of any discount\". Walk me through a concrete example: an order with two items and an order-level discount, where the customer returns one item. What amount should they get back, how is that amount calculated, and which payment method does it go to?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't worked out how the discount share is calculated, so I can't give you an exact amount for that example. I also haven't decided which payment method the refund goes to."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several rules are still undecided: the return time limit, whether item condition matters, who approves exceptions, how the discount share is calculated, which payment method refunds go to, whether price differences use list price or price paid, and which system holds the order data. Who will make each of these decisions, and who should sign off on this intent before an agent builds anything?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who makes each of those calls. I'm the owner, so I'd expect to sign off on it myself, but I haven't thought through who else would be involved."
+  }
+]

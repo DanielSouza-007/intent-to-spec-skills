@@ -1,0 +1,49 @@
+**Verdict: `ready_with_questions`.** There are no high-severity gaps, but an agent would have to guess on the points below.
+
+**Questions, most important first**
+
+1. **P1** (untestable criterion, medium): What makes a request "complete on the first try", given that P2 requires all four fields and P3 blocks failed submissions, and what counts as the first try?
+2. **P3** (missing actor, medium): Who may request a refund for an order, and must the email address match the one on the order?
+3. **P7** (undefined edge case, medium): What should happen when a request is submitted for an item that already has a refund record, including one that was declined?
+4. **P6** (undefined edge case, medium): Is the customer told when a record is set to Approved or Declined, and if so, how and with what content, such as the decline note?
+5. **P6** (ambiguous term, medium): Is the screen or tool where support agents pick up and decide records part of this build, or does it already exist?
+6. **P2** (undefined edge case, low): When the reason is "other", must the customer give a written explanation?
+
+**Checked:** purpose and success measure, fields and validation, submission, ownership and handoff, multi-item requests, and consistency between P1–P8.
+
+**Not checked:**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, delivery and support systems.
+- Legal, privacy, security and accessibility obligations beyond what the document states.
+
+```json
+{
+  "verdict": "ready_with_questions",
+  "summary": "Ready with questions: there are no high-severity flags. The open points concern the success measure, who may submit, repeat requests and what happens around the support decision.",
+  "checked": [
+    "Purpose and success measure (P1, P8)",
+    "Fields and validation (P2, P3)",
+    "Submission (P4)",
+    "Ownership and handoff (P5, P6)",
+    "Multi-item requests (P7)",
+    "Consistency between P1 and P8"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Existing order, delivery and support systems.",
+    "Legal, privacy, security and accessibility obligations beyond what the document states."
+  ],
+  "flags": [
+    {"anchor": "P1", "type": "untestable_criterion", "severity": "medium", "question": "What makes a request \"complete on the first try\", given that P2 requires all four fields and P3 blocks failed submissions, and what counts as the first try?"},
+    {"anchor": "P3", "type": "missing_actor", "severity": "medium", "question": "Who may request a refund for an order, and must the email address match the one on the order?"},
+    {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request is submitted for an item that already has a refund record, including one that was declined?"},
+    {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "Is the customer told when a record is set to Approved or Declined, and if so, how and with what content, such as the decline note?"},
+    {"anchor": "P6", "type": "ambiguous_term", "severity": "medium", "question": "Is the screen or tool where support agents pick up and decide records part of this build, or does it already exist?"},
+    {"anchor": "P2", "type": "undefined_edge_case", "severity": "low", "question": "When the reason is \"other\", must the customer give a written explanation?"}
+  ]
+}
+```

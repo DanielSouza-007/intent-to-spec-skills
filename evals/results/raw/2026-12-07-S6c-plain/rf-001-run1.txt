@@ -1,0 +1,20 @@
+**not_ready:** P2 and P6 contradict each other on the refund window, and P3 and P4 leave the approval decision, return step and defect determination open.
+
+1. **P2, P6 (high):** Is the refund window 30 days or 14 days after delivery, and if both apply, to which cases?
+2. **P3 (high):** Who or what approves or declines a request, and on what criteria?
+3. **P4 (high):** How does the customer return an item, and must it be received and inspected before the refund is issued?
+4. **P4 (high):** Who decides whether an item is defective, and on what evidence?
+5. **P4 (medium):** What counts as "reasonable condition", and what happens to the refund and the item if it fails that test?
+6. **P4 (medium):** Does "price" include original shipping, tax and discounts, and who pays for return shipping?
+
+**Checked**
+- Whether this is a requirements document (it is).
+- P1 to P8 for contradictions, missing actors, undefined terms and edge cases, hidden assumptions and testability.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection, payment or privacy rules.
+- Consistency with any existing store, order or payment systems, or with documents not included here.
+- Lesser gaps left off the six-item list, such as how to measure "simple and fast" (P5) and whether declined customers get an email (P8).

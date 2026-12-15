@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What should happen when a customer returns one item from a bundle?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer can return just that one item. They get back that item's share of the bundle price, worked out from the list prices of the items in the bundle. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. What is different about them?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale cannot be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P4, what makes an item an \"equivalent item\" that a customer can exchange for?"
+  },
+  {
+    "role": "Person",
+    "text": "An equivalent item is the same product in a different size or color."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 lets a customer return any single item, and P5 says refunds are issued per order. What does \"issued per order\" mean when a customer returns items from the same order at different times?"
+  },
+  {
+    "role": "Person",
+    "text": "\"Per order\" just means the refund shows up on that order's page. It doesn't mean the whole order has to be returned. Each item is refunded on its own, so returning items at different times is fine."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P7, what does it mean in practice for a customer to be treated \"fairly\" in an exchange?"
+  },
+  {
+    "role": "Person",
+    "text": "Fair means the customer never pays more in total than they would by returning the item and placing a new order."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 starts the two business days when \"the return being approved.\" Who approves a return?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided who approves returns. Support handles the exchange price differences, but I have not said who signs off on the return itself."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today, and for whom, when a Northwind Goods order with more than one item needs a partial refund or an exchange?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not written that down, so I can't tell you what goes wrong today or for whom. I don't have an answer for that yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once partial refunds and exchanges are live, how will you tell that they are working the way you intended?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how I will measure that. I have no success numbers or targets written down yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P5, how is \"the same share of any discount\" worked out for the items a customer returns?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how the discount share is worked out. I only know that a returned bundle item gets its share of the bundle price based on list prices."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P8 says each order can have one exchange. What should happen when a customer asks for a second exchange on the same order?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what happens on a second exchange. I only wrote that each order can have one."
+  }
+]

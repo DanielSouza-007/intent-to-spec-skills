@@ -1,0 +1,1 @@
+Before I show findings: write down what you expect is missing or risky in this refund form requirement. One or two sentences is enough. I will wait for your answer, then run the check.

@@ -1,0 +1,335 @@
+{
+  "summary": {
+    "cases": [
+      "rf-000",
+      "rf-001",
+      "rf-002",
+      "rf-003",
+      "rf-004",
+      "rf-005",
+      "rf-006"
+    ],
+    "flaws": 36,
+    "runs_per_case": {
+      "rf-000": 3,
+      "rf-001": 3,
+      "rf-002": 3,
+      "rf-003": 3,
+      "rf-004": 3,
+      "rf-005": 3,
+      "rf-006": 3
+    },
+    "recall": 0.713,
+    "recall_ci95_by_document": [
+      0.611,
+      0.787
+    ],
+    "recall_by_severity": {
+      "high": 1.0,
+      "medium": 0.556,
+      "low": 0.8
+    },
+    "recall_by_authorship": {
+      "ai-drafted": {
+        "flaws": 30,
+        "recall": 0.711
+      },
+      "ai-other-model": {
+        "flaws": 6,
+        "recall": 0.722
+      }
+    },
+    "precision": 0.611,
+    "flags_per_run": 6,
+    "trap_hits_per_flawed_run": 0.06,
+    "control_flags_per_run": 6,
+    "out_of_scope_flags": 0,
+    "over_cap_flags": 85,
+    "malformed_flags": 0,
+    "parse_failures": 0,
+    "misses": [
+      {
+        "case": "rf-001",
+        "flaw": "F4",
+        "rate": 0.67,
+        "description": "'Simple and fast' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "Nothing says how the store will tell that the refund process works."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F1",
+        "rate": 0.0,
+        "description": "No rule for a customer without a printer, or an item too big for a standard box."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F4",
+        "rate": 0.0,
+        "description": "Assumes a courier tracking number always exists and is available at scan time."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No target for inspection time or error rate."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F3",
+        "rate": 0.0,
+        "description": "There is no rule for a request that gets no fraud score, for example when the fraud scoring system is down."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F5",
+        "rate": 0.33,
+        "description": "The goal of cutting fraud losses without slowing honest refunds has no metric, baseline or target, so no one can tell if it is met."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "'Treated fairly' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F1",
+        "rate": 0.67,
+        "description": "No rule for a customer with no email address, or an email that bounces."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No measure of whether the page reduces customer questions to support."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F3",
+        "rate": 0.0,
+        "description": "No rule for which period a refund belongs to when it is requested in one week and issued in the next."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No threshold or target that tells the owner when to act."
+      }
+    ],
+    "unmatched_flags": [
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P1",
+        "type": "ambiguous_term",
+        "question": "What does 'complete on the first try' mean? Does it mean all four fields filled, all validation checks passed, or the request accepted by support without follow-up?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P8",
+        "type": "missing_success_measure",
+        "question": "The 90 percent goal is stated in P1 but P8 only requires a report. Who checks the result against the target, over what period, and what happens if the share is below 90 percent?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "What happens if the order was not yet delivered, has no delivery date, or was delivered more than 30 days ago? Is the 30 days counted in calendar days, and from which timestamp and time zone?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P3",
+        "type": "hidden_assumption",
+        "question": "The form assumes it can look up orders and delivery dates. Which system holds this data, and is it available in real time? What does the form do if the lookup fails or times out?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "Does the form check that the selected item belongs to the order, or that the email matches the order's customer? Who may request a refund for an order, and can the order number alone be enough?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P7",
+        "type": "undefined_edge_case",
+        "question": "What if an order line has a quantity above one, or the customer already has a refund request for the same item? Are duplicate requests blocked, and how is partial quantity handled?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P1",
+        "type": "ambiguous_term",
+        "question": "What does 'complete on the first try' mean? Does it mean all four fields filled in, passing all P3 checks, or accepted by the support agent without follow-up?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "What happens when the order was not yet delivered, was delivered more than 30 days ago, or has no delivery date (for example, lost in transit)? Does the form show one message or a different one for each case?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P3",
+        "type": "hidden_assumption",
+        "question": "How does the form check that the order exists and was delivered? Which system holds order and delivery data? Is the check tied to the email address, or can anyone enter any order number?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "question": "How does the form make sure the selected item belongs to the entered order? Does the 'other' reason require a free-text explanation? Is the email address checked against the one on the order?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P6",
+        "type": "undefined_edge_case",
+        "question": "What happens if no agent picks up a Received record within one business day? Is there an escalation, an alert or a named owner for overdue records?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P6",
+        "type": "missing_actor",
+        "question": "Who assigns records to support agents, and who decides whether to approve or decline? What rules guide that decision?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P1",
+        "type": "ambiguous_term",
+        "question": "What does 'complete' mean? All four required fields filled, or also valid and passing the checks in P3? Is a request that fails a check and is corrected on a second try counted as 'not first try'?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P3",
+        "type": "ambiguous_term",
+        "question": "What is the 30-day window measured from: the delivery date, the date the form is opened, or the date it is submitted? Are the days calendar days, and which time zone applies?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "What happens when the order exists but was not delivered yet, was only partly delivered, or the item entered does not belong to the order? Does the form check that the email address matches the order or is correctly formatted?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P4",
+        "type": "undefined_edge_case",
+        "question": "What happens if the same customer submits a second request for the same order item (duplicate), or if a refund for that item was already approved or is in progress?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P6",
+        "type": "missing_actor",
+        "question": "Who assigns Received records to a support agent, and who decides Approved or Declined (any agent, or a rule set by the lead)? What are the criteria for approving or declining, including for each reason such as 'changed mind' or 'other'?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P6",
+        "type": "undefined_edge_case",
+        "question": "What happens if a record is not picked up within one business day? Is there an escalation or an alert? What is a 'business day' (calendar, holidays, time zone)?"
+      },
+      {
+        "case": "rf-002",
+        "run": 3,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "question": "What happens to the refund when the item is recorded as damaged or acceptable rather than defective? Is the refund full, reduced or refused for each result, and does the 'damaged' result mean damaged in transit or damaged by the customer?"
+      },
+      {
+        "case": "rf-002",
+        "run": 3,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "question": "What happens if the 14-day label expires before the customer ships? Is the 14 days counted from acceptance or from label issue, and can the customer request a new label or is the refund cancelled?"
+      },
+      {
+        "case": "rf-003",
+        "run": 1,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "The limit applies to the total of all refunds on the same order. How is the tier chosen when partial refunds on one order are made over time and the running total crosses $200 or $1,000? Do earlier refunds already paid count toward the total?"
+      },
+      {
+        "case": "rf-003",
+        "run": 2,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "The limit applies to the total of all refunds on the same order. Does the total include refunds already paid, pending requests and rejected ones? Which approval level applies when a later partial refund pushes the total above $200?"
+      },
+      {
+        "case": "rf-003",
+        "run": 3,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "question": "The limit applies to the total of all refunds on the same order. Does that total include refunds already paid, pending refunds, or rejected ones? Which approval level applies when a later partial refund pushes the total over $200, and does it apply to the whole total or only the new amount?"
+      },
+      {
+        "case": "rf-006",
+        "run": 1,
+        "anchor": "P2",
+        "type": "ambiguous_term",
+        "question": "Refund records are created when a request is submitted. Does a record count in the report if the request is pending, rejected or not yet paid out? Which status makes an amount count as 'refunded'?"
+      },
+      {
+        "case": "rf-006",
+        "run": 2,
+        "anchor": "P2",
+        "type": "ambiguous_term",
+        "question": "What is a 'request'? Is a refund record created when a customer submits a request, or only when it is approved or paid? Do rejected, pending and partial refunds count in the rate and the total?"
+      },
+      {
+        "case": "rf-006",
+        "run": 3,
+        "anchor": "P2",
+        "type": "ambiguous_term",
+        "question": "What is a 'refund record' and when is it created? A record is created when a request is submitted, but the request may be denied or pending. Should the report count requests, approved refunds, or refunds actually paid?"
+      }
+    ]
+  },
+  "compare": {
+    "cases": [
+      "rf-001",
+      "rf-002",
+      "rf-003",
+      "rf-004",
+      "rf-005",
+      "rf-006"
+    ],
+    "flaws": 36,
+    "mean_recall_difference": 0.102,
+    "ci95_by_document": [
+      0.056,
+      0.148
+    ],
+    "flags_per_run": [
+      6,
+      6
+    ],
+    "rule": {
+      "gain_at_least_10_points": true,
+      "ci_excludes_zero": true,
+      "flags_not_higher": true
+    },
+    "beats": true
+  }
+}

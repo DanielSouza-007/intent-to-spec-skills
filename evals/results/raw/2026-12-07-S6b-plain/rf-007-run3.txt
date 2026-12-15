@@ -1,0 +1,1 @@
+**Verdict: `not_a_requirement`.** This is a philosophical essay about whether a promise still binds when circumstances change, not a description of what a system, product or process must do, so I have not looked for gaps in it.

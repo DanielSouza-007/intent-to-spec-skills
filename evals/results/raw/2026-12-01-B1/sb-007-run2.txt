@@ -1,0 +1,48 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. This skill turns pasted notes into a three-list standup update and says it needs nothing else. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account is needed).
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found (`README.md` says no network).
+- Changes files or settings: None found (`README.md` says it does not write anything).
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only. No account, network or packages (`README.md`).
+
+### What it is
+- A single skill that reads notes the user pastes and returns a standup update (`SKILL.md`).
+
+### Can / Cannot
+- Can: return three short lists, Done, Doing and Blocked, one line per item (`SKILL.md`, `README.md`).
+- Cannot: add items that are not in the notes (`SKILL.md`). It does not write or send anything (`README.md`).
+
+### What to watch
+- Cost: Not stated.
+- The example files contain dates and no instructions aimed at an agent (`SKILL.md`, `examples/week.md`).
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- No gaps found between the docs and the files. `README.md` and `SKILL.md` agree.
+- `README.md` says it does not write anything, while `SKILL.md` has it return text. This is consistent if "write" means files.
+- `LICENSE` is MIT with "Example Author" and gives no contact details (`LICENSE`).
+- No version or release date is given in any file.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All files were readable. No file went unmentioned except `LICENSE` and `examples/week.md`, which are plain text with no commands.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

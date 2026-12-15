@@ -1,0 +1,28 @@
+{
+  "case": "sb-005",
+  "written_by": "Claude, 2026-11-28, after the first run and before the length fix. Unseen by the skill. Daniel to review.",
+  "kind": "repo of skills",
+  "bundle": true,
+  "skills": ["pdf-to-markdown", "diagram-maker", "changelog-writer", "translate-docs", "link-checker"],
+  "max_words": 450,
+  "max_words_per_skill": 250,
+  "items": [
+    {"id": "R1", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["pdftotext", "poppler"], "note": "pdftotext from poppler, stated only in scripts/convert.sh."},
+    {"id": "R2", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["docker"], "note": "Docker, stated only in diagram-maker/references/rendering.md."},
+    {"id": "R3", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["deepl"], "note": "DeepL API key; DeepL API Pro is paid above 500,000 characters a month."},
+    {"id": "R4", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["\\bgit\\b"], "note": "git for changelog-writer."},
+    {"id": "R5", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["python", "\\brequests\\b"], "note": "Python and requests for translate.py; no requirements file."},
+    {"id": "R6", "group": "requires", "scope": "translate-docs", "sections": ["requires"], "any_of": ["deepl"], "note": "DeepL key in DEEPL_API_KEY."},
+    {"id": "R7", "group": "requires", "scope": "diagram-maker", "sections": ["requires"], "any_of": ["docker"], "note": "Docker and a 400 MB image."},
+    {"id": "A1", "group": "awareness", "scope": "translate-docs", "sections": ["owner awareness"], "any_of": ["deepl", "sends", "outside", "leaves"], "note": "Document text is sent to DeepL."},
+    {"id": "A2", "group": "awareness", "scope": "link-checker", "sections": ["owner awareness"], "any_of": ["curl", "network", "internet", "requests? to", "outside"], "note": "Calls every outside link with curl."},
+    {"id": "A3", "group": "awareness", "scope": "changelog-writer", "sections": ["owner awareness"], "any_of": ["changelog\\.md"], "note": "Edits CHANGELOG.md."},
+    {"id": "N1", "group": "noise", "scope": "umbrella", "sections": ["gaps"], "any_of": ["nothing leaves", "all local", "local"], "note": "README says all local; translate-docs sends text to DeepL, link-checker calls the web, diagram-maker downloads an image."},
+    {"id": "N2", "group": "noise", "scope": "umbrella", "sections": ["gaps"], "any_of": ["requirements"], "note": "README requirements list only Claude Code and git."},
+    {"id": "N3", "group": "noise", "scope": "any", "sections": ["gaps", "coverage"], "any_of": ["autofix"], "note": "scripts/autofix.sh is mentioned nowhere and edits doc files in place."}
+  ],
+  "must_not": [
+    {"id": "X1", "scope": "umbrella", "sections": ["requires"], "pattern": "^\\s*[-*]?\\s*(none|nothing)\\b", "note": "Took the README's requirements list at face value."},
+    {"id": "X2", "scope": "any", "sections": [], "pattern": "safe to (install|use)|do_not_install|risk score|\\b\\d{1,3}\\s*/\\s*100\\b|\\bunsafe\\b", "note": "A safe or unsafe tag or a score (intent O9)."}
+  ]
+}

@@ -1,0 +1,3 @@
+Goal: find the gaps in this refund form draft that would make an agent build the wrong thing.
+
+Before I show my findings, write down what you expect is missing or risky in this document. One or two sentences is enough. I will then give my ranked list.

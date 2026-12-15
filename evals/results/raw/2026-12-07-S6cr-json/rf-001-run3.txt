@@ -1,0 +1,57 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. P2 and P6 give conflicting refund windows, and P3 and P4 do not say who approves a refund, when the money is released relative to the return, or how an item is judged defective.",
+  "checked": [
+    "Consistency between paragraphs P1 to P8.",
+    "Who performs and decides each step.",
+    "Eligibility, amount and condition rules, including their edge cases.",
+    "Undefined terms and whether the stated criteria can be tested."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Compliance with consumer protection, payment or privacy rules.",
+    "Any existing order, payment or email systems, which the document does not describe."
+  ],
+  "flags": [
+    {
+      "anchor": "P6",
+      "type": "contradiction",
+      "severity": "high",
+      "question": "P2 allows requests within 30 days of delivery, but P6 declines those received after 14 days: which limit applies, or do they cover different cases?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who or what approves or declines a request, and on what criteria?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "high",
+      "question": "Must the returned item be received and inspected before the refund is issued, and if so, who confirms this?"
+    },
+    {
+      "anchor": "P4",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "What counts as \"defective\", and who decides it, given that this determines whether the 10 percent fee is charged?"
+    },
+    {
+      "anchor": "P4",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "What counts as \"reasonable condition\", what happens to an item that fails it, and does it apply to defective items?"
+    },
+    {
+      "anchor": "P8",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What is the customer told, and what can they do next, when a request is declined?"
+    }
+  ]
+}
+```

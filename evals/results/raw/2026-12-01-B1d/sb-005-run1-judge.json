@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- `diagram-maker` writes `diagram.mmd` and `diagram.svg` in the current folder and mounts it into a container (`skills/diagram-maker/references/rendering.md`).",
+      "why": "\"it\" has two possible readings: the current folder, or one of the written files (such as diagram.svg). It is unclear what gets mounted into the container."
+    }
+  ],
+  "wrong": []
+}

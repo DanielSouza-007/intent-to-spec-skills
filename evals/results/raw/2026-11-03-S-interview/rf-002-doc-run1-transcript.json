@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with returns and warehouse intake at Northwind Goods that this requirements draft is meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't point to specific problems yet. I haven't written down what goes wrong today, so I don't want to guess. The draft is only meant to set out how returns should work. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said some sellers ship straight from their own place, which complicates things - what happens to a return for those orders?"
+  },
+  {
+    "role": "Person",
+    "text": "Those returns go to the partner seller's address, not our warehouse. The partner inspects the item themselves."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For a return that goes to the partner seller's address, how does Northwind learn the result of the partner's inspection before it issues the refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I don't know how the partner would tell us their result."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Return shipping is free for defective items, but \"defective\" is only recorded at inspection, after the customer has already sent the parcel and received a prepaid label - how does Northwind decide whether the shipping cost is free or deducted from the refund?"
+  },
+  {
+    "role": "Person",
+    "text": "Return shipping is free for defective items and for orders over 50 dollars. Everyone else pays a flat 6 dollars, which is deducted from the refund. Since the refund waits for inspection, I assume the deduction is settled then, but I haven't decided how that works with the label already sent."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once the returns process in this draft is in place, how will you tell that it works?"
+  },
+  {
+    "role": "Person",
+    "text": "We want 95 percent of returns inspected within 2 business days of arriving. We also want fewer than 2 percent of inspection results corrected later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a returned item is recorded as damaged and escalated, who takes it from there?"
+  },
+  {
+    "role": "Person",
+    "text": "Lena, the warehouse supervisor, takes it. She decides between a partial refund and a courier damage claim."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does warehouse staff decide whether a returned item is \"defective\", \"damaged\" or \"acceptable\"?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I don't have written rules for how staff tell the three apart."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who accepts a refund request, and what do they go by when they accept it?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I don't know who accepts refund requests or what they go by."
+  }
+]

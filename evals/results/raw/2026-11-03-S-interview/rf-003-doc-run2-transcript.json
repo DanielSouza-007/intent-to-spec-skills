@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends a request to the fraud analyst at a fraud score of \"70 or higher\", and P10 says \"above 80\"; what is the rule for which fraud scores go to the fraud analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "The rule is 70 or higher. The 80 in P10 is a typo. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen to a refund request from a person who orders a lot and sends most of it back?"
+  },
+  {
+    "role": "Person",
+    "text": "If a customer returns more than 50 percent of their orders over 90 days, the request goes to the fraud analyst. That applies even if their fraud score is low."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P7, what makes a customer a \"new customer\"?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is one whose first order was less than 60 days ago."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that the new rules have cut refund fraud losses without slowing down refunds for honest customers?"
+  },
+  {
+    "role": "Person",
+    "text": "We want to cut refund fraud losses by 30 percent within 6 months. At the same time, 90 percent of honest refunds should be approved within 2 business days. I have not decided how we will measure either one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who gives the second approval on a refund above $1,000, after the manager's review?"
+  },
+  {
+    "role": "Person",
+    "text": "Maria, our finance director, gives the second approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How is \"more than 50 percent of their orders over 90 days\" calculated?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how to calculate that. I only know the rule is more than 50 percent returned over 90 days."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "case": "rf-002",
+  "role": "dev",
+  "authorship": "ai-drafted",
+  "note": "Flaw list approved by Daniel 2026-10-28. Document text drafted by Claude.",
+  "flaws": [
+    {"id": "F1", "anchors": ["P3", "DOC"], "types": ["undefined_edge_case", "hidden_assumption"], "severity": "medium",
+     "description": "No rule for a customer without a printer, or an item too big for a standard box."},
+    {"id": "F2", "anchors": ["P4", "P7", "DOC"], "types": ["contradiction"], "severity": "high",
+     "description": "P4 says the customer pays return shipping. P7 says it is free for defective items and orders over 50 dollars."},
+    {"id": "F3", "anchors": ["P5"], "types": ["ambiguous_term"], "severity": "medium",
+     "description": "'Promptly' is not defined."},
+    {"id": "F4", "anchors": ["P6"], "types": ["hidden_assumption"], "severity": "medium",
+     "description": "Assumes a courier tracking number always exists and is available at scan time."},
+    {"id": "F5", "anchors": ["P6", "DOC"], "types": ["missing_actor"], "severity": "high",
+     "description": "Damaged returns are 'escalated' to no one."},
+    {"id": "F6", "anchors": ["DOC", "P1"], "types": ["missing_success_measure"], "severity": "medium",
+     "description": "No target for inspection time or error rate."}
+  ],
+  "clean_traps": ["P2"]
+}

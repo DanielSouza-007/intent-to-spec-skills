@@ -1,0 +1,22 @@
+**Summary:** Not ready. P1 does not define the "complete on the first try" goal, and P3 does not say whether the person submitting must be linked to the order.
+
+1. **P1** (high): What makes a request "complete on the first try", given that P2 and P3 appear to stop incomplete or invalid requests from being submitted, and which attempts are counted in the 90 percent?
+2. **P3** (high): Must the submitter prove the order is theirs, for example with an email address that matches the order, or is a valid order number enough?
+3. **P7** (medium): What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?
+4. **P6** (medium): How and when is the customer told that the request was approved or declined, and do they see the decline note?
+5. **P2** (medium): Is the item picked from the contents of the entered order, or typed freely and left unchecked?
+6. **P2** (low): Must a customer who chooses "other" give a written explanation?
+
+**Checked**
+- P1 to P8 for missing actors, undefined edge cases, ambiguous terms and contradictions.
+- Whether the goal in P1 and the measure in P8 can be tested.
+- The path from form entry to the approval or decline decision.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, delivery, email or support systems, which are outside this document.
+- Legal, privacy, security and accessibility compliance.
+
+{"verdict": "not_ready", "summary": "Not ready. P1 does not define the \"complete on the first try\" goal, and P3 does not say whether the person submitting must be linked to the order.", "checked": ["P1 to P8 for missing actors, undefined edge cases, ambiguous terms and contradictions.", "Whether the goal in P1 and the measure in P8 can be tested.", "The path from form entry to the approval or decline decision."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Existing order, delivery, email or support systems, which are outside this document.", "Legal, privacy, security and accessibility compliance."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "high", "question": "What makes a request \"complete on the first try\", given that P2 and P3 appear to stop incomplete or invalid requests from being submitted, and which attempts are counted in the 90 percent?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Must the submitter prove the order is theirs, for example with an email address that matches the order, or is a valid order number enough?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?"}, {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "How and when is the customer told that the request was approved or declined, and do they see the decline note?"}, {"anchor": "P2", "type": "ambiguous_term", "severity": "medium", "question": "Is the item picked from the contents of the entered order, or typed freely and left unchecked?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "low", "question": "Must a customer who chooses \"other\" give a written explanation?"}]}

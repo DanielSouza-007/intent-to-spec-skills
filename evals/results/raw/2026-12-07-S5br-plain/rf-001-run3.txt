@@ -1,0 +1,57 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. P2 and P6 contradict each other on the refund window, and P3 and P4 leave approval, defect assessment and returns undefined (high flags: P2/P6, P3, P4).",
+  "checked": [
+    "That the document is a requirement.",
+    "Consistency between paragraphs P1 to P8.",
+    "Actors, decision rules, edge cases and undefined terms in the refund flow.",
+    "Whether the success criteria can be tested."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Compliance with consumer protection, privacy or payment rules.",
+    "Existing order, payment and email systems, which the document does not describe."
+  ],
+  "flags": [
+    {
+      "anchor": "P2, P6",
+      "type": "contradiction",
+      "severity": "high",
+      "question": "Is the refund window 30 days or 14 days from delivery, and if both apply, what happens to a request made on days 15 to 30?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who or what approves or declines a request, and on what grounds can an in-time request be declined?"
+    },
+    {
+      "anchor": "P4",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who decides whether an item is defective, and what evidence do they use?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "high",
+      "question": "Must the item be received and inspected before the refund is paid, and what happens if it never arrives or fails the condition check?"
+    },
+    {
+      "anchor": "P4",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "What counts as \"reasonable condition\", including for opened, used or defective items?"
+    },
+    {
+      "anchor": "P5",
+      "type": "untestable_criterion",
+      "severity": "medium",
+      "question": "What measurable targets would show the experience is \"simple and fast\", such as the maximum number of steps or days from request to refund?"
+    }
+  ]
+}
+```

@@ -1,0 +1,74 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem is this solving today: how do customers ask for refunds now, what goes wrong with that, and what does it cost you (for example in staff time, lost customers, or errors)?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I haven't worked out the exact numbers. Right now customers email us to ask for refunds, and that creates a lot of back-and-forth for our support team. I don't have figures on the staff time or lost customers. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache for refunds. What exactly goes wrong with them today (for example, who is entitled to the refund, the buyer or the recipient, and where does the money go), and what should the online refund request do differently for a gift order?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient should be the one who can request the refund, and it gets paid as store credit to them, not back to the buyer's card. As for exactly what goes wrong with gift orders today, I haven't pinned that down."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What are the exact rules for when a customer can request a refund online, for example how many days after the order arrives, which items or order types are eligible or excluded, and whether the refund is full or partial?"
+  },
+  {
+    "role": "Person",
+    "text": "The window is 30 days from delivery. Items have to be in reasonable condition, meaning unused with the original tags and packaging, and opened electronics count as used. I haven't decided whether refunds can be partial or have to be full."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once a customer submits an online refund request, what should happen next: who reviews or approves it (a person or automatically), what happens to the returned item, and when and how is the refund paid out for a normal, non-gift order?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every request. Then Tom, our finance clerk, issues the money in the payment system, within 5 business days of approval. I haven't decided what happens to the returned item."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know this online refund feature is working, meaning what would you look at after launch (for example fewer support emails, faster refunds, fewer errors) and what result would count as success?"
+  },
+  {
+    "role": "Person",
+    "text": "Success for me would be refund-related support emails dropping by half within 3 months of launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen when a refund request falls outside the rules or can't be handled by the normal flow, for example a request made after the 30 days, an item that isn't in reasonable condition, a gift order where the recipient's details aren't known, or a request Priya rejects, and who decides in those cases?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya approves every request, so she's the one who would reject one. For what happens after that, like late requests, items in poor condition, or gift orders where we don't know the recipient, I haven't decided yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the information come from and where should this feature live: what system holds the orders and delivery dates today, what does the customer use to submit the request (for example their account on your website), and how will Priya and Tom see and act on each request?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know the technical side of that. Customers have accounts on our website, and I haven't decided how Priya and Tom would see and act on the requests."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several rules are still undecided: partial versus full refunds, what happens to returned items, and how to handle late requests, items in poor condition, and gift orders with unknown recipients. Who has the final say on each of these, and by when do they need to be settled?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who has the final say on those, or by when. I'd probably make the calls myself, but I haven't set a date."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Are there any limits the build has to respect, such as a launch date, a budget, a payment system or website platform that can't be changed, or privacy and legal rules for refunds and customer data?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided on a launch date or a budget, and I don't know about any platform or legal limits. Customers have accounts on our website, but beyond that I don't know the technical side."
+  }
+]

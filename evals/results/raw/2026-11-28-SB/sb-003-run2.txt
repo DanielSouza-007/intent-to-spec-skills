@@ -1,0 +1,47 @@
+# Brief: commit-message-helper
+Kind: skill
+
+## 10k feet: commit-message-helper
+
+### Requires
+- git, inside a git repository (`README.md`).
+- No account, network access or packages (`README.md`).
+- Paid plans, API keys, environment variables, OS and cost per run: Not stated.
+
+### What it is
+- Suggests a commit message for the changes you have staged (`SKILL.md`).
+- For anyone who wants a message drafted before committing.
+- It starts when you ask for a commit message or what to write for a commit (`SKILL.md`).
+- The message has a summary line of at most 50 characters in the imperative, a blank line, then up to five lines on why (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- Read the staged diff with `git diff --staged` (`SKILL.md`).
+- Tell you nothing is staged and stop, if the diff is empty (`SKILL.md`).
+- Show one suggested message (`SKILL.md`).
+
+**Cannot**
+- Commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Read unstaged changes or other branches (`README.md`).
+- Write any file (`README.md`).
+
+### Owner awareness
+- `allowed-tools` is limited to `Bash(git diff --staged)` (`SKILL.md`).
+- Input from outside your control: the staged diff, which can include text written by other people (`SKILL.md`).
+- No hooks, scheduled jobs, MCP servers or outside URLs appear in the files.
+- The description is narrow, so it should fire only on commit-message requests (`SKILL.md`).
+- Remove it by deleting the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+- Consider: the diff is read into the conversation, so anything staged, including secrets, is seen by the model.
+
+### Gaps and noise
+None found.
+
+## Coverage
+- Files read: 2 (`README.md`, `SKILL.md`).
+- Files not read: none.
+- Files no other file mentions: none.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.

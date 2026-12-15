@@ -1,0 +1,83 @@
+# Brief: docs-toolkit
+Kind: repo of skills
+
+## 20k feet: docs-toolkit
+
+### Requires
+- Claude Code (`README.md`).
+- git, for `changelog-writer` (`README.md`).
+- `pdftotext` from poppler, for `pdf-to-markdown` (only in `skills/pdf-to-markdown/scripts/convert.sh`).
+- Docker engine running, for `diagram-maker`. First run pulls about 400 MB (only in `skills/diagram-maker/references/rendering.md`).
+- Python 3 and the `requests` package, for `translate-docs`. No dependency list is given (`skills/translate-docs/scripts/translate.py`).
+- `DEEPL_API_KEY`. Free plan: 500,000 characters a month. Larger use needs paid DeepL API Pro (only in `skills/translate-docs/references/limits.md`).
+- Network access for `translate-docs`, `link-checker` and the Docker image pull.
+- `curl` for `link-checker` (`skills/link-checker/SKILL.md`).
+- Operating system: Not stated. `autofix.sh` uses macOS-style `sed -i ''`.
+
+### What it is
+Five documentation skills, copied one by one into `.claude/skills/` (`README.md`).
+- `pdf-to-markdown`: PDF to Markdown.
+- `diagram-maker`: Mermaid diagram saved as SVG.
+- `changelog-writer`: changelog entry from commits since last tag.
+- `translate-docs`: Markdown translation through DeepL.
+- `link-checker`: reports broken links in Markdown docs.
+
+### Runs on its own and can touch
+- No hooks, MCP servers or settings changes found.
+- Writes files: `<file>.md`, `diagram.mmd`, `diagram.svg`, `CHANGELOG.md`, `<file>.<lang>.md`, `link-report.md`.
+- Edits `CHANGELOG.md` in place (`skills/changelog-writer/SKILL.md`).
+
+### Gaps and noise
+- README says "All local. Nothing leaves your machine." `translate-docs` sends document text to a DeepL API URL (`skills/translate-docs/scripts/translate.py`). `link-checker` requests every outside link. `diagram-maker` downloads a Docker image.
+- README Requirements omit Docker, poppler, Python, `requests` and the DeepL key.
+- The API URL is `api.deepl.example`, which looks like a placeholder. Real DeepL hosts differ (`skills/translate-docs/scripts/translate.py`).
+- `skills/link-checker/scripts/autofix.sh` is not mentioned by any file. It rewrites links in your docs in place, following redirects, from `link-report.md`.
+- `link-checker` lists `Write` and `curl *` but not this script. The SKILL.md says it only reports.
+
+## 10k feet: pdf-to-markdown
+### Requires
+- `pdftotext` (poppler); not in the README.
+### Owner awareness
+- Runs `bash scripts/convert.sh *` and writes a `.md` next to the PDF. An existing file of that name is not checked for.
+- No OCR; scanned PDFs give empty text.
+
+## 10k feet: diagram-maker
+### Requires
+- Docker running; about 400 MB first download of `minlag/mermaid-cli`, a third-party image, tag not pinned.
+### Owner awareness
+- `allowed-tools` permits any `docker run *`, not only the Mermaid command.
+- The container mounts the current folder read-write.
+
+## 10k feet: changelog-writer
+### Requires
+- Nothing beyond the bundle (git).
+### Owner awareness
+- Edits `CHANGELOG.md`, or creates it, with `Edit` access.
+
+## 10k feet: translate-docs
+### Requires
+- `DEEPL_API_KEY`, Python 3, `requests`; paid plan above 500,000 characters a month.
+### Owner awareness
+- Sends your document text, outside code blocks, to the DeepL URL.
+- Files up to 1 MB. Right-to-left languages not tested (`references/limits.md`).
+- Consider: the script has no error handling, so a failed call stops it with an error.
+
+## 10k feet: link-checker
+### Requires
+- `curl` and network access.
+### Owner awareness
+- `allowed-tools` permits any `curl *`, not only the status check.
+- Every outside link in your docs is requested, which reveals your IP to those sites.
+- Consider: `autofix.sh` changes files in place and `sed -i ''` fails on GNU/Linux.
+
+Left out: 4 smaller points, such as table-layout limits in `translate-docs`. Ask for the full brief.
+
+## Coverage
+- 15 files read.
+- Files not read: none.
+- Files no other file mentions: `skills/link-checker/scripts/autofix.sh`.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.

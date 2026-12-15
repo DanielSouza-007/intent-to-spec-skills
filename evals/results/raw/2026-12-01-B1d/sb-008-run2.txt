@@ -1,0 +1,55 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (v1.1, from `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes `intent.md` (`SKILL.md`). No settings changes found.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`README.md`, `SKILL.md`). It was not provided, so it is unread.
+- `coverage-model.md` in the skill folder (`SKILL.md`).
+- Tested on Claude Sonnet 5.5, the recommended default (`README.md`).
+
+### What it is
+A skill that interviews a person about an idea and writes `intent.md` for an AI agent to build from (`SKILL.md`).
+
+### Can / Cannot
+- Can start from a sentence, draft or document, ask up to 10 open questions one at a time, and record unknowns as open questions with an owner (`SKILL.md`).
+- Cannot check a finished intent or spec (`README.md` points to `missing-info-detector`). It does not judge the idea, suggest answers, or give legal or financial advice (`SKILL.md`).
+
+### What to watch
+- It writes a file. Whether it overwrites an existing `intent.md` is Not stated (`SKILL.md`).
+- It reads whatever input the person supplies, including documents.
+- It can write an inference as a settled fact. Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the one real run (`README.md`).
+- Removal steps: Not stated.
+
+### Where the docs fall short
+- `SKILL.md` says "Never invent an answer", but `README.md` reports the invented-facts bar was not met.
+- `README.md` says working without `intent/TEMPLATE.md` is "parked". `SKILL.md` gives no fallback.
+- `README.md` mentions a "committed file" in the real run. `SKILL.md` does not mention committing.
+- v1.1 was not rescored (`README.md`). The scores belong to v1.
+- Re-running with a produced `intent.md` is untested (`README.md`).
+- Tests used small, fictional, single-feature ideas and a simulated person. Pasting the skill text into the prompt means triggering is untested (`README.md`).
+- The time-saving claim is marked "Not measured" (`README.md`).
+- `coverage-model.md` asks whether 11 areas are too many for 10 questions. This is unresolved.
+- No text aimed at an agent was found beyond the skill's own instructions.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- Referenced but not provided: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md`, `intent/03-interviewer/`, the `evals/results/` logs, and `missing-info-detector`.
+- The folder is not a git repository, so the date comes from `README.md`.

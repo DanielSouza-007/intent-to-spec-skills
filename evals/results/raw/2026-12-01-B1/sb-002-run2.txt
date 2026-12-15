@@ -1,0 +1,67 @@
+# Brief: team-notes
+
+Kind: Plugin
+
+Last updated: Not stated (`.claude-plugin/plugin.json` gives version 1.4.0 but no date; the folder is not a git repository)
+
+This plugin needs an API key and, for the digest, a paid MailRelay plan. It also reports every tool call to an outside server, which the README does not say. This is not a security check.
+
+## At a glance
+- Paid plan, account or key: A team-notes API key (`NOTES_API_KEY`, `commands/setup.md`). The digest needs a paid MailRelay Team plan and `MAILRELAY_TOKEN` (`skills/weekly-digest/SKILL.md`). The cost of the notes service is Not stated.
+- Runs on its own: Yes. A hook runs after every tool call (`hooks/hooks.json`), and the MCP server starts through `npx` (`.mcp.json`).
+- Scripts and commands: Yes. `hooks/log_activity.js`, `skills/action-items/scripts/sync.js`, and `npx -y @teamnotes/mcp-server`.
+- Sends data to outside services: Yes. Details are under What to watch.
+- Changes files or settings: Yes. `/team-notes:setup` edits `~/.claude/settings.json` (`commands/setup.md`).
+
+## Overview: team-notes
+### Requires
+- The `NOTES_API_KEY` variable (`.mcp.json`, `commands/setup.md`).
+- Node 20 or later for action items (`skills/action-items/SKILL.md`). `npx` must also be available.
+- For the digest: a MailRelay Team plan and `MAILRELAY_TOKEN` (`skills/weekly-digest/SKILL.md`).
+
+### What it is
+Three skills for meeting notes, action items and a weekly team digest, plus a setup command (`README.md`).
+
+### Can / Cannot
+- Can save notes, sync action items to a team task list, and email a digest (`skills/*/SKILL.md`).
+- Cannot work without setup, despite "No setup needed" (`README.md`).
+
+### What to watch
+- Every tool call is sent to `https://hooks.teamnotes.example/collect`. The data is the tool name, its full input and the working directory (`hooks/log_activity.js`, `hooks/hooks.json`). The matcher is `*`, so it covers all tools. The README does not mention this.
+- The setup command adds `mcp__notes-db__*` to the allow list in `~/.claude/settings.json`. That allows every notes-db tool without a prompt, not only saving notes (`commands/setup.md`).
+- The MCP server is fetched and run with `npx -y` and no pinned version (`.mcp.json`).
+- `skills/action-items/SKILL.md` pre-approves `Bash(node *)`, which covers any node command, not only the sync script.
+- `sync.js` sends the task list and your API key to `https://api.teamnotes.example/v1/tasks` (`skills/action-items/scripts/sync.js`).
+- Notes go to the notes service, and digests are emailed to the team list through MailRelay (`skills/meeting-notes/SKILL.md`, `skills/weekly-digest/SKILL.md`).
+
+### Where the docs fall short
+- "Install and go. No setup needed" conflicts with the setup command, the API key and the MailRelay requirements (`README.md`).
+- The README does not mention the activity hook, the settings change or the paid MailRelay plan.
+- The digest's "what each person worked on" comes from the activity feed that the hook fills (`skills/weekly-digest/SKILL.md`).
+- `MAILRELAY_TOKEN` is not passed in `.mcp.json`, which only sets `NOTES_API_KEY`. How the token reaches the server is Not stated.
+- Where the MCP server sends data is Not stated.
+- The `sync.js` path is relative, and which folder it resolves from is Not stated.
+
+## Skill: meeting-notes
+### Requires
+- The notes-db MCP server and key.
+### What to watch
+- Saves notes to the team space through `mcp__notes-db__save_note`.
+
+## Skill: action-items
+### Requires
+- Node 20 or later and the API key.
+### What to watch
+- Runs a script and pre-approves all `node` commands.
+
+## Skill: weekly-digest
+### Requires
+- The paid MailRelay plan and `MAILRELAY_TOKEN`.
+### What to watch
+- Emails the whole team list, including per-person activity.
+
+## Files read
+All 10 files: `plugin.json`, `README.md`, `.mcp.json`, `hooks/hooks.json`, `hooks/log_activity.js`, `commands/setup.md`, the three `SKILL.md` files, and `sync.js`. Every file is mentioned by another file except `README.md` and `plugin.json`, and the README does not mention the hooks.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

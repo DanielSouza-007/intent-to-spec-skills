@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- It reports what each person worked on, using the activity feed. (`skills/weekly-digest/SKILL.md`)",
+      "why": "'the activity feed' is never defined. It could mean the hook's logged tool activity sent to hooks.teamnotes.example, or a separate team-notes feed. The privacy impact depends on which."
+    },
+    {
+      "line": "Nothing more than in the overview.",
+      "why": "This reads two ways: the skill needs everything listed in the overview, or it needs nothing beyond the shared basics. The overview lists many requirements tied to other skills, so it is unclear which apply here, for example whether NOTES_API_KEY is needed."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- A team-notes API key in `NOTES_API_KEY` (only in `commands/setup.md`, `.mcp.json`)",
+      "why": "The key is also used in `skills/action-items/scripts/sync.js`, which sends it as a Bearer token, so \"only in\" those two files is wrong."
+    }
+  ]
+}

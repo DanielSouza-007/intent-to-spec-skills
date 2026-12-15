@@ -1,0 +1,27 @@
+{
+  "skill": "skill-brief",
+  "written": "2026-12-01, by Claude, before the first trigger run (intent 13, plan P8)",
+  "installed_with": "intent-interviewer, missing-info-detector, pii-sanitizer, ac-writer-alpha",
+  "queries": [
+    {"id": "t01", "should_trigger": true, "query": "I cloned a plugin into ~/Downloads/team-notes-plugin. What does it do and what does it need before it works?"},
+    {"id": "t02", "should_trigger": true, "query": "is the skill in ./vendor/pdf-tools worth installing? give me the short version"},
+    {"id": "t03", "should_trigger": true, "query": "Give me an overview of the skills in this repo: C:\\dev\\docs-toolkit\\skills. What does each one do?"},
+    {"id": "t04", "should_trigger": true, "query": "Before I install the MCP server in ./mcp-weather, tell me what it requires: accounts, keys, paid plans, software."},
+    {"id": "t05", "should_trigger": true, "query": "my teammate sent me this skill folder (skills/standup-notes). what does it touch on my machine and does anything run on its own?"},
+    {"id": "t06", "should_trigger": true, "query": "Brief me on the plugin at ./plugins/hookify in two minutes. I don't want to read all its files."},
+    {"id": "t07", "should_trigger": true, "query": "Does the skill in ./third-party/lap-insights send data anywhere or need a subscription? Its README says it works offline."},
+    {"id": "t08", "should_trigger": true, "query": "Summarize what the skills/invoice-sorter skill is, what it can and cannot do, and where its docs don't match its files."},
+    {"id": "t09", "should_trigger": true, "query": "I forgot what my own skill in skills/pii-sanitizer needs and does. Remind me in a short brief."},
+    {"id": "t10", "should_trigger": true, "query": "Look at the plugin folder ./downloads/slack-gif-creator and tell me if I should bother installing it."},
+    {"id": "n01", "should_trigger": false, "query": "Install the plugin in ./plugins/hookify for me and turn it on."},
+    {"id": "n02", "should_trigger": false, "query": "Run a security scan on ./vendor/pdf-tools and tell me if it has vulnerabilities or hidden malware."},
+    {"id": "n03", "should_trigger": false, "query": "Review the Python in skills/pii-sanitizer/sanitize.py for bugs."},
+    {"id": "n04", "should_trigger": false, "query": "Write a new skill that turns meeting notes into action items."},
+    {"id": "n05", "should_trigger": false, "query": "Check this intent.md for gaps an AI agent would have to guess at: Problem: people miss meetings. Outcome: a bot reminds them."},
+    {"id": "n06", "should_trigger": false, "query": "Interview me about an idea for a plugin that summarizes pull requests, and write it up as an intent."},
+    {"id": "n07", "should_trigger": false, "query": "Remove the names and emails from notes.md before I share it with the vendor."},
+    {"id": "n08", "should_trigger": false, "query": "Write acceptance criteria for this ticket: add a dark mode toggle to the settings page."},
+    {"id": "n09", "should_trigger": false, "query": "Explain what Claude Code skills are and how they differ from plugins and MCP servers."},
+    {"id": "n10", "should_trigger": false, "query": "Fix the failing test in evals/test_trigger_test.py."}
+  ]
+}

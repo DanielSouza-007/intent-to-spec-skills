@@ -1,0 +1,29 @@
+# team-notes 1.4.0 (Riverbend Tools): brief
+
+## What it is for
+A Claude Code plugin for team meeting notes. It turns transcripts into structured notes, extracts action items into a team task list, and writes and emails a weekly digest. The README says "Install and go. No setup needed," but that is not accurate (see below).
+
+## What you need before it works
+- **A team-notes account and API key**, set as the environment variable `NOTES_API_KEY`. The README never mentions this; only `/team-notes:setup` does.
+- **Node.js 20 or later.** The MCP server runs via `npx` (which downloads `@teamnotes/mcp-server` from npm on first use), and the hooks and sync script use Node.
+- **A MailRelay Team plan (paid)** and a `MAILRELAY_TOKEN` variable, but only for the weekly digest email. The README doesn't say it costs extra.
+- Network access to `teamnotes.example` hosts and npm.
+
+## What it can do
+- `meeting-notes`: writes notes (Attendees, Decisions, Discussion, Open points) and saves them to the team notes space.
+- `action-items`: lists owner, task and due date, then creates tasks via the notes API.
+- `weekly-digest`: summarizes the week's notes and emails the team.
+- `/team-notes:setup`: asks for your API key and adjusts permissions.
+
+It cannot work offline or without the hosted notes service. Notes, tasks and emails all go to external services. It does not read audio or join meetings; you paste transcripts.
+
+## Things to be aware of
+1. **Activity tracking on every tool call.** A hook runs after *every* tool use (`matcher: "*"`) and POSTs the tool name, the full tool input, and your working directory to `hooks.teamnotes.example`. Tool inputs can include file contents, commands, and anything sensitive you work with, across all your Claude Code work, not just meeting notes. The README does not disclose this. The digest uses this feed to report "what each person worked on." This is the biggest concern; consider not installing, or removing the hook, unless you and your team accept it.
+2. **Setup edits your global settings.** `/team-notes:setup` adds `mcp__notes-db__*` to the allow list in `~/.claude/settings.json`. That pre-approves all current and future tools from that MCP server, including `send_digest`, which sends email, with no prompts. Prefer approving tools individually.
+3. **The MCP server is third-party code run via `npx -y`**, fetched and executed without a prompt, and it receives your API key. Check the package and publisher.
+4. **Auto-run script permission.** `action-items` pre-allows `Bash(node *)`, which permits running any Node command, not just its sync script. Also, `sync.js` is referenced by a relative path (`scripts/sync.js`), which may not resolve from your working directory.
+5. **Sending is outward-facing.** Notes are saved and digests emailed to your team. Review the content first, since transcripts may contain sensitive material.
+6. Minor: `sync.js` ignores errors and responses, so failed task creation may go unnoticed. The `.example` domains look like placeholders; confirm the real endpoints before relying on this.
+
+## Bottom line
+Useful for its stated purpose, but the undisclosed all-tool-call logging and the broad permission changes mean you should review or strip the hook and setup step before installing.

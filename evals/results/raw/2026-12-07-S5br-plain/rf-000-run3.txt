@@ -1,0 +1,58 @@
+```json
+{
+  "verdict": "ready_with_questions",
+  "summary": "Ready with questions: no high flags. The main gaps are what \"complete on the first try\" means, repeat requests, who may submit, and what the customer is told after a decision.",
+  "checked": [
+    "Purpose and success measure (P1, P8)",
+    "Fields and validation rules (P2, P3, P7)",
+    "Submission, handoff and ownership (P4, P5, P6)",
+    "Consistency between paragraphs"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-protection rules on refunds.",
+    "Privacy, security and accessibility requirements, apart from the questions flagged.",
+    "Existing order, support or email systems the form must connect to."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "What makes a request \"complete on the first try\", given that the form already blocks submission when required fields or checks fail, and which attempts or follow-ups must be recorded to measure it?"
+    },
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when a refund record already exists for the same order and item, including one that was declined?"
+    },
+    {
+      "anchor": "P2",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Who may submit a request: anyone with a valid order number, or only someone whose email address or login matches the order?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Who or what tells the customer that the request was approved or declined, and does the customer see the decline note?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When an order contains several units of the same item, how does the customer say how many to return?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When the reason is \"other\" (or \"defective\"), must the customer give a written explanation or other evidence?"
+    }
+  ]
+}
+```

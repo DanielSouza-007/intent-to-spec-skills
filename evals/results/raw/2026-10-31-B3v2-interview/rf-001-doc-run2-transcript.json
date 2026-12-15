@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, but P6 declines requests received more than 14 days after delivery. Which limit is correct, 30 days or 14 days?"
+  },
+  {
+    "role": "Person",
+    "text": "It is 30 days from delivery. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said gift purchases are a headache. When someone receives an item as a gift, who can request the refund (the buyer, the recipient, or both), and does the money go to the buyer's original payment method?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can request the refund, not the buyer. It is paid as store credit to the recipient, not to the buyer's card."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a customer submits a refund request, does a person at Northwind review and approve it, or does the system approve it automatically when the rules are met?"
+  },
+  {
+    "role": "Person",
+    "text": "A person reviews it. Priya, our support lead, approves every refund request. After that, Tom in finance issues the money."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says the refund experience must feel simple and fast. What is the longest time you accept from the customer's submission to the money being issued, and how long of that can Priya's approval and Tom's payout each take?"
+  },
+  {
+    "role": "Person",
+    "text": "The refund should be issued within 5 business days of approval. I have not decided how long Priya's approval can take, so there is no limit from submission to approval. I also have not split the time between Priya and Tom."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with refunds at Northwind (for example slow payouts, lost requests, or unclear rules), and what does it cost you?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have that written down, so I can't give you a real answer. I haven't pulled numbers on what goes wrong today or what it costs us."
+  }
+]

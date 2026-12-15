@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund after their order arrives?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have the details on that. I know we want it online, but I haven't written down what exactly goes wrong today. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What makes gift purchases a headache when it comes to refunds?"
+  },
+  {
+    "role": "Person",
+    "text": "The person who got the gift can request the refund, not just the buyer. It is paid as store credit to the recipient, not back to the buyer's card. I'm not sure which part causes the headaches today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What decides whether a refund request is accepted or refused?"
+  },
+  {
+    "role": "Person",
+    "text": "The item has to be in reasonable condition, meaning unused with original tags and packaging. It also has to be within 30 days of delivery. Priya, our support lead, approves or refuses every request."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does Priya find out whether an item is in reasonable condition when she approves or refuses a request?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how she checks that. I haven't written down how she would see the item's condition."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that letting customers ask for a refund online has worked?"
+  },
+  {
+    "role": "Person",
+    "text": "Refund-related support emails should drop by half within 3 months of launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the delivery date that starts the 30 days come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided where that date comes from. I haven't written down how we would get the delivery date."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the buyer, not the person who got the gift, asks for a refund on a gift purchase, how is that refund paid?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what happens when the buyer asks. I only know that a gift refund is paid as store credit to the recipient, not to the buyer's card."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How is a refund paid when the order is not a gift purchase?"
+  },
+  {
+    "role": "Person",
+    "text": "If the order was paid partly with store credit, that part goes back as store credit and the rest goes to the card. Tom, our finance clerk, issues the money in the payment system. I haven't decided anything beyond that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does a refund work when an order has more than one item?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how multi-item orders work. I haven't written anything down about partial refunds or returning only some items."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where will customers go to ask for a refund online?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided where customers will go to ask. I only know we want it online, after the order arrives."
+  }
+]

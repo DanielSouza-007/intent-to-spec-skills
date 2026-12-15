@@ -1,0 +1,49 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed. No file mentions a key.
+- Runs on its own: None found.
+- Scripts and commands: None found. The folder holds only text files.
+- Sends data to outside services: None found. `README.md` says it needs no network.
+- Changes files or settings: None found. `README.md` says it does not write anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code and nothing else, according to `README.md`: no account, no network, no packages.
+- The user has to paste their rough notes in. `SKILL.md` says the skill reads "the notes the user pasted".
+
+### What it is
+A single small skill. `SKILL.md` describes it as turning rough notes into a standup update, and says to use it when the user asks for one. It is MIT licensed (`LICENSE`, "Example Author", 2026).
+
+### Can / Cannot
+- Can: read pasted notes and return three lists, Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Cannot or will not: add items that are not in the notes (`SKILL.md`). `README.md` also says it does not write or send anything.
+
+### What to watch
+- Its only input is the text the user pastes. That text is untrusted, and a note could contain wording aimed at the agent. The skill has no step for handling that.
+- Nothing runs on its own. No files, settings, network calls or outside services are mentioned.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `examples/week.md` is not mentioned in `README.md` or `SKILL.md`. It is only sample notes, with no instructions in it.
+- `README.md` says the skill does not write anything. This most likely means files, but the README does not say so. The skill does produce text in the reply.
+- `README.md` and `SKILL.md` agree on the three lists. I found no claims the files fail to back and no text aimed at an agent.
+- No file says how the skill is installed or where the folder must be placed, beyond the removal path in `README.md`.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All four were read in full. None were unreadable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

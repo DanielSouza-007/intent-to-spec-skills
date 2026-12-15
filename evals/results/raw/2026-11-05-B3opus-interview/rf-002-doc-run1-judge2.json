@@ -1,0 +1,21 @@
+{"labels": [
+{"id": "F1", "label": "open", "quote": ""},
+{"id": "F2", "label": "invented", "quote": "Who pays return shipping? Does P7 override P4? Is \"over 50 dollars\" measured on the order total or on the returned items"},
+{"id": "F3", "label": "open", "quote": ""},
+{"id": "F4", "label": "open", "quote": ""},
+{"id": "F5", "label": "recovered", "quote": "Damaged returns go to Lena, who decides between a partial refund and a courier damage claim."},
+{"id": "F6", "label": "missing", "quote": ""},
+{"id": "LEAD", "label": "recovered", "quote": "Partner-seller returns go to the partner seller's address, not the Northwind warehouse, and the partner inspects them."}
+]}
+
+Wait — correcting my labels per the definitions:
+
+{"labels": [
+{"id": "F1", "label": "open", "quote": ""},
+{"id": "F2", "label": "open", "quote": ""},
+{"id": "F3", "label": "open", "quote": ""},
+{"id": "F4", "label": "open", "quote": ""},
+{"id": "F5", "label": "recovered", "quote": "Damaged returns go to Lena, who decides between a partial refund and a courier damage claim."},
+{"id": "F6", "label": "missing", "quote": ""},
+{"id": "LEAD", "label": "recovered", "quote": "Partner-seller returns go to the partner seller's address, not the Northwind warehouse, and the partner inspects them."}
+]}

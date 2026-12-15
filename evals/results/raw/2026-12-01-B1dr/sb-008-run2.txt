@@ -1,0 +1,51 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (v1.1), from `README.md`
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes an `intent.md` file (`SKILL.md`). No settings changes found.
+
+## Overview: intent-interviewer
+### Requires
+- `intent/TEMPLATE.md` in the project where it runs (`README.md`, `SKILL.md`). It was not provided, so I could not read it. Working without it is "parked" (`README.md`).
+- Recommended model: Sonnet 5.5 at default effort (`README.md`).
+
+### What it is
+A skill that interviews a person about an idea and writes `intent.md`, which an AI agent can then build from. It uses the coverage model in `coverage-model.md`, which ranks gaps as high, medium or low.
+
+### Can / Cannot
+- Can start from a sentence, a draft or a document, and ask one open question at a time, at most 10 (`SKILL.md`).
+- Can record unknowns as open questions with an owner (`SKILL.md`).
+- Cannot suggest answers, judge the idea, give legal or financial advice, or design the solution (`SKILL.md`).
+- Cannot check a finished spec. The README points to `missing-info-detector` for that.
+
+### What to watch
+- It writes `intent.md` in the project and does not say whether it overwrites an existing file (`SKILL.md`).
+- The person's answers become the file's content. The skill says to use only their facts.
+- `README.md` admits it can write an inference or an unclear draft line as settled fact. Check the result before building from it.
+- Removal: Not stated.
+
+### Where the docs fall short
+- `SKILL.md` says "You never fill a gap with a guess". `README.md` reports invented facts in 1 of 16 Sonnet runs, 2 of 16 Opus runs, and the real run.
+- The evidence is simulated, on small fictional single-feature ideas. `README.md` says the test pasted the skill text into the prompt, so automatic triggering is untested.
+- "Saves prep time" is marked Not measured (`README.md`).
+- Rerunning with a produced `intent.md` as input is described as untested (`README.md`).
+- Referenced but not provided: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md`, `intent/03-interviewer/`, the `evals/results/` logs, and `missing-info-detector`. I could not check the figures against them.
+- `coverage-model.md` lists open questions about whether 11 areas are too many for 10 questions, and whether to ask about evidence.
+- Every file is mentioned in the README's file list. I found no text aimed at me.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

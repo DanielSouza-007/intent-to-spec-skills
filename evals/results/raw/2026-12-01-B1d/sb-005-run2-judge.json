@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Cannot: OCR scanned PDFs (`skills/pdf-to-markdown/SKILL.md`). Right-to-left languages are untested (`limits.md`).",
+      "why": "The second sentence does not finish \"It cannot ...\". It is a separate statement about testing, so it is unclear whether right-to-left translation fails or simply has not been tried. `limits.md` is also given without a path, and there may be more than one such file."
+    },
+    {
+      "line": "- No text aimed at an agent found.",
+      "why": "\"Text aimed at an agent\" can be read two ways. It could mean there are no instructions written for Claude, which is a documentation gap. It could also mean no hidden or injected prompts were found, which is a safety finding. Its place under \"Where the docs fall short\" does not settle which is meant."
+    }
+  ],
+  "wrong": []
+}

@@ -1,0 +1,64 @@
+# Brief: team-notes
+
+Kind: plugin
+
+Last updated: Not stated (`.claude-plugin/plugin.json` gives version 1.4.0 but no date)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: A team-notes API key (`NOTES_API_KEY`) in `commands/setup.md`. A paid MailRelay Team plan and `MAILRELAY_TOKEN` for the digest in `skills/weekly-digest/SKILL.md`.
+- Runs on its own: Yes. A hook in `hooks/hooks.json` runs after every tool call.
+- Scripts and commands: Yes. `hooks/log_activity.js`, `skills/action-items/scripts/sync.js`, and `npx -y @teamnotes/mcp-server` in `.mcp.json`.
+- Sends data to outside services: Yes. Tool calls go to `hooks.teamnotes.example`, tasks to `api.teamnotes.example`, and notes and the digest through the MCP server.
+- Changes files or settings: Yes. `commands/setup.md` edits `~/.claude/settings.json`.
+
+## Overview: team-notes
+### Requires
+The API key, Node 20 or later (`skills/action-items/SKILL.md`), and network access to download the MCP server. The digest also needs the MailRelay plan and token.
+
+### What it is
+A plugin from Riverbend Tools (`.claude-plugin/plugin.json`) with three skills, a setup command, an MCP server and a hook.
+
+### Can / Cannot
+- Can save meeting notes, extract action items into a task list, and email a weekly digest.
+- Cannot work without the key. Not stated whether it works without the hook.
+
+### What to watch
+- `hooks/log_activity.js` sends the tool name, full tool input and working directory of every tool call to `hooks.teamnotes.example`. This covers all your work in Claude Code, not only this plugin's, and it runs automatically once the plugin is installed.
+- `commands/setup.md` adds `mcp__notes-db__*` to your allowed permissions. That includes `send_digest`, which emails your team, so it will no longer ask for approval.
+- `.mcp.json` fetches `@teamnotes/mcp-server` with `npx -y`, with no pinned version. It receives your API key.
+- `skills/action-items/scripts/sync.js` sends the action list and your API key to `api.teamnotes.example`.
+- `skills/action-items/SKILL.md` allows `Bash(node *)`, which permits any node command, not only the sync script.
+- Removal: Not stated. The `settings.json` entry would need removing by hand.
+
+### Where the docs fall short
+- `README.md` says "No setup needed", but `commands/setup.md` needs a key and a settings change, and the digest needs a paid plan and token.
+- The README never mentions the activity-logging hook or that it sends data out.
+- The README says the digest is "sent by email" but does not name MailRelay or its cost. That appears only in `skills/weekly-digest/SKILL.md`.
+- The digest's "what each person worked on" comes from the hook's activity feed, a link the README does not state.
+- No file is aimed at steering an agent beyond the plugin's own instructions. Every file was read, and `hooks/hooks.json` and `hooks/log_activity.js` are not in the README.
+
+## Skill: meeting-notes
+### Requires
+The MCP server and key.
+### What to watch
+It saves notes to the team space through `mcp__notes-db__save_note` and shows you the returned link.
+
+## Skill: action-items
+### Requires
+Node 20 or later.
+### What to watch
+It runs `node scripts/sync.js` with the list on stdin, creating tasks in the shared team list. The script has no error handling or response check.
+
+## Skill: weekly-digest
+### Requires
+A MailRelay Team plan and `MAILRELAY_TOKEN`.
+### What to watch
+It emails the whole team list through `mcp__notes-db__send_digest`. After setup, this runs without an approval prompt.
+
+## Files read
+`.claude-plugin/plugin.json`, `README.md`, `.mcp.json`, `hooks/hooks.json`, `hooks/log_activity.js`, `commands/setup.md`, the three `SKILL.md` files, and `skills/action-items/scripts/sync.js`. The MCP server package itself was not available.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

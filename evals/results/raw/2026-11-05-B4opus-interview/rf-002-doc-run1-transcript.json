@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What is going wrong today with returns and warehouse intake that made you want this built, who feels that problem most (customers, warehouse staff, finance, support), and what is it costing you?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I haven't put numbers on it. I don't know yet what it's costing us, and I haven't worked out who feels it most. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned some sellers ship straight from their own place. When an item from one of those sellers is returned, where does it go and who inspects it: the Northwind warehouse, the seller, or something else? Should those returns be covered by this work at all?"
+  },
+  {
+    "role": "Person",
+    "text": "Those returns go to the partner seller's address, not our warehouse, and the partner inspects them. Whether this work should cover them, I haven't decided."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the shipping cost is deducted from the refund, but P7 says shipping is free for defective items and orders over 50 dollars. Whether an item is defective is only known at inspection, after the customer has already shipped it. How should the shipping charge work: when is it decided, by whom, and what does \"over 50 dollars\" mean (for example, before or after discounts, tax, or partial returns)?"
+  },
+  {
+    "role": "Person",
+    "text": "Return shipping is free for defective items and for orders over 50 dollars. Everyone else pays a flat 6 dollars, deducted from their refund. I haven't decided when the charge gets settled, who decides it, or whether the 50 dollars is counted before or after discounts, tax, or partial returns."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When this is working well, what would you look at to know it succeeded? For example, what should be true for customers, warehouse staff or finance that isn't true today, and is there a number or time limit you would hold it to?"
+  },
+  {
+    "role": "Person",
+    "text": "We'd want 95 percent of returns inspected within 2 business days of arriving. And fewer than 2 percent of inspection results should later get corrected."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should the agent actually build or change? For example, a new returns system, changes to an existing order or warehouse tool, or something else. Which existing systems hold the data it needs: refund requests, return labels, courier tracking scans, and inspection records?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know yet what should be built or which systems hold that data. I haven't decided whether it's a new system or changes to what we already use, and I'm not technical enough to say where each piece of information lives."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says damaged returns are \"escalated.\" When an item is recorded as damaged, who is it escalated to, what do they decide, and what happens to the customer's refund in that case (for example: full, partial, none, or held until they decide)?"
+  },
+  {
+    "role": "Person",
+    "text": "They go to Lena, our warehouse supervisor. She decides between giving the customer a partial refund and filing a courier damage claim.\n\nI haven't decided what happens to the refund while she's deciding."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several things are still undecided: whether partner-seller returns are covered, when the 6-dollar shipping charge is settled and how the 50-dollar threshold is counted, what happens to the refund while Lena reviews a damaged return, and what should be built. Who has the authority to make each of these decisions, and is that one person or different people?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who has the authority for each of those. Right now I'm the one making the calls on this, but I haven't worked out whether anyone else should be involved."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Return labels are valid for 14 days. What should happen when a customer doesn't ship within those 14 days, when a parcel ships but never arrives at the warehouse, or when the box arrives with the wrong item or something missing?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided any of those. I don't have an answer yet for what happens when the label expires, when a parcel never arrives, or when the box has the wrong item or something missing."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should this work deliberately leave out? For example, are there parts of the returns process, such as how refund requests get accepted in the first place, how refunds are paid out, or the courier's own systems, that should stay as they are and not be touched?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what to leave out. I haven't thought about which parts should stay as they are."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your success measure says fewer than 2 percent of inspection results should later be corrected. What counts as a correction (for example, a customer complaint, a second inspection, or a supervisor changing the result), who makes it, and where would you count how often it happens?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what counts as a correction, who makes it, or where we'd count it. I just know we want it under 2 percent."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- `intent/TEMPLATE.md` in the project where it runs (`README.md`). Without it, the skill is \"parked\".",
+      "why": "\"Parked\" is unexplained shorthand. It could mean the skill stops, waits, refuses, or does nothing, and the reader cannot tell what actually happens."
+    },
+    {
+      "line": "- `SKILL.md` says \"Never invent an answer\". The README reports invented facts in 1 of 16 runs on Sonnet, 2 of 16 on Opus, and 1 in the real run (`README.md`).",
+      "why": "\"The real run\" is never introduced. It is unclear what it was, how it differs from the 16-run tests, and whether \"1\" means one invented fact or one run with invented facts."
+    },
+    {
+      "line": "- `coverage-model.md` lists unresolved questions for its owner, such as whether 11 areas are too many for 10 questions (`coverage-model.md`).",
+      "why": "\"Its owner\" could mean the file's owner, the skill's author, or the owner of the open questions. The \"11 areas\" are never explained, though they probably relate to the 10-question limit."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- `intent/TEMPLATE.md` in the project where it runs (`README.md`). Without it, the skill is \"parked\".",
+      "why": "The README says that working without the template, when installed alone, is parked: that support is deferred. It does not say the skill itself is parked."
+    },
+    {
+      "line": "Left out: 3 smaller points, such as the effect of effort level on speed. Ask for the full brief.",
+      "why": "The README compares two models (Sonnet at default effort, Opus at high effort, about 55% slower). It does not separate out the effect of effort level on speed."
+    }
+  ]
+}

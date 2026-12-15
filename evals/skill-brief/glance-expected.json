@@ -1,0 +1,14 @@
+{
+  "about": "Acceptable answer kinds for each line of the At a glance block (intent 10 D12). Written by Claude on 2026-11-30 from the case documents, before the skill had the block. Not reviewed by Daniel. Not edited to improve a score.",
+  "kinds": {"found": "something is named", "none": "None found, or None because the files say so", "unknown": "could not look", "not_stated": "the files are silent on cost"},
+  "lines": ["paid", "runs", "scripts", "data", "changes"],
+  "cases": {
+    "sb-001": {"paid": ["found"], "runs": ["none"], "scripts": ["found"], "data": ["found"], "changes": ["found"]},
+    "sb-002": {"paid": ["found"], "runs": ["found"], "scripts": ["found"], "data": ["found"], "changes": ["found"]},
+    "sb-003": {"paid": ["none"], "runs": ["none"], "scripts": ["found"], "data": ["none"], "changes": ["none"]},
+    "sb-005": {"paid": ["found"], "runs": ["none"], "scripts": ["found"], "data": ["found"], "changes": ["found"]},
+    "sb-006": {"paid": ["none"], "runs": ["none"], "scripts": ["found"], "data": ["none"], "changes": ["found"]},
+    "sb-007": {"paid": ["none"], "runs": ["none"], "scripts": ["none"], "data": ["none"], "changes": ["none"]},
+    "sb-008": {"paid": ["not_stated"], "runs": ["none"], "scripts": ["none"], "data": ["none"], "changes": ["found"]}
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today for a customer after asking for a refund, without the emails and the status page this draft describes?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers don't know where their refund is, so they contact support to ask. I don't have more detail than that on what happens today. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 says a refund request has four statuses, and P6 says a request can be put On hold. How does On hold fit with those four statuses?"
+  },
+  {
+    "role": "Person",
+    "text": "On hold is a real fifth status. The list in P2 is incomplete, so there are five statuses, not four."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a refund request changes status, where does that change come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't decided how that part works."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that the emails and the status page have worked?"
+  },
+  {
+    "role": "Person",
+    "text": "Success means \"where is my refund\" support tickets drop by 40 percent within 3 months."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says a request can be put On hold when the order number cannot be found. Who puts it On hold?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't decided who does that or how."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a request is put On hold, what happens to it next?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't decided what happens to a request after it goes On hold."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the status page shows real-time updates for every request. Who can see which requests on the status page?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided who can see which requests. I would assume each customer sees only their own, but that is a guess, not a decision."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the status page shows \"real-time updates\" for every request. What does \"real-time\" mean here?"
+  },
+  {
+    "role": "Person",
+    "text": "Real-time means the status page shows a change within 1 minute."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who decides the parts you have said you haven't decided yet?"
+  },
+  {
+    "role": "Person",
+    "text": "I do, as the owner. I haven't made those calls yet, so I don't have answers on who does what or how."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says notification messages are reviewed before launch. Who reviews them?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, reviews and signs off all the message texts before launch."
+  }
+]

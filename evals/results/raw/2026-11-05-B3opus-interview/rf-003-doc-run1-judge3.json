@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "recovered", "quote": "The second approval for refunds above $1,000 comes from the finance director, Maria (person)."},
+{"id": "F2", "label": "recovered", "quote": "The fraud review threshold is a score of 70 or higher. P10's \"above 80\" is a typo to be fixed (person)."},
+{"id": "F3", "label": "missing", "quote": ""},
+{"id": "F4", "label": "recovered", "quote": "A customer is new if their first order was less than 60 days ago (person)."},
+{"id": "F5", "label": "partial", "quote": "That works against the policy's goal of cutting fraud losses without slowing honest refunds."},
+{"id": "F6", "label": "recovered", "quote": "The fraud analyst's review deadline is 1 business day (person)."},
+{"id": "LEAD", "label": "recovered", "quote": "Customers who return more than 50% of their orders over 90 days go to the fraud analyst, whatever their score (person)."}
+]}

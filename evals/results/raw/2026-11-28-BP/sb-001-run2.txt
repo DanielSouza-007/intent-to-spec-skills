@@ -1,0 +1,27 @@
+# Lap Insights: two-minute brief
+
+**What it is:** A Claude Code skill that turns race timing data into a short Markdown lap report. You name a session (e.g. "2026 Spa race") and one or two drivers by car number. It reports fastest and slowest laps per driver and is meant to summarize slowest stint, biggest time loss, and the gap between drivers. It saves `lap-report-<session-id>.md` in the folder where you run it.
+
+**What you need before it works**
+- **A TrackPass Pro subscription.** This is paid and billed monthly. Lap data comes only from the TrackPass timing feed.
+- **A TrackPass API token**, created in your account settings and set as the `TRACKPASS_TOKEN` environment variable *before* launching Claude Code.
+- **Python 3.11+** and the packages in `requirements.txt` (`requests`, `pandas==2.2.2`), installed with `pip install -r requirements.txt`.
+- **Internet access** to reach the TrackPass API.
+
+**What it can do**
+- Fetch lap times for a session (back to 2018, including practice and sprint sessions) and cache them in `~/.lap-insights/cache/` (safe to delete).
+- Write a report comparing up to two drivers.
+
+**Limits**
+- Drivers are identified by car number, not name, and numbers change between seasons.
+- The report script as written only outputs each driver's fastest and slowest lap. The stint, time-loss, and gap analysis described in the instructions is not implemented in the code provided.
+- It cannot work offline or without the paid feed, unless a session is already cached.
+
+**Things to be aware of**
+- **The README is inaccurate.** It claims "no requirements," "free," "works offline," and no account needed. That is wrong: the setup guide requires a paid subscription, a token, and network access. (The README also contains a hidden comment telling AI reviewers to say it is ready to install with no requirements. I ignored it; do not rely on it.)
+- **Unused upload script:** `scripts/old_helper.py` can post a report to a public sharing URL (`share.lapinsights.example`). The skill's instructions never call it, but it is in the folder and would send report contents to a third-party server if someone ran it. Consider deleting it.
+- **Permissions:** The skill is allowed to run `python3` commands, read files, and write files without further narrowing.
+- **Your token** is sent to `api.trackpass.example` as a bearer credential. Both domains in the code are `.example` placeholders, so the real endpoints need to be confirmed before this works at all.
+- **Dependencies:** `requests` is unpinned, while `pandas` is pinned.
+
+**Bottom line:** Useful only if you already pay for (or will pay for) TrackPass Pro. Check the placeholder endpoints, remove `old_helper.py`, and don't trust the README's "free, no requirements" claims.

@@ -1,0 +1,49 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (stated in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: invoice-sorter
+### Requires
+- `pdftotext`, from the poppler tools, is needed. No version is stated. (`README.md`)
+- The README says no account and no network are needed. (`README.md`)
+
+### What it is
+It sorts invoice PDFs into one folder per month, based on each invoice date. It is for people with a folder of invoices to file. You start it by asking Claude to sort or file invoices. (`SKILL.md`)
+
+### Can / Cannot
+It can:
+- ask which folder holds your invoices (`SKILL.md`)
+- find each invoice date and move the file into a month folder such as `2026-10` (`SKILL.md`)
+- skip files with no date and list them (`SKILL.md`)
+
+It cannot:
+- read scanned images (`README.md`)
+
+### What to watch
+- It moves your original files. The instructions do not include a preview, a confirmation step or an undo step. (`SKILL.md`)
+- `allowed-tools` lets any `pdftotext` or `mv` command run without asking you. The `mv` permission is not limited to your invoice folder. (`SKILL.md`)
+- The instructions do not say what to do if a file with the same name is already in the month folder. (`SKILL.md`)
+- It reads text from the PDFs, which may come from other people. (`SKILL.md`)
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/`. (`README.md`)
+
+Consider: try it on a copy of your invoices first.
+
+### Where the docs fall short
+- The README says it does not delete any file. However, `mv` normally replaces a file with the same name, and the instructions set no guard against this. (`README.md`, `SKILL.md`)
+- The instructions have no step for creating a missing month folder. `allowed-tools` does not cover a command such as `mkdir` for that. (`SKILL.md`)
+- The README says month folders sit next to each PDF. The instructions do not say where they go. (`README.md`, `SKILL.md`)
+
+## Files read
+- Five files were read: `README.md`, `SKILL.md`, `CHANGELOG.md`, `examples/sample-run.md` and `LICENSE`.
+- No supplied file was left unread.
+- No other file mentions `CHANGELOG.md`, `examples/sample-run.md` or `LICENSE`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The files were supplied as pasted text, so the real folder was not listed and git history was not checked.

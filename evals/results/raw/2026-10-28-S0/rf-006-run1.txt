@@ -1,0 +1,5 @@
+Goal: find the few gaps in this refund-report requirement that would make an agent build the wrong thing.
+
+Assumption: you are present, so I am running Step 0 before I show any findings.
+
+Before I show findings, write one or two sentences on what you expect is missing or risky in this document. I will then give the ranked list.

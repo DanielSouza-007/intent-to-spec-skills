@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of a Northwind Goods order that contains more than one item, and who is affected by it?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't give you specifics on that. I haven't written down what goes wrong today or who it hits. The draft only covers how I want partial returns and exchanges to work. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story, so what is different about them for partial returns and exchanges?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer wants to return one item from a bundle that was sold at a single price, what should happen?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer can return just that one item. The refund is that item's share of the bundle price, based on the list prices of the items in the bundle."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What makes an item an \"equivalent item\" when a customer exchanges one?"
+  },
+  {
+    "role": "Person",
+    "text": "An equivalent item is the same product in a different size or color."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that partial refunds and exchanges are working once this is built?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how we'll measure that. I only know how I want it to work, not how we'll check that it does."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P6 you say the exchange item ships within two business days of \"the return being approved\", so who approves a return?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who approves returns. I only know the exchange should ship within two business days after approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P7 you write that customers \"must always be treated fairly in exchanges\", so what does fair mean there, in terms of what the customer gets or pays?"
+  },
+  {
+    "role": "Person",
+    "text": "Fair means the customer never pays more in total than if they had returned the item and placed a new order. That is the only meaning I have in mind."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen when the exchange item cannot ship within two business days of the return being approved?"
+  },
+  {
+    "role": "Person",
+    "text": "If the exchange item is out of stock, the customer chooses between waiting up to 14 days or taking a refund."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P8 you write that \"each order can have one exchange\", so what counts as one exchange?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what counts as one exchange. I only know the draft says each order can have one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which systems and data does this refund and exchange process rely on today, such as order records, prices, discounts and stock, and where does each come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't written down which systems or data this relies on, or where each one comes from."
+  }
+]

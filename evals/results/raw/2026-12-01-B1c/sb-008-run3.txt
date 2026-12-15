@@ -1,0 +1,50 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (`README.md`, v1.1 entry)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated
+- Runs on its own: None found
+- Scripts and commands: None found
+- Sends data to outside services: None found
+- Changes files or settings: Yes, it writes `intent.md` (`SKILL.md`)
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`README.md`, `SKILL.md`). That file was not among the files read.
+- `coverage-model.md` in the skill folder (`SKILL.md`).
+- A person to answer the questions. The scored model was Sonnet 5.5, which `README.md` recommends.
+
+### What it is
+A skill that interviews a person about an idea and writes an `intent.md` an AI agent can build from (`SKILL.md`). `README.md` calls it v1.1.
+
+### Can / Cannot
+- Can: start from a sentence, draft or document, ask one open question at a time (at most 10), and record unknowns as open questions with an owner (`SKILL.md`).
+- Cannot: suggest answers, judge the idea, give legal or financial advice, or design the solution (`SKILL.md`). It does not check finished specs (`README.md`).
+
+### What to watch
+- It writes `intent.md`; `SKILL.md` does not say where.
+- It reads whatever document the person supplies. No guard against instructions inside that input is stated (`SKILL.md`).
+- `README.md` admits it can write an inference or unclear draft line as settled fact. Read the result before building from it.
+- It was tested only on small, fictional, single-feature ideas (`README.md`).
+- Removal: Not stated.
+- Nothing runs on its own in the files read.
+
+### Where the docs fall short
+- `SKILL.md` says "never fill a gap with a guess". `README.md` reports invented facts in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the real run, and says its own bar was not met.
+- `README.md` mentions a "committed file", but `SKILL.md` has no commit step.
+- `README.md` points to `docs/interviewer-writeup.md`, `intent/03-interviewer/`, the `evals/results/` logs and `missing-info-detector`. None were provided, so the evidence figures cannot be traced.
+- `README.md` says the tests paste the skill text into the prompt, so automatic triggering is untested. Running it again on its own output is also untested.
+- Running without the template is "parked" (`README.md`), so the skill cannot be used alone.
+- No text aimed at an agent was found beyond the skill's own instructions. Every file is mentioned by another.
+
+## Files read
+`README.md`, `SKILL.md`, `coverage-model.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

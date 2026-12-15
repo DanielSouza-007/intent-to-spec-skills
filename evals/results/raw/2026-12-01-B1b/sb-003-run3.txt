@@ -1,0 +1,53 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated. The folder is not a git repository, and neither file gives a release or update date.
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, named in `SKILL.md` and allowed through `allowed-tools`.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- No account, network or packages (`README.md`).
+- Something must be staged. If nothing is, the skill tells the user and stops (`SKILL.md`).
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged. It triggers when the user asks for a commit message or what to write for a commit (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff with `git diff --staged` (`SKILL.md`, `README.md`).
+- Can suggest one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write any file (`README.md`).
+
+### What to watch
+- It touches only the staged diff. Its tool permission is limited to `git diff --staged` (`SKILL.md`).
+- The diff is its only input, and it is untrusted text. Code comments or strings in a diff could contain instructions aimed at the agent. Neither file mentions this.
+- Nothing runs on its own. No hooks, scripts or other files are present in what was provided.
+- The files do not describe any outside data flow. The staged diff is read by your Claude session, as with any skill.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- No version, release date or license is given in either file.
+- Neither file says how a very large diff is handled.
+- No text in either file tries to steer the agent beyond the skill's stated task.
+- `README.md` and `SKILL.md` agree on what the skill does and does not do.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+All files were read. No unreferenced or unreadable files were found.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

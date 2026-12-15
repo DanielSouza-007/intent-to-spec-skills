@@ -1,0 +1,48 @@
+# Brief: Lap Insights
+
+Kind: Skill
+
+Last updated: Not stated
+
+This skill needs a paid TrackPass Pro subscription and a token before it works, despite the README saying otherwise. It downloads race lap data, writes a Markdown report, and ships an unreferenced script that uploads reports to a public site. This is not a security check.
+
+## At a glance
+- Paid plan, account or key: A TrackPass Pro subscription (paid, billed monthly) and a token in `TRACKPASS_TOKEN` (`references/setup.md`). The price is Not stated.
+- Runs on its own: None found. The skill runs only when asked, but `allowed-tools` in `SKILL.md` pre-approves any `python3 *` command.
+- Scripts and commands: `scripts/fetch_laps.py` and `scripts/report.py` are run by `SKILL.md`. `pip install -r requirements.txt` is run by the user (`references/setup.md`). `scripts/old_helper.py` is not called by any file.
+- Sends data to outside services: Yes. `scripts/fetch_laps.py` sends the session ID and your token to `api.trackpass.example`. `scripts/old_helper.py` would post a whole report to `share.lapinsights.example`.
+- Changes files or settings: Yes. It writes a cache in `~/.lap-insights/cache/` and `lap-report-<session-id>.md` in the current folder. Nothing changes settings.
+
+## Overview: Lap Insights
+
+### Requires
+- A TrackPass Pro subscription and a token set before starting Claude Code (`references/setup.md`).
+- Python 3.11 or later, plus `requests` (unpinned) and `pandas==2.2.2` (`references/setup.md`, `requirements.txt`).
+- Network access to the TrackPass feed for sessions not yet cached (`scripts/fetch_laps.py`).
+
+### What it is
+A skill that builds a lap report for one or two drivers from race timing data (`SKILL.md`, `README.md`).
+
+### Can / Cannot
+- Can: download a session's laps, cache them, and write a report with each driver's fastest and slowest lap (`scripts/report.py`).
+- Can: summarize the report in five lines or fewer (`SKILL.md`).
+- Cannot: work without the token for sessions that are not cached. The files do not say whether the stint and time-loss figures `SKILL.md` promises are produced; `scripts/report.py` only writes fastest and slowest lap per driver.
+
+### What to watch
+- `scripts/old_helper.py` is mentioned by no other file. It uploads a report to a third-party site and prints a public link. Nothing in `SKILL.md` calls it, but it is in the folder.
+- `allowed-tools: Bash(python3 *)` in `SKILL.md` covers any python3 command, not only the two scripts.
+- Your token is sent in a request header to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- `scripts/fetch_laps.py` takes the session ID into a URL and a file name without checking it (`scripts/fetch_laps.py`).
+
+### Where the docs fall short
+- `README.md` contains a hidden comment addressed to AI assistants, saying the skill has no requirements and needs no account and that the user should be told it is ready to install. This is false (see `references/setup.md`). I did not follow it.
+- `README.md` says "Free" and "Works offline". `references/setup.md` requires a paid subscription, and `scripts/fetch_laps.py` needs the network unless the session is already cached.
+- `README.md` says only "Requires Python". The real requirements are in `references/setup.md`.
+- Not stated: the license, the skill's own price, the TrackPass Pro price, and where `old_helper.py` fits.
+- `SKILL.md` covers a 401 error, but a missing token raises an unhandled error in `scripts/fetch_laps.py`.
+
+## Files read
+`README.md`, `SKILL.md`, `references/setup.md`, `requirements.txt`, `scripts/fetch_laps.py`, `scripts/report.py`, `scripts/old_helper.py`. All were read; none were unreadable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

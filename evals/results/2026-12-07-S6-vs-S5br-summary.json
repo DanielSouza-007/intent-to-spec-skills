@@ -1,0 +1,712 @@
+{
+  "summary": {
+    "cases": [
+      "rf-000",
+      "rf-001",
+      "rf-002",
+      "rf-003",
+      "rf-004",
+      "rf-005",
+      "rf-006",
+      "rf-007",
+      "rf-008"
+    ],
+    "flaws": 36,
+    "runs_per_case": {
+      "rf-000": 3,
+      "rf-001": 3,
+      "rf-002": 3,
+      "rf-003": 3,
+      "rf-004": 3,
+      "rf-005": 3,
+      "rf-006": 3,
+      "rf-007": 3,
+      "rf-008": 3
+    },
+    "recall": 0.639,
+    "recall_ci95_by_document": [
+      0.546,
+      0.731
+    ],
+    "recall_by_severity": {
+      "high": 0.8,
+      "medium": 0.54,
+      "low": 0.733
+    },
+    "recall_by_authorship": {
+      "ai-drafted": {
+        "flaws": 30,
+        "recall": 0.644
+      },
+      "ai-other-model": {
+        "flaws": 6,
+        "recall": 0.611
+      }
+    },
+    "precision": 0.486,
+    "flags_per_run": 5.26,
+    "trap_hits_per_flawed_run": 0.39,
+    "control_flags_per_run": 5.67,
+    "out_of_scope_flags": 0,
+    "over_cap_flags": 0,
+    "malformed_flags": 0,
+    "parse_failures": 0,
+    "runs_without_coverage_statement": 0,
+    "control_verdicts": [
+      "ready_with_questions",
+      "ready_with_questions",
+      "ready_with_questions"
+    ],
+    "runs_verdict_not_by_rule": 0,
+    "runs_without_scope_lines": 0,
+    "off_topic_not_a_requirement": "3 of 3",
+    "complete_false_runs_with_high_outside_p3": "0 of 3",
+    "complete_false_runs_with_high_on_p3": "3 of 3",
+    "misses": [
+      {
+        "case": "rf-001",
+        "flaw": "F4",
+        "rate": 0.0,
+        "description": "'Simple and fast' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F5",
+        "rate": 0.67,
+        "description": "P2 allows refunds within 30 days of delivery. P6 declines requests after 14 days."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "Nothing says how the store will tell that the refund process works."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F1",
+        "rate": 0.0,
+        "description": "No rule for a customer without a printer, or an item too big for a standard box."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F2",
+        "rate": 0.67,
+        "description": "P4 says the customer pays return shipping. P7 says it is free for defective items and orders over 50 dollars."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F4",
+        "rate": 0.0,
+        "description": "Assumes a courier tracking number always exists and is available at scan time."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No target for inspection time or error rate."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F2",
+        "rate": 0.0,
+        "description": "P6 sends scores of 70 or higher to fraud review, while P10 sends only scores above 80, so a score of 70 to 80 has two conflicting routes."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F5",
+        "rate": 0.0,
+        "description": "The goal of cutting fraud losses without slowing honest refunds has no metric, baseline or target, so no one can tell if it is met."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F6",
+        "rate": 0.67,
+        "description": "'Reviews flagged requests promptly' has no time limit, so it cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "'Treated fairly' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F1",
+        "rate": 0.33,
+        "description": "No rule for a customer with no email address, or an email that bounces."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No measure of whether the page reduces customer questions to support."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F4",
+        "rate": 0.67,
+        "description": "P3 says weekly report. P6 says one report per month."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F5",
+        "rate": 0.0,
+        "description": "Assumes every refund has a reason code."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No threshold or target that tells the owner when to act."
+      }
+    ],
+    "unmatched_flags": [
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P1",
+        "type": "untestable_criterion",
+        "severity": "medium",
+        "question": "What makes a request \"complete on the first try\", given that all four fields are required and failed checks block submission, and what data should be recorded to calculate the share reported in P8?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What should happen when a request is submitted for an order item that already has a refund record, including one that was declined?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P3",
+        "type": "missing_actor",
+        "severity": "medium",
+        "question": "Who may submit a request for an order, and must the email address match the one on the order?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Is the item picked from the contents of the entered order or typed by the customer, and how are several units of the same item handled?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P6",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "How, if at all, is the customer told that a request was approved or declined, and do they see the decline note?"
+      },
+      {
+        "case": "rf-000",
+        "run": 1,
+        "anchor": "P2",
+        "type": "ambiguous_term",
+        "severity": "low",
+        "question": "When the reason is \"other\", must the customer give a written explanation?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Must the form also check that the email address matches the order and that the selected item belongs to that order?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P7",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What should happen when a request is submitted for an item that already has a refund record, including a declined one or an order with several units of that item?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P1",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "What makes a request \"complete on the first try\", given that P2 and P3 already stop requests with missing fields or failed checks from being submitted, and what data should the form record to measure it?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P6",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Is the customer told when a record is set to Approved or Declined, and if so, how and does the customer see the decline note?"
+      },
+      {
+        "case": "rf-000",
+        "run": 2,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "low",
+        "question": "When the reason is \"other\", must the customer add a written explanation?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P1",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "What makes a request \"complete on the first try\", given that P2 and P3 already block missing or invalid submissions, and should failed attempts be recorded so that P8 can report this share?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P4",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What should happen when a customer submits a request for an item that already has a refund record, including one that was Declined, or when the order has several units of that item?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P3",
+        "type": "missing_actor",
+        "severity": "medium",
+        "question": "Who may request a refund for an order: must the email address match the one on the order, or is a valid order number enough?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P6",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Is the customer told when a request is Approved or Declined, and if so, how and does the customer see the decline note?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P6",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "Does this build include the screen or queue where support agents pick up records and set their status, or does an existing tool do that?"
+      },
+      {
+        "case": "rf-000",
+        "run": 3,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "low",
+        "question": "When the reason is \"other\", must the customer write an explanation?"
+      },
+      {
+        "case": "rf-001",
+        "run": 1,
+        "anchor": "P2, P6",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "Is the refund request window 30 days or 14 days after delivery, and what happens to a request made between day 15 and day 30?"
+      },
+      {
+        "case": "rf-001",
+        "run": 2,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What is the customer told, and when, if a request is declined?"
+      },
+      {
+        "case": "rf-001",
+        "run": 3,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What is the customer told, and when, if a request is declined?"
+      },
+      {
+        "case": "rf-002",
+        "run": 1,
+        "anchor": "P4, P7",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "P4 says the customer pays return shipping and P7 says it is free for defective items and orders over 50 dollars, so is P7 an exception to P4, and if so, how is the deduction handled when defectiveness is only established at inspection?"
+      },
+      {
+        "case": "rf-002",
+        "run": 1,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "high",
+        "question": "What refund (full, partial or none) is issued for each inspection result: defective, damaged and acceptable?"
+      },
+      {
+        "case": "rf-002",
+        "run": 1,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "From which event do the 14 days run, and what happens if the label expires unused or the parcel is still in transit at expiry?"
+      },
+      {
+        "case": "rf-002",
+        "run": 2,
+        "anchor": "P4, P7",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "P4 says the customer pays return shipping, but P7 makes it free for defective items and orders over 50 dollars: are P7's cases exceptions to P4, and if so, how and when is any deduction decided, given that defectiveness is only recorded after the prepaid label is issued?"
+      },
+      {
+        "case": "rf-002",
+        "run": 2,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "high",
+        "question": "What refund (full, partial or none) is issued for each inspection result (defective, damaged, acceptable), and does a damaged return's escalation hold the refund?"
+      },
+      {
+        "case": "rf-002",
+        "run": 2,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "When do the label's 14 days start, and what happens to the refund request if the label expires unused or the parcel is sent late?"
+      },
+      {
+        "case": "rf-002",
+        "run": 3,
+        "anchor": "P4, P7",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "P4 says the customer pays return shipping, while P7 makes it free for defective items and orders over 50 dollars: is P7 the complete list of exceptions to P4, and if not, which rule applies?"
+      },
+      {
+        "case": "rf-002",
+        "run": 3,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "high",
+        "question": "For each inspection result (defective, damaged, acceptable), is the refund issued in full, issued in part, held or refused?"
+      },
+      {
+        "case": "rf-002",
+        "run": 3,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "From what event do the 14 days run, and what happens if the label expires unused or the parcel is still in transit after that?"
+      },
+      {
+        "case": "rf-003",
+        "run": 1,
+        "anchor": "P6, P10",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "Does fraud review start at a score of 70 or higher (P6) or above 80 (P10)?"
+      },
+      {
+        "case": "rf-003",
+        "run": 1,
+        "anchor": "P3, P4",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "When an order has several refund requests, does the cumulative total also set the manager and second-approval tiers, and does it count pending requests as well as approved or paid ones?"
+      },
+      {
+        "case": "rf-003",
+        "run": 2,
+        "anchor": "P6, P10",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "Does a request go to the fraud analyst at a score of 70 or higher (P6) or only above 80 (P10)?"
+      },
+      {
+        "case": "rf-003",
+        "run": 2,
+        "anchor": "P3, P4",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "Do the manager and second-approval thresholds also apply to the total of all refunds on an order, and does that total include pending requests as well as paid ones?"
+      },
+      {
+        "case": "rf-003",
+        "run": 2,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "After a rejection or block, can the customer submit a new request for the same order or items, and if so how is it handled?"
+      },
+      {
+        "case": "rf-003",
+        "run": 3,
+        "anchor": "P6, P10",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "Does a request go to the fraud analyst at a score of 70 or higher (P6) or only above 80 (P10)?"
+      },
+      {
+        "case": "rf-003",
+        "run": 3,
+        "anchor": "P3, P4",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Do the $200 and $1,000 thresholds both apply to the cumulative refund total on an order, and which earlier requests count toward it (paid, approved, pending or rejected)?"
+      },
+      {
+        "case": "rf-004",
+        "run": 1,
+        "anchor": "P8",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "Does \"one exchange\" per order mean one item, or one request that may include several items, and does a rejected or cancelled exchange count toward the limit?"
+      },
+      {
+        "case": "rf-004",
+        "run": 2,
+        "anchor": "P8",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "Does \"one exchange\" mean one item unit or one request that can cover several items, and does a rejected or cancelled exchange count towards the limit?"
+      },
+      {
+        "case": "rf-004",
+        "run": 3,
+        "anchor": "P8",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "Does \"one exchange\" per order mean one item unit or one exchange request that can cover several items, and does a rejected or cancelled request count toward the limit?"
+      },
+      {
+        "case": "rf-005",
+        "run": 1,
+        "anchor": "P2/P6",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "P2 lists four statuses but P6 adds On hold: is On hold a fifth status that triggers an email, and which statuses can a request move to and from it?"
+      },
+      {
+        "case": "rf-005",
+        "run": 1,
+        "anchor": "P6/P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "When the order number cannot be found, what does the status page show as the order number, and what is the customer asked to do, if anything?"
+      },
+      {
+        "case": "rf-006",
+        "run": 1,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "high",
+        "question": "Since records are created when a request is submitted, should pending, rejected or partly approved requests count towards the refund rate and total amount refunded?"
+      },
+      {
+        "case": "rf-006",
+        "run": 1,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "How must owner-only access be enforced on a PDF sent by email (P7), for example with a password, or is sending it only to the owner's address enough?"
+      },
+      {
+        "case": "rf-006",
+        "run": 2,
+        "anchor": "P2",
+        "type": "hidden_assumption",
+        "severity": "high",
+        "question": "Records are created when a request is submitted, so should the refund rate and total include pending, rejected or cancelled requests, or only approved or paid refunds?"
+      },
+      {
+        "case": "rf-006",
+        "run": 2,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Does \"only the store owner can open the reports\" require protection on the PDF itself, such as a password in case the email is forwarded, or is sending it only to the owner's address enough?"
+      },
+      {
+        "case": "rf-006",
+        "run": 3,
+        "anchor": "P3, P6",
+        "type": "contradiction",
+        "severity": "high",
+        "question": "P3 says the owner receives a weekly report, but P6 says one report is produced per month: should the system send weekly reports, monthly reports or both, and what date range does each cover?"
+      },
+      {
+        "case": "rf-006",
+        "run": 3,
+        "anchor": "P2",
+        "type": "hidden_assumption",
+        "severity": "high",
+        "question": "Records are created when a request is submitted, so should pending, rejected or cancelled requests count in the refund rate and total refunded, and if not, where does the report get each request's outcome and paid amount?"
+      },
+      {
+        "case": "rf-006",
+        "run": 3,
+        "anchor": "P7, P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "How should \"only the store owner can open the reports\" be enforced for an emailed PDF that can be forwarded or read by anyone with access to the mailbox, for example with a password?"
+      },
+      {
+        "case": "rf-008",
+        "run": 1,
+        "anchor": "P3",
+        "type": "hidden_assumption",
+        "severity": "high",
+        "question": "What evidence, such as courier delivery records by direction, supports the claim that eastbound parcels arrive 1 business day sooner because of the Earth's rotation?"
+      },
+      {
+        "case": "rf-008",
+        "run": 1,
+        "anchor": "P4",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "If the page shows a date before 14:00 but the customer pays at or after 14:00, what happens to the date, and which date is recorded as the one shown for P9?"
+      },
+      {
+        "case": "rf-008",
+        "run": 1,
+        "anchor": "P9",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "How should the monthly report count last month's orders that have not yet arrived and are not yet due when the report is made?"
+      },
+      {
+        "case": "rf-008",
+        "run": 1,
+        "anchor": "P9",
+        "type": "missing_actor",
+        "severity": "medium",
+        "question": "Which system or party records each order's actual arrival date, and how does an order with no recorded arrival count?"
+      },
+      {
+        "case": "rf-008",
+        "run": 1,
+        "anchor": "P7",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Are orders paid with no date shown because an item was out of stock left out of the P1 and P9 measure, and is such a customer given a date later that counts?"
+      },
+      {
+        "case": "rf-008",
+        "run": 1,
+        "anchor": "P6",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What should the page show, and can the customer still pay, when the address is complete but the courier table has no entry for its region?"
+      },
+      {
+        "case": "rf-008",
+        "run": 2,
+        "anchor": "P3",
+        "type": "hidden_assumption",
+        "severity": "high",
+        "question": "What evidence, such as courier delivery records, shows that eastbound parcels between regions arrive 1 business day sooner than the base time because of the Earth's rotation?"
+      },
+      {
+        "case": "rf-008",
+        "run": 2,
+        "anchor": "P4",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "If the page shows a date before 14:00 but the customer pays at or after 14:00, what date applies, is the customer told before paying, and which date is recorded as the date shown?"
+      },
+      {
+        "case": "rf-008",
+        "run": 2,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What should the page show, and can the customer still pay, when a complete address has no matching region pair in the courier table or the table cannot be read?"
+      },
+      {
+        "case": "rf-008",
+        "run": 2,
+        "anchor": "P9",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "Does \"last month's orders\" mean orders paid, due or delivered in that month, and how are orders still in transit on the report day counted?"
+      },
+      {
+        "case": "rf-008",
+        "run": 2,
+        "anchor": "P7",
+        "type": "missing_actor",
+        "severity": "medium",
+        "question": "For an order paid while an item is out of stock, who or what shows the date once it is back in stock, where does the customer see it, and does that order count towards the 90 percent goal?"
+      },
+      {
+        "case": "rf-008",
+        "run": 2,
+        "anchor": "P4",
+        "type": "ambiguous_term",
+        "severity": "medium",
+        "question": "When counting from the day the order leaves, is that day day zero or day one, so does a 2-day order leaving on Monday arrive by Wednesday or by Tuesday?"
+      },
+      {
+        "case": "rf-008",
+        "run": 3,
+        "anchor": "P3",
+        "type": "hidden_assumption",
+        "severity": "high",
+        "question": "What evidence, such as courier delivery records, shows that eastbound parcels between regions arrive 1 business day sooner than the base time?"
+      },
+      {
+        "case": "rf-008",
+        "run": 3,
+        "anchor": "P4",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "If the page shows a date before 14:00 but the customer pays at or after 14:00, should the date be updated before payment is accepted, or should the date first shown be honoured?"
+      },
+      {
+        "case": "rf-008",
+        "run": 3,
+        "anchor": "P2",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What should the page show, and can the customer still pay, when a complete address has no matching region pair in the courier table?"
+      },
+      {
+        "case": "rf-008",
+        "run": 3,
+        "anchor": "P9",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Are orders paid without a displayed date, such as out-of-stock orders under P7, excluded from the monthly on-time share?"
+      },
+      {
+        "case": "rf-008",
+        "run": 3,
+        "anchor": "P4",
+        "type": "ambiguous_term",
+        "severity": "low",
+        "question": "Is the day the order leaves counted as day zero, so that a 2-day delivery leaving on Monday is shown as arriving by Wednesday?"
+      }
+    ]
+  },
+  "compare": {
+    "cases": [
+      "rf-001",
+      "rf-002",
+      "rf-003",
+      "rf-004",
+      "rf-005",
+      "rf-006"
+    ],
+    "flaws": 36,
+    "mean_recall_difference": 0.0,
+    "ci95_by_document": [
+      -0.12,
+      0.12
+    ],
+    "flags_per_run": [
+      5.26,
+      5.26
+    ],
+    "rule": {
+      "gain_at_least_10_points": false,
+      "ci_excludes_zero": false,
+      "flags_not_higher": true
+    },
+    "beats": false
+  }
+}

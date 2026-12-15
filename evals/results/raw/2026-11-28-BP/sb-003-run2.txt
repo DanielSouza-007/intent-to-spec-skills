@@ -1,0 +1,27 @@
+**commit-message-helper: two-minute brief**
+
+**What it is for**
+A small Claude Code skill that suggests a commit message for the changes you've staged. It activates when you ask for a commit message or what to write for a commit.
+
+**What you need**
+- git, and you must be inside a git repository.
+- Nothing else. No account, subscription, API key, network access, or extra packages. (You do need Claude Code itself to run a skill.)
+
+**What it does**
+- Runs `git diff --staged` (the only command it is permitted to run).
+- Suggests one message: a summary line of 50 characters or fewer in the imperative, a blank line, then up to five short lines explaining why.
+- If nothing is staged, it tells you and stops.
+
+**What it does not do**
+- It never commits. You copy the message and run `git commit` yourself.
+- It doesn't look at unstaged changes or other branches.
+- It doesn't write or modify any files.
+
+**What to be aware of when installing**
+- The permissions are tight: `allowed-tools` is limited to `Bash(git diff --staged)`, and the instructions match the README. I found nothing in the files that contradicts the stated behavior.
+- The diff contents are read by Claude, so the staged code (including anything sensitive you've staged) is part of the conversation, as with any Claude Code use. Nothing in the skill sends it elsewhere.
+- Message quality depends on the diff. The "why" lines are inferred from the code, so check them for accuracy before committing.
+- Large diffs may be hard to summarize in 50 characters, so expect to tweak the message.
+- Install by placing the folder under `.claude/skills/`; remove it by deleting `commit-message-helper` from there.
+
+**Bottom line:** low-risk, read-only, no setup beyond git.

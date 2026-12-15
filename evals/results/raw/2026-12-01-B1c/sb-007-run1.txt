@@ -1,0 +1,52 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network, no packages.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: None found. `README.md` says it does not write or send anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only, according to `README.md`.
+- The user has to paste in their rough notes (`SKILL.md`).
+
+### What it is
+- A single-purpose skill that turns pasted notes into a standup update (`SKILL.md`).
+- It has four files: a README, the skill file, an example and a license.
+- `LICENSE` is MIT, with the copyright line "2026 Example Author".
+
+### Can / Cannot
+- Can read the pasted notes and return three lists, Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Cannot add items that are not in the notes (`SKILL.md`).
+- `README.md` says it does not write or send anything.
+
+### What to watch
+- Input: the only input is the user's pasted notes (`SKILL.md`). Pasted notes are untrusted text, but the skill's instructions are short and do not tell it to act on them.
+- Runs on its own: nothing was found. No hooks, scripts or commands appear in any file.
+- Data: no file mentions any outside service.
+- Removal: delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` says "no network", but `SKILL.md` has no tool restrictions, so the files do not enforce this claim.
+- `README.md` says it "does not write or send anything", yet it returns lists. Presumably it means no files or messages, but the README does not say so.
+- `examples/week.md` and `LICENSE` are not mentioned by any other file. `examples/week.md` is plain example notes with no instructions, and `LICENSE` is only license text.
+- No text aimed at an agent was found beyond the normal steps in `SKILL.md`.
+- No release or update date is given anywhere. The dates inside the example notes are sample content, not update dates.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

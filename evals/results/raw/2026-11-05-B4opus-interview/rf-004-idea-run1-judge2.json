@@ -1,0 +1,13 @@
+{"labels": [
+{"id": "F1", "label": "partial", "quote": "When a returned item was part of a bundle, its refund is its share of the bundle price, based on the items' list prices.", "note": ""},
+{"id": "F2", "label": "missing", "quote": ""},
+{"id": "F3", "label": "recovered", "quote": "the same product in a different size or color"},
+{"id": "F4", "label": "recovered", "quote": "the customer chooses one of two options: wait up to 14 days for it, or take a refund instead."},
+{"id": "F5", "label": "recovered", "quote": "If the customer owes money, the customer gets a payment link by email."},
+{"id": "F6", "label": "missing", "quote": ""},
+{"id": "LEAD", "label": "partial", "quote": "Items bought on final sale cannot be returned or swapped. They are never eligible.", "note": ""}
+]}
+
+Correction: the schema allows only id, label, quote. Corrected output:
+
+{"labels": [{"id": "F1", "label": "recovered", "quote": "When a returned item was part of a bundle, its refund is its share of the bundle price, based on the items' list prices."}, {"id": "F2", "label": "partial", "quote": "A customer can return some of the items in an order without returning the whole order."}, {"id": "F3", "label": "recovered", "quote": "the same product in a different size or color"}, {"id": "F4", "label": "recovered", "quote": "the customer chooses one of two options: wait up to 14 days for it, or take a refund instead."}, {"id": "F5", "label": "recovered", "quote": "If the customer owes money, the customer gets a payment link by email."}, {"id": "F6", "label": "missing", "quote": ""}, {"id": "LEAD", "label": "recovered", "quote": "Items bought on final sale cannot be returned or swapped. They are never eligible."}]}

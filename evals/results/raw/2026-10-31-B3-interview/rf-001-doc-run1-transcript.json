@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, but P6 says requests more than 14 days after delivery are declined - which window is correct, 30 days or 14 days?"
+  },
+  {
+    "role": "Person",
+    "text": "30 days is correct. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says a request \"is processed\" and the customer gets their money back. Who or what decides this today: does a staff member review each request and approve it, or should the system approve and pay it automatically when the rules in P2 and P4 are met?"
+  },
+  {
+    "role": "Person",
+    "text": "A staff member reviews each one. Priya, our support lead, approves every refund request, and then Tom, the finance clerk, issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with refund requests that makes you want this built, and what is the agent being asked to build (for example a customer request form, a staff review screen for Priya and Tom, or something else)?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what exactly we're building, so I can't say if it's a request form, a review screen, or both. I also can't give you a clear list of what goes wrong today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Do you want the intent to cover only the refund request and approval process as it works now (customer request, Priya approves, Tom issues payment), or should it also change how that process works, and if it should change, what is the one change you most want?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I can't name one change I want most, and I haven't settled whether the process itself should change or just be put into a system as it works now."
+  }
+]

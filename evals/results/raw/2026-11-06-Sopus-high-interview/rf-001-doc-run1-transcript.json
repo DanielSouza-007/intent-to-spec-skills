@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, but P6 says requests received more than 14 days after delivery are declined. Which period is the real limit?"
+  },
+  {
+    "role": "Person",
+    "text": "The real limit is 30 days from delivery. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said gift purchases are a bit of a headache. What goes wrong when a refund is requested for a gift purchase?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can request the refund, not the buyer. It gets paid as store credit to the recipient, not back to the buyer's card. That conflicts with P7, which says refunds go to the original payment method."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says that after a customer submits a request, it \"is processed\". Who does that processing?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every refund request. Then Tom, the finance clerk, issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer asks Northwind Goods for a refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a specific list of what goes wrong. I haven't written it down or tracked it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says items must be returned in \"reasonable condition\". What does \"reasonable condition\" mean at Northwind Goods?"
+  },
+  {
+    "role": "Person",
+    "text": "Reasonable condition means unused, with the original tags and packaging. Opened electronics count as used."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to a refund request when the returned item is not in reasonable condition?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. The draft doesn't say what happens in that case."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says the refund experience must feel \"simple and fast\" for customers. How will you tell that it does?"
+  },
+  {
+    "role": "Person",
+    "text": "A customer should be able to submit a request in under 3 minutes. The refund should be issued within 5 business days of approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 makes the refund amount depend on whether a returned item is in reasonable condition and whether it is defective. Who inspects the returned item and makes that call?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who inspects the returned items. The draft doesn't say."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The 30-day limit counts from the date of delivery. Where does Northwind Goods get the delivery date for an order?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided where the delivery date comes from. The draft doesn't say."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says items must be returned. At what point does the item come back, relative to Priya approving the request and Tom issuing the money?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. The draft does not say when the item comes back relative to approval and payment."
+  }
+]

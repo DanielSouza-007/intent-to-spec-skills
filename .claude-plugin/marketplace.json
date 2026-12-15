@@ -1,0 +1,12 @@
+{
+  "name": "intent-to-spec",
+  "description": "Skills for the step before an AI agent builds.",
+  "owner": { "name": "DanielSouza-007" },
+  "plugins": [
+    {
+      "name": "intent-to-spec",
+      "source": "./",
+      "description": "intent-interviewer, missing-info-detector and skill-brief"
+    }
+  ]
+}

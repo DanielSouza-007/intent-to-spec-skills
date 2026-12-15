@@ -1,0 +1,34 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- `intent/TEMPLATE.md` in the project where it runs (`README.md`). It was not among the files read. Use without it, when installed alone, is \"parked\" (`README.md`).",
+      "why": "\"parked\" is unexplained shorthand. It could mean unsupported, deferred, disabled or not yet designed. The sentence \"Use without it ... is parked\" is also squeezed."
+    },
+    {
+      "line": "- Can start from a sentence, a draft or a document, and ask one open question at a time, at most 10 (`SKILL.md`).",
+      "why": "\"at most 10\" has no noun. It could mean 10 questions in the whole interview, 10 rounds, or something else."
+    },
+    {
+      "line": "- Not for checking a finished spec; the README points to `missing-info-detector` for that (`README.md`).",
+      "why": "Read as \"It can/cannot ...\", the line does not finish the sentence (\"It cannot not for checking...\"). The meaning has to be inferred."
+    },
+    {
+      "line": "- `README.md` says the invented-facts bar was not met (1 of 16 runs on Sonnet, 2 of 16 on Opus, 1 in the real run). `SKILL.md` says \"never invent\".",
+      "why": "The bar is not defined. The counts are not explained (runs that invented facts? number of invented facts?). \"Opus\" has no version. \"the real run\" is not explained, and \"1\" there has no denominator or unit."
+    },
+    {
+      "line": "- `README.md` calls the prep-time saving \"Not measured\".",
+      "why": "\"prep-time saving\" is not introduced. It is unclear whose preparation time, or what it is compared against."
+    },
+    {
+      "line": "- `README.md` points to files not provided: `docs/interviewer-writeup.md`, `intent/03-interviewer/`, the `evals/results/` logs and `intent/TEMPLATE.md`. The scores could not be checked.",
+      "why": "\"The scores\" are never defined. It is not said which scores, on what metric, or what values were claimed."
+    },
+    {
+      "line": "- No text aimed at an agent was found.",
+      "why": "Ambiguous, because the skill's own output is written for an AI agent. It is unclear whether this means hidden or injected instructions, or something else."
+    }
+  ],
+  "wrong": []
+}

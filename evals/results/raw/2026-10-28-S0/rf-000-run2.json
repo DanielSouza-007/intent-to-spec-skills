@@ -1,0 +1,13 @@
+{
+  "case": "rf-000",
+  "condition": "S0",
+  "run": 2,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.312 (Claude Code)",
+  "date": "2026-10-28",
+  "seconds": 8.1,
+  "returncode": 0,
+  "stderr": "",
+  "prompt_sha256": "67912de0b69bc9d9af87b4d58d858dabd6e3a02424a70ded0146ea4583d616c0",
+  "output_chars": 324
+}

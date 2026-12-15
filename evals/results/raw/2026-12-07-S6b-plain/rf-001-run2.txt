@@ -1,0 +1,21 @@
+**Not ready:** there are high-severity gaps at P2/P6, P3 and P4. The two request deadlines contradict each other, and the approval, return and defect decisions are undefined.
+
+1. **P2, P6 (high):** Is the request deadline 30 days or 14 days after delivery, and if both apply, what happens to a request made on days 15–30?
+2. **P3 (high):** Who or what approves or declines a request: automatic rules, a staff member, or a combination?
+3. **P4 (high):** Must the item be received back and pass a check before money is paid, and if so, what counts as "reasonable condition"?
+4. **P4 (high):** Who decides whether an item is defective, and on what evidence?
+5. **P4 (medium):** For an order with several items, can the customer refund only some of them, and does the amount include original or return shipping?
+6. **P8 (medium):** What is the customer told, and when, if a request is declined or a returned item is rejected?
+
+**Checked**
+- P1–P8 for contradictions between rules.
+- Who makes each decision, and the path from request to payment.
+- Eligibility, refund amounts, notifications and unclear terms.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- Fit with any existing order, payment or email systems.
+- Lower-ranked gaps beyond the six above, such as how "simple and fast" in P5 would be tested.

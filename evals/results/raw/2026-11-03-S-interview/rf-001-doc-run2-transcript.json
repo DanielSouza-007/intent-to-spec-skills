@@ -1,0 +1,74 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, and P6 says requests received more than 14 days after delivery are declined, so what is the rule for how long after delivery a customer can request a refund?"
+  },
+  {
+    "role": "Person",
+    "text": "The rule is 30 days from delivery. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says a request \"is processed\" after the customer submits it, so who does that processing?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every refund request. Then Tom, the finance clerk, issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said gift purchases are a headache, so what happens with a refund request on a gift purchase that the rules in this draft do not cover?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can request the refund. It is paid as store credit to the recipient, not to the buyer's card."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says the refund experience must feel \"simple and fast\" for customers, so how will you tell that it worked, and who will check it?"
+  },
+  {
+    "role": "Person",
+    "text": "A customer should be able to submit a request in under 3 minutes, and the refund should be issued within 5 business days of approval. Overall, refund-related support emails should drop by half within 3 months of launch. I have not decided who will check it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says items must be returned in \"reasonable condition\", so what does \"reasonable condition\" mean for a returned item?"
+  },
+  {
+    "role": "Person",
+    "text": "Reasonable condition means unused, with the original tags and packaging. Opened electronics count as used."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 gives the full price back for a \"defective\" item, so how is an item judged to be defective, and by whom?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how that works. I have not set who judges whether an item is defective or what counts as proof."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer asks Northwind Goods for a refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't looked into what goes wrong today, so I can't say."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says items must be returned, so where does the return of the item fit in the process relative to Priya's approval and Tom issuing the refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I haven't worked out whether the item has to arrive back before Priya approves or before Tom issues the money."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does Priya check before she approves or declines a refund request?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what Priya checks. I know she approves every request, but I have not set out what she looks at before she says yes or no."
+  }
+]

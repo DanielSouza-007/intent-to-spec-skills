@@ -1,0 +1,19 @@
+**Verdict: `not_ready`.** P1 and P8 set a target for requests that "arrive complete on the first try", but the document does not define that, and this is the one high-severity gap.
+
+1. **P1, P8 · high:** What counts as "complete on the first try", given that P3 and P4 only create a record when all checks pass, and should blocked attempts be recorded so the share can be calculated?
+2. **P3 · medium:** Must the email address match the one on the order, or can anyone who has a valid order number request a refund for it?
+3. **P2, P3 · medium:** How does the customer identify the item, and must the form check that it belongs to the entered order?
+4. **P4, P7 · medium:** What should happen when a request is submitted for an item that already has a refund record, including a declined one?
+5. **P6 · medium:** Is the customer told when a record is set to Approved or Declined, and if so, how and with what content (such as the decline note)?
+6. **P6 · medium:** Is the screen or tool where support agents view records and set their status part of this build, or does it already exist?
+
+**Checked**
+- P1 to P8, for missing actors, edge cases, ambiguous terms, testability, success measures, contradictions and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection rules on refunds, including the 30-day window.
+- How this fits with existing order, payment or support systems.
+- Privacy, security and accessibility requirements beyond the questions above.

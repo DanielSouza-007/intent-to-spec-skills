@@ -1,0 +1,26 @@
+{
+  "skill": "missing-info-detector",
+  "written": "2026-12-01, by Claude, before the first trigger run (intent 11, plan P7)",
+  "queries": [
+    {"id": "t01", "should_trigger": true, "query": "Here's the requirement for our refund feature. What's missing before we hand it to Claude to build?\n\nP1. Customers can ask for a refund within 30 days.\nP2. Refunds are reviewed and paid back to the original card.\nP3. Large refunds need approval."},
+    {"id": "t02", "should_trigger": true, "query": "is this ok?\n\nThe app shows nearby events on a map. Users can filter by date. Results load fast."},
+    {"id": "t03", "should_trigger": true, "query": "Check intent/03-interviewer/intent.md for gaps an agent would have to guess at."},
+    {"id": "t04", "should_trigger": true, "query": "Is this spec ready for an AI agent to build from, or not? Spec: The export job runs nightly and emails a CSV of new orders to finance. If it fails, someone is told."},
+    {"id": "t05", "should_trigger": true, "query": "what's unclear or contradictory in this? 'Members get free shipping over $50. Orders under $60 pay a flat $5 shipping fee.'"},
+    {"id": "t06", "should_trigger": true, "query": "Before I give this ticket to a coding agent, can you tell me what questions it would have to guess the answer to? Ticket: Add a password reset link to the login page. The link expires after a while."},
+    {"id": "t07", "should_trigger": true, "query": "Review my requirements doc for holes. Just the important ones please, not a long list.\n\n1. The kiosk lets visitors check in.\n2. Staff are notified.\n3. Visitor data is deleted later."},
+    {"id": "t08", "should_trigger": true, "query": "Can you sanity check this intent before I start building? What did I forget?\n\nProblem: people miss team meetings. Outcome: a bot reminds them. Constraints: free tools only."},
+    {"id": "t09", "should_trigger": true, "query": "Find the gaps in this user story: As a shopper I want to save items for later so I can buy them another day."},
+    {"id": "t10", "should_trigger": true, "query": "Is this requirement complete enough? 'The system shall process uploaded invoices and flag suspicious ones for review.'"},
+    {"id": "n01", "should_trigger": false, "query": "Write acceptance criteria for this ticket: Add a password reset link to the login page. The link expires after 24 hours."},
+    {"id": "n02", "should_trigger": false, "query": "I have an idea for an app that reminds people about team meetings. Interview me about it, one question at a time, and write it up as an intent."},
+    {"id": "n03", "should_trigger": false, "query": "Is this spec correct? It says light travels faster in water than in air, so our underwater sensor will be quicker."},
+    {"id": "n04", "should_trigger": false, "query": "Write the spec.md from intent/03-interviewer/intent.md."},
+    {"id": "n05", "should_trigger": false, "query": "What does the plugin in ~/Downloads/some-plugin do and what does it need before I install it?"},
+    {"id": "n06", "should_trigger": false, "query": "Remove the names and emails from notes.md before I share it with the vendor."},
+    {"id": "n07", "should_trigger": false, "query": "Proofread this paragraph for grammar: The system shall process uploaded invoices and flags suspicious ones for review."},
+    {"id": "n08", "should_trigger": false, "query": "Summarize this requirement in one sentence for my manager: The export job runs nightly and emails a CSV of new orders to finance."},
+    {"id": "n09", "should_trigger": false, "query": "Break this spec into tickets for the team: The kiosk lets visitors check in, staff are notified, and visitor data is deleted after 30 days."},
+    {"id": "n10", "should_trigger": false, "query": "Review this Python function for bugs:\n\ndef refund(amount):\n    if amount > 100:\n        return approve(amount)\n    return pay(amount)"}
+  ]
+}

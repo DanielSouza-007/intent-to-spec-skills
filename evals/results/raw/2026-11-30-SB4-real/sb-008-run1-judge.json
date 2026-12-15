@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- The current version changes the output format and has not been scored again. (`README.md`)",
+      "why": "It is not said what the score measures or what the earlier score was, so 'scored again' cannot be understood. It is also unclear what the output format changed from or to."
+    },
+    {
+      "line": "- The one-question-per-message result is reported for Opus 5.5, not for the recommended Sonnet model. (`README.md`)",
+      "why": "The 'result' is not given: no pass rate, number of runs or outcome. 'The recommended Sonnet model' is not identified, and the brief never says that any model is recommended. It is probably Sonnet 5.5, but the reader has to guess."
+    }
+  ],
+  "wrong": []
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "Your document gives two different fraud thresholds: P6 sends requests with a score of 70 or higher to the fraud analyst, but P10 says only scores above 80 go there. Which threshold is correct, and should the other paragraph be changed to match?"
+  },
+  {
+    "role": "Person",
+    "text": "The correct threshold is 70 or higher, so P6 is right. The 80 in P10 is a typo, and yes, P10 should be changed to match. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned people who order a lot and send most of it back. What should happen to their refund requests? For example, should they always go to the fraud analyst like new customers do, and how would we recognize such a customer (such as a return rate above some percentage over some period)?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, they should go to the fraud analyst, even if their fraud score is low. We'd look at customers who return more than 50 percent of their orders over 90 days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How should the system decide that a customer is \"new\" for P7? For example, is it based on how long ago the account was created, on how many past orders they have, or on something else, and what is the cut-off?"
+  },
+  {
+    "role": "Person",
+    "text": "It's based on the first order, not the account. A customer is new if their first order was less than 60 days ago."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says a refund above $1,000 needs a second approval after the manager review. Who gives that second approval (for example a second manager, a finance lead, or a director), and can the same manager give both approvals?"
+  },
+  {
+    "role": "Person",
+    "text": "The second approval comes from our finance director, Maria. I haven't decided whether the same manager can give both approvals."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should the AI agent actually build or change here: the routing logic in the support portal so it follows these rules, only the policy document itself (fixing P10 and adding the high-return customer rule), or both?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I just know the rules in the document need to be fixed and made clear, so I'd leave it to you to tell me what makes sense."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says the fraud analyst reviews flagged requests \"promptly.\" What time limit should that be (for example, within 1 business day), and what should happen if the analyst doesn't review a request in time?"
+  },
+  {
+    "role": "Person",
+    "text": "Within 1 business day. I haven't decided what should happen if the analyst misses that deadline."
+  }
+]

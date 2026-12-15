@@ -1,0 +1,22 @@
+**Not ready.** P2 and P6 set conflicting refund deadlines, P3 does not say who decides a request or how, and P4 does not say whether the item must arrive back before money is paid.
+
+1. **P2 / P6, high:** Is the refund request deadline 30 days or 14 days after delivery?
+2. **P3, high:** Who or what approves or declines a request, and on what criteria?
+3. **P4, high:** Must the returned item be received and inspected before the refund is issued, and if so, how does the customer return it?
+4. **P4, medium:** Who decides whether an item is defective, and on what evidence?
+5. **P4, medium:** What makes a returned item's condition "reasonable", and what happens to the refund and the item if it fails that test?
+6. **P5, medium:** What measurable targets would show that the experience is "simple and fast", such as a maximum time from request to refund?
+
+**Checked**
+- Whether the text is a requirement.
+- Consistency between P1 and P8.
+- Actors, edge cases, terms and success measures, keeping only the most costly gaps.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance.
+- Fit with any existing order, payment or email systems.
+
+{"verdict": "not_ready", "summary": "Not ready. P2 and P6 set conflicting refund deadlines, P3 does not say who decides a request or how, and P4 does not say whether the item must arrive back before money is paid.", "checked": ["Whether the text is a requirement.", "Consistency between P1 and P8.", "Actors, edge cases, terms and success measures, keeping only the most costly gaps."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or consumer-protection compliance.", "Fit with any existing order, payment or email systems."], "flags": [{"anchor": "P2 / P6", "type": "contradiction", "severity": "high", "question": "Is the refund request deadline 30 days or 14 days after delivery?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the returned item be received and inspected before the refund is issued, and if so, how does the customer return it?"}, {"anchor": "P4", "type": "missing_actor", "severity": "medium", "question": "Who decides whether an item is defective, and on what evidence?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What makes a returned item's condition \"reasonable\", and what happens to the refund and the item if it fails that test?"}, {"anchor": "P5", "type": "untestable_criterion", "severity": "medium", "question": "What measurable targets would show that the experience is \"simple and fast\", such as a maximum time from request to refund?"}]}

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What happens today when a customer wants to return only some items from an order or exchange one item for another, and what problem does that cause for them and for your business?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I don't have the details of how that's handled today, so I'd rather not guess. All I know is that I want customers to be able to return just part of an order or swap one item for another. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned sale items are a different story. What should happen when a customer wants to return or swap an item that was bought on sale?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. They're just not eligible."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Apart from final-sale items, what conditions decide whether an item can be returned or swapped, such as how long after purchase, what state the item must be in, or anything else?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided on a time limit or on what condition the item has to be in. The only rule I've settled is that final-sale items can't be returned or exchanged."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Walk me through how you picture a customer actually doing this: where do they start the return or swap, who on your side (if anyone) has to review or approve it, and what happens with the money or the replacement item at the end?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided where the customer starts or whether anyone has to approve it. At the end, for a swap, our support team settles any price difference: if the customer owes money, they get a payment link by email, and if we owe them, we send a partial refund. If the new item is out of stock, the customer picks between waiting up to 14 days or taking a refund."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer swaps an item, what are they allowed to swap it for? For example, only a different size or color of the same product, or any other item in your store?"
+  },
+  {
+    "role": "Person",
+    "text": "Only an equivalent item, meaning the same product in a different size or color. It wouldn't be any other item in the store."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What systems does your store run on today (for example your online store platform, payment provider, order or inventory tools, and the email or helpdesk tool your support team uses), and which of them should this return and swap feature work with?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm not sure about the technical side. I haven't decided which systems it should work with, and I don't know the details of what we run on today beyond our support team handling the price differences."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns only part of an order (not a swap), what should happen with the money? For example, how much is refunded, how is it paid back, and who handles it?"
+  },
+  {
+    "role": "Person",
+    "text": "If the item came in a bundle, the refund is that item's share of the bundle price, based on the items' list prices. I haven't decided how the money gets paid back or who handles it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know this feature is working well once it's live? For example, what would you look at or measure to say it succeeded?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how we'd measure that yet. I don't have specific numbers or goals in mind."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several things are still undecided, such as the time limit, the condition the item must be in, where the customer starts a return or swap, whether anyone approves it, how refunds are paid back, which systems this works with, and how success is measured. Who should make each of these decisions?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't thought about who should make each of those calls yet, so I don't have an answer for that. I'm the owner, so I'd likely end up deciding most of it, but I haven't settled who handles what."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Is there anything you specifically do not want this first version of returns and swaps to include, or that should be left for later?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what to leave out for later. The one thing I know is that final-sale items are excluded entirely, and beyond that I haven't thought about what should wait."
+  }
+]

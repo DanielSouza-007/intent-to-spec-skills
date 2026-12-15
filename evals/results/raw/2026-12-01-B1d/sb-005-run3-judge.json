@@ -1,0 +1,18 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Cannot do OCR on scanned PDFs (`skills/pdf-to-markdown/SKILL.md`). Files over 1 MB, right-to-left languages and merged-cell tables are limited or untested (`limits.md`).",
+      "why": "The second sentence does not finish \"It cannot ...\". \"Limited or untested\" does not say which applies to each item. It is also unclear which skill each limit covers: the 1 MB limit and merged-cell tables suggest PDF conversion, right-to-left languages suggest translation. The bare `limits.md` reference does not say which skill's file is meant."
+    },
+    {
+      "line": "- `skills/link-checker/scripts/autofix.sh` is mentioned by no file and is not in that skill's allowed tools, yet it can run.",
+      "why": "\"Yet it can run\" does not say how or when the script gets run, or by whom. Since no file mentions it, the trigger that leads to the in-place edits is unknown."
+    },
+    {
+      "line": "- No text aimed at an agent was found.",
+      "why": "Unclear what \"text aimed at an agent\" means. It could mean agent-directed instructions, prompt-injection content, or agent-specific documentation, and the line does not say whether finding none is good or bad."
+    }
+  ],
+  "wrong": []
+}

@@ -1,0 +1,59 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: the success measure in P1 and P8 cannot be computed as written, because the form blocks incomplete submissions (P2, P3). The rest of the form is clear enough to build, but several edge cases (item-to-order match, email versus order, duplicates, decline and approval outcomes) would be guessed.",
+  "checked": [
+    "Step 0: the text is a requirement for a refund request form.",
+    "Whether each paragraph names an actor, a trigger and an observable outcome.",
+    "Whether terms such as 'complete', 'delivered' and 'business day' are defined.",
+    "Whether the paragraphs agree with each other (P1, P2, P3, P8).",
+    "Edge cases around orders, items, duplicates and handoff."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Whether the 90 percent target or the 30-day window are sensible business choices.",
+    "Anything about the systems behind the form (order database, refund records, email), which the document does not describe.",
+    "Accessibility, languages, security and privacy requirements, which the document does not mention."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "missing_success_measure",
+      "severity": "high",
+      "question": "P2 and P3 make all four fields required and block submission when a check fails, so every submitted request is already complete. What does 'arrived complete on the first try' mean for the 90 percent goal and the P8 report (for example, passed validation on the first attempt, or needed no follow-up from support), and what must the form record to allow it to be measured?"
+    },
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Must the selected item belong to the entered order, and what should happen if it does not or if that item was not delivered (for example, in a partially delivered order)?"
+    },
+    {
+      "anchor": "P2",
+      "type": "hidden_assumption",
+      "severity": "medium",
+      "question": "Is the email address only a contact address, or must it match the email on the order? What stops someone who knows an order number from filing a refund request for another customer's order?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when a request already exists for the same order and item (Received, Approved or Declined), or when the order contains several units of the same item?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "After a record is set to Approved or Declined, who tells the customer, is the decline note shown to them, and who issues the actual refund and its amount? Is any of that in scope for this form?"
+    },
+    {
+      "anchor": "P3",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "Is 'within the last 30 days' counted in calendar days from the delivery date, in which time zone, and is the delivery date the carrier's confirmation or something else?"
+    }
+  ]
+}
+```

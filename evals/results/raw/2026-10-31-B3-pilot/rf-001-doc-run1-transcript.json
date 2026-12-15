@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, but P6 says requests received more than 14 days after delivery are declined. Which window is correct: 30 days, 14 days, or something else?"
+  },
+  {
+    "role": "Person",
+    "text": "The correct window is 30 days from delivery. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says a request \"is processed and the customer gets their money back\", but P4 says items must be returned in reasonable condition. Does the refund wait until the item is received and checked, or is it issued as soon as the request is approved?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided whether we wait for the item to arrive and be checked first. What I do know is that Priya approves every request, and the refund should be issued within 5 business days of that approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer asks for a refund, and what does it cost Northwind (for example time, money, or lost customers)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have figures on what it costs us today, so I can't give you a number. I don't know exactly what goes wrong either, beyond the fact that it is not simple or fast enough for customers."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does a customer ask for a refund today (for example by email, a web form, or a phone call), and is this document meant to replace that process or to describe it for the first time?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm not sure how customers ask today, so I can't say whether this replaces the current process or describes it for the first time. I'd have to check, and I haven't decided how requests should be submitted going forward."
+  }
+]

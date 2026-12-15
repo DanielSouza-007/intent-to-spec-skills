@@ -1,0 +1,67 @@
+# Brief: docs-toolkit
+
+Kind: Repo of skills (five skills)
+
+Last updated: Not stated (`LICENSE` gives only the year 2026)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: A DeepL API key for `translate-docs`. The free plan allows 500,000 characters a month and Pro is paid per character (`skills/translate-docs/references/limits.md`). Other skills: Not stated.
+- Runs on its own: None found. Each skill starts when the user asks.
+- Scripts and commands: `convert.sh`, `translate.py`, `docker run`, `curl`, `git log`, and `autofix.sh`, which no file mentions.
+- Sends data to outside services: Yes. `translate.py` posts document text to `api.deepl.example`. `link-checker/SKILL.md` requests every outside link. `rendering.md` pulls a Docker image of about 400 MB on first run.
+- Changes files or settings: Yes. It writes `.md`, `.svg`, `CHANGELOG.md` and `link-report.md` files. `autofix.sh` edits docs in place.
+
+## Overview: docs-toolkit
+### Requires
+- Claude Code, and git for `changelog-writer` (`README.md`).
+- Needed but missing from `README.md`: `pdftotext` from poppler (`convert.sh`), Docker (`rendering.md`), Python 3 and `requests` (`translate.py`), curl, and the DeepL key.
+### What it is
+Five documentation helpers for Claude Code, MIT licensed, by Harbor Docs Collective (`LICENSE`).
+### Can / Cannot
+- Can: convert PDFs to Markdown, draw Mermaid diagrams as SVG, write changelog entries, translate Markdown, and list broken links.
+- Cannot: read scanned PDFs (no OCR, `pdf-to-markdown/SKILL.md`), handle files over 1 MB, or reliably translate right-to-left languages (`limits.md`).
+### What to watch
+- `README.md` says "All local. Nothing leaves your machine." That is false for `translate-docs` and `link-checker`, and `diagram-maker` needs a download.
+- `Bash(curl *)` and `Bash(docker run *)` in the `allowed-tools` lines accept any arguments.
+### Where the docs fall short
+- The README's requirements list leaves out most of the tools above.
+- `link-checker/scripts/autofix.sh` is not mentioned anywhere. It rewrites links in place with `sed -i ''` (macOS syntax) and reads `|`-separated lines, while `SKILL.md` describes a different report format.
+- `translate.py` does not enforce the 1 MB limit in `limits.md`.
+
+## Skill: pdf-to-markdown
+### Requires
+- `pdftotext` (`scripts/convert.sh`).
+### What to watch
+- It saves `<file>.md` next to the PDF. Whether it overwrites an existing file is Not stated.
+
+## Skill: diagram-maker
+### Requires
+- A running Docker engine (`references/rendering.md`).
+### What to watch
+- It mounts the current folder into a third-party container, `minlag/mermaid-cli`, which the file calls "official". That was not checked.
+
+## Skill: changelog-writer
+### Requires
+- git.
+### What to watch
+- Step 5 creates `CHANGELOG.md` if it is missing, but `allowed-tools` lists Edit and not Write.
+
+## Skill: translate-docs
+### Requires
+- `DEEPL_API_KEY`, Python 3, and `requests`.
+### What to watch
+- Every non-code part of the file goes to `api.deepl.example`, and the key is sent in a header.
+
+## Skill: link-checker
+### Requires
+- curl.
+### What to watch
+- It contacts every outside link in your docs, and `autofix.sh` can edit files if someone runs it.
+
+## Files read
+All 12 files shown: `README.md`, `LICENSE`, five `SKILL.md` files, `convert.sh`, `rendering.md`, `translate.py`, `limits.md`, `autofix.sh`. No instructions aimed at the reader were found.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

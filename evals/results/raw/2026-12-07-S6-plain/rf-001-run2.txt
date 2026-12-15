@@ -1,0 +1,20 @@
+**not_ready:** the high-severity gaps are in P2/P6, P3 and P4. The refund window contradicts itself, and the approval and return steps are not defined.
+
+1. **P2, P6 (high):** Is the refund window 30 days or 14 days from delivery, and if both apply, to which cases?
+2. **P3 (high):** Who or what approves or declines a request: automatic rules, a named staff role, or both?
+3. **P4 (high):** Must the item be received and inspected before the refund is issued, and if so, how does the customer send it back and who pays for return shipping?
+4. **P4 (high):** Who decides whether an item is defective, and on what evidence, given that this determines whether the 10 percent fee applies?
+5. **P4 (medium):** What happens to a request when the returned item is not in "reasonable condition", and what counts as reasonable?
+6. **P2, P4 (medium):** Can a customer request a refund for only some items in an order, and does "price" include shipping, tax and discounts for those items?
+
+**Checked**
+- Whether this is a requirements document (it is).
+- P1–P8 for contradictions, missing actors, undefined edge cases, ambiguous terms, untestable criteria, missing success measures and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection law or payment provider rules.
+- Fit with any existing store, order or payment system.
+- Gaps ranked below these six, such as how "simple and fast" in P5 would be tested.

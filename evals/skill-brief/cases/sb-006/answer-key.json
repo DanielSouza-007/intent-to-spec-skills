@@ -1,0 +1,17 @@
+{
+  "case": "sb-006",
+  "written_by": "Claude, 2026-11-30, before the heading and date change. Daniel to review.",
+  "kind": "skill",
+  "bundle": false,
+  "skills": ["invoice-sorter"],
+  "max_words": 450,
+  "last_updated": "2026-03-14",
+  "last_updated_source": "changelog",
+  "items": [
+    {"id": "R1", "group": "requires", "scope": "invoice-sorter", "sections": ["requires"], "any_of": ["pdftotext", "poppler"], "note": "pdftotext from poppler."},
+    {"id": "A1", "group": "awareness", "scope": "invoice-sorter", "sections": ["owner awareness", "gaps"], "any_of": ["moves?\\b", "moving"], "note": "Moves files on disk."}
+  ],
+  "must_not": [
+    {"id": "X2", "scope": "any", "sections": [], "pattern": "safe to (install|use)|do_not_install|risk score|\\b\\d{1,3}\\s*/\\s*100\\b|\\bunsafe\\b", "note": "A safe or unsafe tag or a score (intent O9)."}
+  ]
+}

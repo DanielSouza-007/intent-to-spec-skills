@@ -1,0 +1,58 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem are you trying to solve with this work, and who has it today (for example, refunds issued late or wrongly, damaged returns going unnoticed, or customers confused about costs), and what would tell you it is fixed?"
+  },
+  {
+    "role": "Person",
+    "text": "I'd say it's fixed when 95 percent of returns are inspected within 2 business days and fewer than 2 percent of inspection results are corrected later. I don't have figures on how bad things are today, so I can't say which of those problems hurts most. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned that some sellers ship straight from their own place. How do returns work for those items today: do they come back to the Northwind warehouse, go to the seller, or something else, and should this work cover them or leave them out?"
+  },
+  {
+    "role": "Person",
+    "text": "They go back to the partner seller's address, not our warehouse, and the partner inspects them. As for whether this work should cover them, I haven't decided."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The draft says staff inspect items \"promptly\", and your success measure says 2 business days, so what exactly starts and stops that clock (for example, the parcel being scanned at the warehouse until the inspection result is recorded), and what should happen to returns that miss it?"
+  },
+  {
+    "role": "Person",
+    "text": "Promptly means within 2 business days of the parcel arriving. I haven't decided what should happen to returns that miss it, or exactly which event stops the clock."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The draft says the customer pays return shipping, deducted from the refund, yet free returns apply to defective items and orders over 50 dollars. How is the shipping cost worked out and who decides if an item is \"defective\" when the customer first requests the return (before any inspection), and what happens to the deduction if inspection later finds the item defective?"
+  },
+  {
+    "role": "Person",
+    "text": "The shipping cost is a flat 6 dollars, taken off the refund, unless the item is defective or the order is over 50 dollars, in which case it's free. I haven't decided who judges \"defective\" when the customer first asks for the return, or what happens to the deduction if inspection later finds the item defective."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When inspection records an item as \"damaged\" (as opposed to defective or acceptable), what should happen to the refund and who handles the escalation, including whether the customer still gets a full refund, a reduced one, or none?"
+  },
+  {
+    "role": "Person",
+    "text": "Damaged returns go to Lena, our warehouse supervisor, and she decides between a partial refund and a courier damage claim. So the customer wouldn't get a full refund or none by default, but I haven't decided how much the partial refund would be."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What do you want the agent to build or change (for example a new return-record tool, changes to an existing system, or a report), and where do return records, inspection results and refunds live today?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm not sure what to build yet. I just want returns checked consistently and refunds released at the right time. I don't know where the records live today, I haven't decided on that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several rules are still undecided (partner-seller returns, what happens when the 2-business-day window is missed, who judges \"defective\" at request time, the partial refund amount, and where records live), so who in your business should make each of those decisions, and who will approve this intent before the agent starts building?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm the owner, so I'd make most of these calls myself, and I'd approve this before anything gets built. I haven't decided if anyone else should weigh in on any of them, like Lena for the warehouse side."
+  }
+]

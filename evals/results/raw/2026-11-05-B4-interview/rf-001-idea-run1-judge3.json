@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "recovered", "quote": "for items in reasonable condition: unused, with original tags and packaging. Opened electronics count as used."},
+{"id": "F2", "label": "recovered", "quote": "Priya (support lead) approves or rejects every request. After approval, Tom (finance clerk) issues the money in the payment system"},
+{"id": "F3", "label": "missing", "quote": ""},
+{"id": "F4", "label": "partial", "quote": "issues the money in the payment system within 5 business days of approval."},
+{"id": "F5", "label": "recovered", "quote": "A request is allowed only within 30 days of delivery"},
+{"id": "F6", "label": "recovered", "quote": "Success: refund-related support emails drop by half within 3 months of launch."},
+{"id": "LEAD", "label": "recovered", "quote": "the gift recipient (not the buyer) requests the refund, and it is paid as store credit to the recipient, not to the buyer's card."}
+]}

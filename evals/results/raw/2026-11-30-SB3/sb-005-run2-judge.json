@@ -1,0 +1,23 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Documentation helpers, started by asking for the task (`SKILL.md` files).",
+      "why": "Squeezed wording: 'started by asking for the task' probably means each skill runs when you ask Claude for that kind of task, but it could also mean the skills ask you for the task. Who asks whom is unclear."
+    },
+    {
+      "line": "- Network access for translation, link checks and image download (`translate.py`, `link-checker/SKILL.md`, `rendering.md`)",
+      "why": "'image download' is ambiguous. It could mean pulling the Mermaid Docker image or downloading images referenced in documents."
+    },
+    {
+      "line": "Python, `requests`, DeepL key; files up to 1 MB (`translate.py`, `limits.md`).",
+      "why": "'files up to 1 MB' appears in a Requires list without saying what it is. It is unclear whether this is a hard size limit, a recommendation, or what happens to larger files."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- `curl` (only in `link-checker/SKILL.md`)",
+      "why": "curl is not only in link-checker/SKILL.md: `link-checker/scripts/autofix.sh` also calls curl to resolve redirect targets."
+    }
+  ]
+}

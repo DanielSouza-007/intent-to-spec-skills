@@ -1,0 +1,59 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: P1 sets a goal of requests arriving complete on the first try, which P8 reports, but neither defines \"complete\" or \"first try\". The other open questions concern duplicate requests, item and email checks, and telling the customer the decision.",
+  "checked": [
+    "Actors and ownership.",
+    "Fields and validation rules.",
+    "Submission and handoff flow.",
+    "Success measure and whether it can be tested.",
+    "Contradictions between P1 and P8."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-protection requirements for refunds.",
+    "Privacy, security and accessibility obligations.",
+    "Existing order, support or payment systems, which were not provided."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "What makes a request \"complete on the first try\", given that the form already requires all four fields, and what must be recorded to calculate it (for example, failed submission attempts or agent follow-ups)?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when a customer submits a request for an item that already has a Received, Approved or Declined record?"
+    },
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Must the form check that the selected item belongs to the entered order, and how is the item entered?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Who may submit a request for an order: anyone with the order number, or only someone whose email address or account matches the order?"
+    },
+    {
+      "anchor": "P6",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Is the customer told when a request is Approved or Declined, and if so, how and with what content, including the decline note?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "low",
+      "question": "When the reason is \"other\", must the customer give a written explanation?"
+    }
+  ]
+}
+```

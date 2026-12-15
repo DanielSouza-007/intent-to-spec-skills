@@ -1,0 +1,12 @@
+Not a requirement: this is a philosophical essay about whether a promise still binds when circumstances change, and it does not say what a system, product or process must do. No gaps are flagged.
+
+**Checked**
+- Whether the text is a requirement, intent or spec.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Gaps, contradictions or the strength of the argument, because the review stops once a text is found not to be a requirement.
+
+{"verdict": "not_a_requirement", "summary": "Not a requirement: this is a philosophical essay about whether a promise still binds when circumstances change, and it does not say what a system, product or process must do.", "checked": ["Whether the text is a requirement, intent or spec."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Gaps, contradictions or the strength of the argument, because the review stops once a text is found not to be a requirement."], "flags": []}

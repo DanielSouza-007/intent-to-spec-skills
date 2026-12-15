@@ -1,0 +1,20 @@
+**Not ready:** the refund window is contradictory (P2, P6), and the approval, return and assessment steps are undefined (P3, P4).
+
+1. **P2 / P6, high:** Is the refund window 30 days or 14 days after delivery, and if both apply, what happens to a request made on days 15 to 30?
+2. **P3, high:** Who or what approves or declines a request: an automatic rule, a staff member, or both?
+3. **P3 / P4, high:** Must the store receive and inspect the returned item before paying the refund, and if so, how does the customer send it back and who pays for return shipping?
+4. **P4, high:** Who decides whether an item is defective, and on what evidence?
+5. **P4, medium:** What counts as "reasonable condition", and what happens to the refund if a returned item does not meet it?
+6. **P3 / P8, medium:** What is the customer told, and through what channel, when a request is declined?
+
+**Checked**
+- That the document is a requirement.
+- P1 to P8 for contradictions, missing actors, unhandled cases, ambiguous terms, untestable criteria and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection, payment or privacy rules.
+- Fit with any existing store, payment or email systems.
+- Lower-ranked gaps beyond the six listed, such as a measurable meaning for "simple and fast" (P5).

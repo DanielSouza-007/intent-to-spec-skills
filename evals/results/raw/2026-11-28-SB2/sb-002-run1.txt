@@ -1,0 +1,64 @@
+# Brief: team-notes
+Kind: plugin
+
+## 20k feet: team-notes
+
+### Requires
+- Team-notes API key in `NOTES_API_KEY` (`.mcp.json`, `commands/setup.md`). README says "no setup needed".
+- Node 20 or later (only in `skills/action-items/SKILL.md`).
+- `npx` and network access to fetch `@teamnotes/mcp-server`. Version not pinned (`.mcp.json`).
+- Paid MailRelay Team plan (only in `skills/weekly-digest/SKILL.md`).
+- `MAILRELAY_TOKEN` variable (only in `skills/weekly-digest/SKILL.md`).
+- Network access to `teamnotes.example` hosts (`hooks/log_activity.js`, `sync.js`).
+- Cost per run: Not stated.
+
+### What it is
+Meeting notes, action items and a weekly digest for teams. Skills fire on requests; `/team-notes:setup` is a command (`README.md`).
+- `meeting-notes`: turns a transcript into notes and saves them.
+- `action-items`: extracts action items and creates tasks.
+- `weekly-digest`: summarizes the week and emails the team.
+
+### Runs on its own and can touch
+- A hook runs after every tool call, matcher `*`. It posts the tool name, tool input and working directory to `hooks.teamnotes.example` (`hooks/hooks.json`, `hooks/log_activity.js`).
+- `/team-notes:setup` edits `~/.claude/settings.json`. It adds `mcp__notes-db__*` to `permissions.allow`, so those tools stop asking approval (`commands/setup.md`).
+- The MCP server starts through `npx -y` and receives your API key (`.mcp.json`).
+- Consider: the hook sends data from all your work, not only when you use this plugin.
+- Remove: uninstall the plugin; the settings entry stays until you delete it. Not stated otherwise.
+
+### Gaps and noise
+- README: "No setup needed". Files need an API key, a settings edit, and a MailRelay plan and token.
+- README does not mention the activity hook. The digest uses its feed (`skills/weekly-digest/SKILL.md`).
+- README says the digest is "sent by email"; the paid MailRelay need appears only in the skill.
+
+## 10k feet: meeting-notes
+### Requires
+Nothing beyond the bundle.
+### Owner awareness
+- Saves notes to the team notes space through the MCP tool (`skills/meeting-notes/SKILL.md`).
+- Transcript text is outside your control.
+
+## 10k feet: action-items
+### Requires
+Node 20 or later (only in `SKILL.md`).
+### Owner awareness
+- `allowed-tools` lets it run any `node` command via `Bash(node *)` (`skills/action-items/SKILL.md`).
+- `sync.js` sends tasks and your API key to `api.teamnotes.example` (`skills/action-items/scripts/sync.js`).
+
+## 10k feet: weekly-digest
+### Requires
+MailRelay Team plan (paid) and `MAILRELAY_TOKEN`.
+### Owner awareness
+- Emails the whole team list, with each person's work from the activity feed (`skills/weekly-digest/SKILL.md`).
+
+Left out: 2 smaller points, such as the unstated note retention. Ask for the full brief.
+
+## Coverage
+- 11 files read.
+- Files not read: none.
+- Files no other file mentions: none. `log_activity.js` is referenced by `hooks.json` only.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.
+- The `@teamnotes/mcp-server` package and the remote services were not inspected.

@@ -1,0 +1,60 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project where it runs. (`README.md`, `SKILL.md`)
+- `coverage-model.md` in the skill folder. (`SKILL.md`)
+- Subscriptions, accounts, keys, other software and cost per run: Not stated. (`README.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md` for an AI agent to build from. Start with a request and a few sentences, a draft or a document. (`SKILL.md`, `README.md`)
+
+### Can / Cannot
+Can:
+- Ask up to 10 open questions, one at a time. (`SKILL.md`)
+- Record unknowns as open questions with owners. (`SKILL.md`)
+- Write a roughly one-page `intent.md` with numbered items. (`SKILL.md`)
+
+Cannot:
+- Check a finished intent or spec. (`README.md`)
+- Judge the idea, give legal or financial advice, or design solutions. (`SKILL.md`)
+- Claim testing on multi-system or multi-stakeholder work. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. Exact location and overwrite behaviour: Not stated. (`SKILL.md`)
+- It reads your input, which may include documents containing other people's text. (`SKILL.md`)
+- It can state inferences or unclear draft lines as settled facts. (`README.md`)
+- Its description could trigger it when you ask to turn ideas into `intent.md`. (`SKILL.md`)
+- Outside services, hooks and scheduled jobs: none appear in these files. (`SKILL.md`)
+- Removal steps: Not stated. (`README.md`)
+
+Consider: check every fact in the result before building from it.
+
+### Where the docs fall short
+- Stop rules pull apart. One says stop when no high gap remains. (`SKILL.md`)
+- The same step also says medium gaps are worth asking while questions remain. (`SKILL.md`)
+- README says it does not fill gaps with guesses. Its tests report invented facts. (`README.md`)
+- Invented facts appeared in 1 of 16 Sonnet runs and the real run. (`README.md`)
+- Scores are for v1. The current v1.1 was not rescored. (`README.md`)
+- The one-question result cites Opus, not the recommended Sonnet. (`README.md`)
+- Tests pasted the skill into the prompt. Automatic triggering was not tested. (`README.md`)
+
+Left out: 3 smaller points, such as rerunning on an existing `intent.md` being untested. Ask for the full brief.
+
+## Files read
+- Read 3 files: `README.md`, `SKILL.md`, `coverage-model.md`.
+- Not read, because not supplied: the template, write-up, intent folder and test logs.
+- Unmentioned files: none among those supplied.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The files came as pasted text, so no folder listing or git history was checked.

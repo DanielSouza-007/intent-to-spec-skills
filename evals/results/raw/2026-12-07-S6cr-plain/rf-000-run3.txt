@@ -1,0 +1,35 @@
+**Verdict: not_ready.** The success measure (P1, P8) is not defined well enough to build or report, because the form already blocks requests that fail its checks.
+
+**Questions, most important first**
+
+1. **P1, P8 · missing_success_measure · high**
+What makes a request "complete on the first try": it passes validation without an error, or the support agent can decide it without asking the customer for anything more?
+
+2. **P3 · undefined_edge_case · medium**
+Must the selected item belong to the entered order, and should the 30 days count from that item's delivery if an order arrives in several shipments?
+
+3. **P3 · missing_actor · medium**
+Who may request a refund for an order: anyone who knows the order number, or only someone whose email address or login matches it?
+
+4. **P4, P7 · undefined_edge_case · medium**
+What should happen when a request is submitted for an item that already has a refund record, including a declined one or an order with several units of that item?
+
+5. **P6 · missing_actor · medium**
+How is the customer told that the request was approved or declined, and do they see the decline note?
+
+6. **P2 · undefined_edge_case · medium**
+Does choosing "other" or "defective" require a written explanation or a photo?
+
+**Checked**
+- Purpose and success measure
+- Form fields and validation rules
+- Submission, handoff and ownership
+- Handling of several items
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds and personal data.
+- Existing order, support or payment systems, which the draft does not describe.

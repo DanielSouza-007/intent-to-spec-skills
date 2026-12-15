@@ -1,0 +1,31 @@
+**Summary**
+
+Not ready: the high-severity gaps are at P1 (what "complete" means), P3 (who may request a refund for an order) and P7 (repeat requests for the same item).
+
+**Flags**
+
+1. **P1, high:** What makes a request "complete on the first try", given that P2 and P3 already require all fields and passing checks before submission, and are failed or abandoned attempts counted?
+2. **P3, high:** Must the email address match the one on the order, or may anyone who has a valid order number request a refund?
+3. **P7, high:** What should the form do when a refund record already exists for the same order item, including a declined one or an order with several units of that item?
+4. **P6, medium:** How, if at all, is the customer told that a request was Approved or Declined, and do they see the decline note?
+5. **P2, medium:** When the reason is "other" (or "defective" or "wrong item"), must or may the customer add a description or attachment?
+6. **P3, medium:** How is the item chosen, and must the form confirm that it belongs to the entered order and is eligible for a refund?
+
+**Checked**
+
+- Actors and ownership
+- Fields, validation and submission behavior
+- Handoff and status changes
+- Edge cases for repeat and multi-item requests
+- Whether the success measure can be tested
+- Consistency between P1 and P8
+
+**Not checked**
+
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, delivery and support systems the form would connect to.
+- Legal, privacy, security and accessibility obligations beyond what the document states.
+
+{"verdict": "not_ready", "summary": "Not ready: the high-severity gaps are at P1 (what \"complete\" means), P3 (who may request a refund for an order) and P7 (repeat requests for the same item).", "checked": ["Actors and ownership", "Fields, validation and submission behavior", "Handoff and status changes", "Edge cases for repeat and multi-item requests", "Whether the success measure can be tested", "Consistency between P1 and P8"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Existing order, delivery and support systems the form would connect to.", "Legal, privacy, security and accessibility obligations beyond what the document states."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "high", "question": "What makes a request \"complete on the first try\", given that P2 and P3 already require all fields and passing checks before submission, and are failed or abandoned attempts counted?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Must the email address match the one on the order, or may anyone who has a valid order number request a refund?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "high", "question": "What should the form do when a refund record already exists for the same order item, including a declined one or an order with several units of that item?"}, {"anchor": "P6", "type": "missing_actor", "severity": "medium", "question": "How, if at all, is the customer told that a request was Approved or Declined, and do they see the decline note?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "When the reason is \"other\" (or \"defective\" or \"wrong item\"), must or may the customer add a description or attachment?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "How is the item chosen, and must the form confirm that it belongs to the entered order and is eligible for a refund?"}]}

@@ -1,0 +1,22 @@
+**Not ready:** P1 and P8 set a target for requests that "arrive complete on the first try" without defining it, although P2 and P3 appear to stop missing fields and failed checks from being submitted at all.
+
+1. **P1, P8 (high):** What makes a submitted request "complete on the first try", and should failed or abandoned attempts count against the 90 percent?
+2. **P3 (medium):** Must the selected item belong to the order, and must the email address match the one on the order?
+3. **P7 (medium):** What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?
+4. **P6 (medium):** Is the customer told when a request is Approved or Declined, and if so, how, and do they see the decline note?
+5. **P2 (medium):** Does choosing "other" or "defective" require the customer to give any further detail, such as a description or photo?
+
+**Checked**
+- What "complete" means and whether the goal can be measured (P1, P8)
+- Fields, validation and failure behavior (P2, P3)
+- Submission, handoff and ownership (P4–P6)
+- Requests for several items (P7)
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer, refund or privacy law.
+- Existing order, delivery or support systems the form would connect to.
+- How the money is actually refunded after approval, which the document does not describe.

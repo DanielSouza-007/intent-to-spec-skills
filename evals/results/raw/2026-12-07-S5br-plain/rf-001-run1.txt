@@ -1,0 +1,58 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready to build from. P6 contradicts P2 on the refund window, P3 does not say who decides a request or what happens if it is rejected, and P4 does not say who decides whether an item is defective or in reasonable condition.",
+  "checked": [
+    "Whether the document is a requirement (it is)",
+    "Whether rules agree with each other",
+    "Whether each rule names who acts and what happens in the main flow",
+    "Whether terms and criteria are testable",
+    "Whether edge cases such as payment, amounts and dates are covered"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-law requirements for refunds and restocking fees.",
+    "Whether the document matches any existing Northwind systems or policies."
+  ],
+  "flags": [
+    {
+      "anchor": "P6",
+      "type": "contradiction",
+      "severity": "high",
+      "question": "P2 allows refund requests within 30 days of delivery, but P6 declines requests received more than 14 days after delivery. Which window applies, or does each apply to different cases (for example, defective versus non-defective items)?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who or what processes a request (staff member or automatic), can a request be rejected and on what grounds, and does the item have to be returned and received before the money is sent back?"
+    },
+    {
+      "anchor": "P4",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "Who decides whether an item is defective (the customer's stated reason, or inspection after return) and whether it is in \"reasonable condition\", and what happens to the request if an item fails that test?"
+    },
+    {
+      "anchor": "P5",
+      "type": "untestable_criterion",
+      "severity": "medium",
+      "question": "What measurable targets define \"simple and fast\" (for example, maximum time from request to refund issued, or maximum number of steps or fields for the customer)?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when the original payment method cannot receive the refund (expired or closed card, gift card, store credit), and are shipping fees, taxes and discounts included in \"the price\" that is refunded?"
+    },
+    {
+      "anchor": "P2",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "What is the source of the delivery date used for the window (carrier confirmation, customer report), and what reasons are accepted or required beyond free text?"
+    }
+  ]
+}
+```

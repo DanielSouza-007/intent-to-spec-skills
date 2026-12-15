@@ -1,0 +1,56 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+### Requires
+- A template file at `intent/TEMPLATE.md` in the project where it runs. (`README.md`)
+- Its companion file `coverage-model.md`, in the skill's folder. (`SKILL.md`)
+- A person who can answer up to 10 questions. (`SKILL.md`)
+- Subscriptions, keys, software and cost per run: Not stated.
+
+### What it is
+It interviews you about an idea and writes `intent.md`, a description an AI agent can build from. You give it a sentence, draft or document. The description tells Claude to use it when someone wants this done. (`SKILL.md`)
+
+### Can / Cannot
+**Can**
+- It can find gaps in your input and ask one open question at a time. (`SKILL.md`)
+- It can record unknowns as open questions with an owner. (`SKILL.md`)
+
+**Cannot**
+- It cannot judge whether your idea is right. (`README.md`)
+- It cannot design the solution or give legal or financial advice. (`SKILL.md`)
+- It is not meant for checking a finished intent or spec. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. The save location and overwrite behaviour are Not stated. (`SKILL.md`)
+- It can write a guess or an unclear draft line as fact. Check the result before building from it. (`README.md`)
+- It reads whatever draft or document you give it, including other people's text. (`SKILL.md`)
+- Tests used small, fictional, single-feature ideas with a simulated person. (`README.md`)
+- One real interview by the author took about 8 minutes and had 1 invented fact. (`README.md`)
+- The tests did not check whether the skill starts by itself. (`README.md`)
+- In simulated tests, it recovered about as many hidden facts as a strong prompt. (`README.md`)
+
+Consider: read the "Not covered" line and open questions in every result.
+
+### Where the docs fall short
+- The README says it does not fill gaps with guesses. Its own tests found invented facts. (`README.md`)
+- The scores are for the earlier version. The current version changed the output format and was not scored again. (`README.md`)
+- The coverage model says to stop when no important gap remains. `SKILL.md` also says medium gaps are worth asking about. It is unclear which applies. (`coverage-model.md`, `SKILL.md`)
+- The coverage model still lists undecided questions for its owner, Daniel. One asks whether 11 topics are too many for 10 questions. (`coverage-model.md`)
+- The README says use without the project template is unsupported for now. The skill's description only mentions "the project's template", without giving its path. (`README.md`, `SKILL.md`)
+
+## Files read
+- Three files were read: `README.md`, `SKILL.md` and `coverage-model.md`.
+- No supplied file was skipped. The template, test logs and write-up they refer to were not supplied.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The files came as pasted text, so the folder and its git history were not checked.

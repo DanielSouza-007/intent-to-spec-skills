@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Sends text outside code blocks to DeepL, in separate requests per part. Files over 1 MB and right-to-left languages are not supported or tested (`references/limits.md`).",
+      "why": "'per part' does not say what a part is (paragraph, section, chunk between code blocks). 'not supported or tested' is ambiguous: it does not say which applies to 1 MB files and which to right-to-left languages, or whether both apply to both."
+    },
+    {
+      "line": "- Edits `CHANGELOG.md`, creating it if missing. Commit messages are outside text it reads.",
+      "why": "'outside text it reads' is squeezed shorthand. It probably means commit messages are untrusted input that could carry instructions, but it never says so or why that matters."
+    }
+  ],
+  "wrong": []
+}

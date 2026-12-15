@@ -1,0 +1,58 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+### Requires
+- A project template at `intent/TEMPLATE.md`, which is not among the files supplied. (`SKILL.md`)
+- The included `coverage-model.md`, a list of what a complete intent must answer. (`SKILL.md`)
+- A person to answer its questions. (`SKILL.md`)
+- Subscriptions, keys, software versions, operating system, network access and cost per run: Not stated. (`README.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md`, a description an AI agent can build from. You give it a sentence, draft or document and ask for an intent. (`SKILL.md`)
+
+### Can / Cannot
+It can:
+- Ask up to 10 open questions, one at a time, about what your input lacks. (`SKILL.md`)
+- Record unknown answers as open questions, each with an owner or "to be named". (`SKILL.md`)
+- Write a draft of about one page, naming areas it did not cover. (`SKILL.md`)
+
+It cannot:
+- Judge whether your idea is right. (`README.md`)
+- Design the solution or give legal or financial advice. (`SKILL.md`)
+- Serve as the recommended check of a finished intent or spec. The docs point to `missing-info-detector`. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. The save location and overwrite behaviour are not stated. (`SKILL.md`)
+- It reads whatever draft or document you give it as input. (`SKILL.md`)
+- It can present its own inference, or an unclear draft line, as settled fact. (`README.md`)
+- Invented facts appeared in 1 of 16 Sonnet test runs and 2 of 16 Opus runs. (`README.md`)
+- Tests used small fictional ideas and a simulated person. One real interview by the author is also reported. (`README.md`)
+- The current version, 1.1, changed the output format and was not scored again. (`README.md`)
+- Testing did not check whether the skill starts by itself from a request. (`README.md`)
+
+Consider: read every fact in the result before anyone builds from it.
+
+### Where the docs fall short
+- `README.md` says it does not fill gaps with guesses. Its own test results show invented facts. (`README.md`)
+- The stopping rule is unclear. It says to stop when no important gap remains, but also to ask about medium ones. (`SKILL.md`)
+- The coverage list ends with unresolved design questions addressed to Daniel, its owner. (`coverage-model.md`)
+
+Left out: 3 smaller points, such as running it again on its own output being untested. Ask for the full brief.
+
+## Files read
+- Three files were read, as supplied in the request: `README.md`, `SKILL.md` and `coverage-model.md`.
+- No supplied file was skipped.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The template, test logs, write-up and plan that the files refer to were not supplied.
+- Git history was not checked.

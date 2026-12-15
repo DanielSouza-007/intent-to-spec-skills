@@ -1,0 +1,3 @@
+Goal: find the gaps in this refund document that would make an agent build the wrong thing. Assumption: you are here to answer, so I am using Step 0 and not running in automated mode.
+
+Before I show findings: what do you expect is missing or risky in this document? One or two sentences is enough.

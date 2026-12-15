@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today for the store owner that the refund reports are meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not have a full answer written down. What I want is to see the refund rate each week, so I can act when it gets too high. Right now I do not have a clear view of that. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What do you mean by \"refund rate\", and what do you compare to get it?"
+  },
+  {
+    "role": "Person",
+    "text": "It is the refunded amount divided by revenue for the same period. So for the weekly view, it is the refunds that week divided by that week's revenue."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says in P3 that the owner receives a weekly report and in P6 that the system produces one report per month, so what report or reports should the owner receive, and when?"
+  },
+  {
+    "role": "Person",
+    "text": "I want both. A weekly report every Monday, and a monthly summary on the 1st of each month."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says each report is built from the refund records, but the refund rate also needs revenue for the same period, so where does the revenue figure come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided where the revenue figure comes from. I know it has to be the revenue for the same week or month as the refunds, but I do not know which system holds it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What refund rate counts as \"too high\" for you, and what do you do when it gets there?"
+  },
+  {
+    "role": "Person",
+    "text": "Anything above 8 percent in any week. When it does, Ken, my operations manager, follows up within a week."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the refund records are created when a request is submitted, so which of those records count toward \"the refunded amount\" in the weekly refund rate?"
+  },
+  {
+    "role": "Person",
+    "text": "Refunds count in the week they were issued, not the week they were requested. So a record created at request time does not count until the refund is actually issued."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said your accountant keeps asking you for this, so what part should the accountant have in the refund reports?"
+  },
+  {
+    "role": "Person",
+    "text": "The accountant should get the monthly report. They should not get the weekly one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says in P8 that only the store owner can open the reports, but you said the accountant should get the monthly report, so who besides you, including Ken and the accountant, may open or receive which report?"
+  },
+  {
+    "role": "Person",
+    "text": "I review the reports, and the accountant gets the monthly one but not the weekly one. I have not decided whether Ken should receive or open either report. His job is to follow up when there is a problem."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell, after the reports start arriving, that they are working for you?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how I will measure that. I just know I want to see the refund rate each week, so I can act when it goes above 8 percent."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said a refund counts in the week it was issued, but the refund records are created when a request is submitted, so where does the date a refund was issued come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know where that date comes from. I have not decided that, and I do not know what the system records."
+  }
+]

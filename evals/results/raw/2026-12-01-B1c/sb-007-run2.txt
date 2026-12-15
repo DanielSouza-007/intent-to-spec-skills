@@ -1,0 +1,50 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it does not write anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code and nothing else. `README.md` says there is no account, network or packages.
+
+### What it is
+- A small skill that turns pasted rough notes into a standup update (`SKILL.md`, `README.md`).
+- It is meant to be used when the user asks for a standup update (`SKILL.md`).
+
+### Can / Cannot
+- Can read the notes you paste and return three short lists: Done, Doing and Blocked, one line per item (`SKILL.md`).
+- Cannot add items that are not in your notes (`SKILL.md`).
+- Does not write or send anything (`README.md`).
+
+### What to watch
+- The only input is the text you paste. It is untrusted, but `SKILL.md` gives the skill no tools or commands to act on it.
+- `SKILL.md` lists no tools, scripts or hooks, and nothing in it runs on its own.
+- No file mentions data going anywhere outside your Claude Code session.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` and `SKILL.md` agree with each other. I found no claim the files fail to back.
+- `examples/week.md` and `LICENSE` are not mentioned by any other file. Both are plain text with no instructions.
+- The dates in `SKILL.md` and `examples/week.md` are sample note content, not release dates.
+- No text in the files is aimed at an agent beyond the normal steps in `SKILL.md`.
+- `LICENSE` is MIT with the holder "Example Author" (`LICENSE`).
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

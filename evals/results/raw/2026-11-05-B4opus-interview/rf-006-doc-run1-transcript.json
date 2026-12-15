@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem is the store owner facing today with refunds that these reports are meant to solve, and what does it cost them (for example time, money, or decisions they can't make) when they don't have this information?"
+  },
+  {
+    "role": "Person",
+    "text": "I want to catch it when refunds start getting out of hand, so I can act on it quickly. I haven't worked out exactly what it costs us in time or money when I don't have that. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the owner gets a weekly report (P3), but also that the system produces one report per month, sent on the first day of the month (P6). Since you want to catch rising refunds quickly, and your accountant also asks for this information, how often should reports go out, and is it one report or different reports for you and the accountant?"
+  },
+  {
+    "role": "Person",
+    "text": "I want a weekly report every Monday, plus a monthly summary on the 1st of each month. The accountant should get the monthly report only, not the weekly one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said you want to catch refunds when they start \"getting out of hand.\" How should the refund rate be calculated (for example, what is divided by what, and over which period), and what level or change in that rate would you consider \"out of hand\" and want the report to flag?"
+  },
+  {
+    "role": "Person",
+    "text": "The refund rate is the refunded amount divided by revenue for the same period. I'd want to act when it goes above 8 percent in any week."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do the refund records and the revenue figures come from today (which system, shop platform, or file), and at what point should a refund count in the numbers: when the customer submits the request, when you approve it, or when the money is actually paid back?"
+  },
+  {
+    "role": "Person",
+    "text": "A refund counts in the period when it was actually issued, not when the customer asked for it. As for which system the refund and revenue numbers come from, I don't know yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the weekly refund rate goes above 8 percent, what should happen: should it only be highlighted in the Monday report, or should you be alerted some other way, and what do you expect the report to show to help you act?"
+  },
+  {
+    "role": "Person",
+    "text": "Ken, my operations manager, should follow up on it within a week. I haven't decided whether I'd want a separate alert beyond the Monday report."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says only the store owner can open the reports (P8), but you've since said the accountant gets the monthly report and Ken follows up when the weekly rate goes above 8 percent. Who should receive or be able to open each report (weekly and monthly), and is there anyone who must not see them?"
+  },
+  {
+    "role": "Person",
+    "text": "I review both reports myself. The accountant gets the monthly one only, not the weekly. Ken follows up when there's a problem, but I haven't decided whether he should open the reports himself, and I haven't thought about anyone who must not see them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the weekly report shows the refund rate and total amount refunded (P3), with refunds grouped by reason code (P5). What should the monthly summary contain, and what specifically does your accountant need from it that the weekly report doesn't give you?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided exactly what goes in the monthly summary beyond it being a summary of the month. I also don't know what the accountant specifically needs from it, other than that they should get the monthly one and not the weekly one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "A refund issued this week often relates to an order paid in an earlier week, and some weeks may have very little or no revenue. How should the weekly refund rate and the 8 percent check handle cases like these, and what is a \"week\" for the Monday report (for example Monday to Sunday, and in which time zone)?"
+  },
+  {
+    "role": "Person",
+    "text": "A refund counts in the week it was issued, even if the order was paid for in an earlier week. I haven't decided how to handle a week with little or no revenue, or what days make up a week or which time zone to use."
+  },
+  {
+    "role": "Interviewer",
+    "text": "A few months after these reports start arriving, how will you know they are working for you? For example, what would you be able to see, do, or stop doing that you can't today?"
+  },
+  {
+    "role": "Person",
+    "text": "I'd know it's working if I catch a spike in refunds in the week it happens, and Ken is already following up within a week. Beyond that, I haven't worked out how I'd measure it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should this work deliberately not do? For example, anything you don't want built now, such as changing how refunds are approved or issued, a live dashboard, or reports for other people, so the builder doesn't add it."
+  },
+  {
+    "role": "Person",
+    "text": "I haven't thought about that yet, so I don't have a list of things it shouldn't do. I just want the reports, and I don't want anything that changes how refunds are approved or issued."
+  }
+]

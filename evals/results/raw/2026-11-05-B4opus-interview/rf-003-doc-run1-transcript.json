@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends requests with a fraud score of 70 or higher to the fraud analyst, but P10 says only scores above 80 go there. Which threshold is correct, and what should happen to a request scoring between 70 and 80?"
+  },
+  {
+    "role": "Person",
+    "text": "70 is the right threshold. The 80 in P10 is a typo, so a request scoring between 70 and 80 should go to the fraud analyst before any approval step. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned customers who order a lot and send most of it back. What should happen to their refund requests today, and how would you tell that a customer falls into that group?"
+  },
+  {
+    "role": "Person",
+    "text": "Their refund requests should go to the fraud analyst, even if their fraud score is low. The group is customers who return more than 50 percent of their orders over 90 days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know the new rules are working, meaning what fraud loss figure and what refund speed for honest customers do you see today, and what numbers would count as success?"
+  },
+  {
+    "role": "Person",
+    "text": "The goal is to cut refund fraud losses by 30 percent in 6 months, while keeping 90 percent of honest refunds approved within 2 business days. I don't know what our current fraud loss figure or refund speed is."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says a refund above $1,000 needs a second approval after the manager reviews it. Who gives that second approval, and what happens to the request if that person rejects it or doesn't respond?"
+  },
+  {
+    "role": "Person",
+    "text": "The second approval comes from our finance director, Maria. I haven't decided what happens if she rejects it or doesn't respond."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 sends every request from a \"new customer\" to the fraud analyst. What makes a customer count as new, and where would the portal get the information to tell?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is one whose first order was less than 60 days ago. I don't know where the portal would get that information."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says the fraud analyst reviews flagged requests \"promptly,\" and your success target is 90 percent of honest refunds approved within 2 business days. How quickly must the fraud analyst act on a flagged request, and what should happen if they haven't acted within that time?"
+  },
+  {
+    "role": "Person",
+    "text": "The fraud analyst has to review a flagged request within 1 business day. I haven't decided what happens if they don't act within that time."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says the $200 agent limit applies to the total of all refunds on the same order. Suppose an agent already approved a $150 refund on an order and the customer then asks for another $100 on that same order. Who should approve that second request, and do earlier rejected or blocked requests on that order count toward the total?"
+  },
+  {
+    "role": "Person",
+    "text": "Since the limit applies to the total on the order, that would be $250, so I'd say a manager approves it. I haven't decided whether earlier rejected or blocked requests count toward the total."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which parts of this should the AI agent actually build or change (for example, the routing rules inside the support portal, the fraud scoring system, the payment system, the customer emails), and which existing systems must it leave untouched?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I only know the changes are about the refund approval and fraud check rules, and I don't know which systems should be changed or left alone."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several points are still undecided: what happens if Maria rejects or doesn't respond, what happens if the fraud analyst misses the 1 business day review, whether rejected or blocked requests count toward an order's total, and which systems the agent may change. Who has the authority to decide each of these and to accept the final intent.md, and what is your own role at Northwind Goods?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm the owner of Northwind Goods, so I'd be the one to accept the final intent.md. Beyond that, I haven't decided who has the authority over each of those open points."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For the rule about customers who return more than 50 percent of their orders over 90 days, how exactly should that percentage be counted? For example, does it count orders, items or dollar value, which 90 days does it cover, and does an order count as \"returned\" if only part of it was refunded?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how that should be counted. All I have is the rule itself: customers who return more than 50 percent of their orders over 90 days go to the fraud analyst. Whether it's orders, items or dollars, which 90 days, and how partial refunds count are still open."
+  }
+]

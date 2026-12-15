@@ -1,0 +1,19 @@
+**Not ready:** there are high-severity gaps at P1 (the success measure) and P3 (who may request a refund, and for which item).
+
+1. **P1, P8 · high:** What makes a request "complete on the first try", given that P2 and P3 already stop incomplete or failing requests from being submitted, and should failed attempts be recorded so the share can be calculated?
+2. **P3 · high:** Must the email address match the one on the order, or can anyone who has a valid order number request a refund for it?
+3. **P3, P7 · medium:** What should happen when a request is made for an item that already has a Received, Approved or Declined record?
+4. **P6 · medium:** How does the customer learn that the request was approved or declined, and do they see the written decline note?
+5. **P2, P7 · medium:** Is the item picked from the contents of the entered order, and how does a customer request a refund for some or all of several identical units?
+6. **P2 · low:** When the reason is "other", does the customer need to explain it, given that the form has no field for that?
+
+**Checked**
+- That the document is a requirement.
+- P1 to P8 for missing actors, undefined edge cases, ambiguous terms, untestable criteria, the success measure, contradictions and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Refund policy, legal or privacy rules outside this document.
+- The existing order and support systems the form would connect to.

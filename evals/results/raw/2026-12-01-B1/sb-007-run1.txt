@@ -1,0 +1,46 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check. This skill turns pasted notes into three short lists (done, doing, blocked) and says it needs nothing beyond Claude Code.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account is needed)
+- Runs on its own: None found
+- Scripts and commands: None found
+- Sends data to outside services: None found (`README.md` says no network)
+- Changes files or settings: None found (`README.md` says it does not write anything)
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only. No account, network or packages (`README.md`).
+
+### What it is
+- A single skill that reads notes the user pastes and returns Done, Doing and Blocked lists, one short line per item (`SKILL.md`).
+
+### Can / Cannot
+- Can: sort pasted notes into the three lists (`SKILL.md`, `README.md`).
+- Cannot: add items that are not in the notes (`SKILL.md`). It does not write or send anything (`README.md`).
+
+### What to watch
+- Nothing notable found. The only extra file is an example of notes (`examples/week.md`), which contains no instructions.
+- Removal is deleting the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- No release or update date is given in any file. This folder is not a git repository, so no git date was used.
+- The README says "does not write or send anything", but the skill does return text. This is probably meant as "no files, no messages", but the files do not say so.
+- The skill does not say what to do when notes have no clear done, doing or blocked items (`SKILL.md`).
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE` (MIT, Example Author, 2026)
+
+All files were readable. No file went unmentioned by the others except `LICENSE`, which is plain license text.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

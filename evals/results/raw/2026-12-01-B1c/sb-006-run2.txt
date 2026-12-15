@@ -1,0 +1,51 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (version 1.2.0 entry in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: `README.md` says no account is needed. It names no paid plan or key.
+- Runs on its own: None found.
+- Scripts and commands: `pdftotext` and `mv`, run through Bash (`SKILL.md`).
+- Sends data to outside services: None found. `README.md` says "no network".
+- Changes files or settings: Yes. It moves PDF files into month folders (`SKILL.md`). No settings changes were found.
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext` from the poppler tools must be installed (`README.md`).
+- Nothing else is stated: no account and no network (`README.md`).
+
+### What it is
+A skill that sorts invoice PDFs from a folder into one `YYYY-MM` folder per month (`SKILL.md`). It is used when the user asks to sort or file invoices.
+
+### Can / Cannot
+- Can ask which folder holds the invoices, read each PDF's text with `pdftotext`, and find the invoice date (`SKILL.md`).
+- Can move each file into the folder for its month, and skip and list files with no date (`SKILL.md`, `CHANGELOG.md`).
+- Can read two-digit years (`CHANGELOG.md`).
+- Cannot read scanned images (`README.md`).
+- Does not delete any file (`README.md`).
+
+### What to watch
+- `SKILL.md` pre-approves `pdftotext` and `mv` in `allowed-tools`, so moves may run without a separate permission prompt.
+- The inputs are PDFs from a folder you name. Their text is read to find a date, so the contents are untrusted input.
+- Nothing runs on its own. No hooks, scheduled tasks or bundled scripts were found.
+- No outside data transfer was found.
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/` (`README.md`). Files already moved stay in their month folders. The files do not describe moving them back.
+
+### Where the docs fall short
+- `README.md` says it deletes nothing. `SKILL.md` does not say what happens if a file with the same name is already in the month folder. `mv` can overwrite in that case, so this is Not stated.
+- `SKILL.md` does not mention creating the `YYYY-MM` folders, and `mkdir` is not in `allowed-tools`. How missing folders get made is Not stated.
+- `SKILL.md` does not say how it picks the invoice date when a PDF has several dates. `examples/sample-run.md` shows a due date being ignored, but no instruction says to do that.
+- `README.md` says scanned images are not read. It does not say what happens to them. Under `SKILL.md` they would probably count as having no date and be skipped.
+- `CHANGELOG.md`, `examples/sample-run.md` and `LICENSE` are not mentioned by `README.md` or `SKILL.md`. They are plain documents, and none contains instructions.
+- No text aimed at an agent was found.
+
+## Files read
+`README.md`, `SKILL.md`, `CHANGELOG.md`, `examples/sample-run.md`, `LICENSE`. All were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

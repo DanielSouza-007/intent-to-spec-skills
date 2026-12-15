@@ -1,0 +1,20 @@
+**Not ready:** there are high-severity gaps in P2/P6 (conflicting time limits), P3 (who decides) and P4 (when the refund is paid, and what counts as defective).
+
+1. **P2, P6** (high, contradiction): Is the request window 30 days or 14 days after delivery, and what should happen to a request made on days 15–30?
+2. **P3** (high, missing actor): Who or what approves or declines a request: the system automatically, or a staff member, and on what grounds?
+3. **P3, P4** (high, undefined edge case): Must the returned item be received and inspected before the money is refunded, and what happens if it never arrives?
+4. **P4** (high, ambiguous term): Who decides that an item is defective, and on what evidence, given that this determines whether the 10 percent fee applies?
+5. **P4** (medium, untestable criterion): What makes an item's condition "reasonable", and what does the customer get if it fails that test?
+6. **P2, P4** (medium, undefined edge case): Can a customer request a refund for only some of the items or units in an order?
+
+**Checked**
+- That this is a requirements document.
+- P1–P8 for contradictions, missing actors, undefined edge cases, ambiguous terms, untestable criteria, success measures and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection rules on refund windows and restocking fees.
+- Existing order, payment or email systems, and any documents outside this draft.
+- The list is capped at 6, so lesser gaps are left out. One example is how "simple and fast" in P5 would be measured.

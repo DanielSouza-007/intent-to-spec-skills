@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund after their order arrives (for example, they must email or call, it takes too long, or it costs you money), and how do you know?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have the details on that. I haven't written down what exactly goes wrong or how often, so I can't give you numbers. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who would use the online refund request, and who decides whether a refund is approved (for example, the customer buying the item, a gift recipient, or your support staff)?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers use it, and for a gift, the person who received it can request the refund too. Priya, our support lead, approves every request."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What limits the refund (for example, a time window after delivery, items that cannot be returned, or the payment system that sends the money back)?"
+  },
+  {
+    "role": "Person",
+    "text": "The refund window is 30 days from delivery. The item has to be in reasonable condition, which means unused, with original tags and packaging, so opened electronics count as used."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a gift recipient requests a refund, who receives the money (the original buyer, the recipient, or store credit), and what does the recipient need to prove they received the gift?"
+  },
+  {
+    "role": "Person",
+    "text": "The money is paid as store credit to the recipient, not to the buyer's card. I have not decided what the recipient needs to prove they received the gift."
+  }
+]

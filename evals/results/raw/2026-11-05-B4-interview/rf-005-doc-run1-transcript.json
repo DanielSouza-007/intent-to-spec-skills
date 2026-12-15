@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem are customers or Northwind facing today with refunds (for example, customers not knowing where their request stands, or contacting support to ask), and what evidence do you have that it is a real and costly problem?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers contact support asking where their refund is. I don't have the exact ticket numbers or cost figures to share right now. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a refund request moves through its statuses (Received, Approved, Refunded, Declined, On hold), who or what changes the status at each step, and what exact rule or event triggers each change?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. The one thing I do know is that On hold is for when we can't find the order number."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The draft says the status page shows \"real-time updates\" and must be \"easy to understand\", but neither is measurable yet. How will you decide the status page and emails are working: for example, what should change in the number of \"where is my refund\" contacts, and how quickly should a customer see a new status after it changes?"
+  },
+  {
+    "role": "Person",
+    "text": "We want \"where is my refund\" tickets to drop by 40 percent within 3 months. A status change should show on the page within 1 minute. For easy to understand, 9 out of 10 test customers should be able to tell their refund status within 10 seconds."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who or what is allowed to move a refund request from one status to the next (for example, a support agent, a finance person, or an automated system), and what must be true for each move, such as what makes a request Approved, Refunded, or Declined?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet, who can move a request or what has to be true for each step. I only know that On hold is for when we can't find the order number."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do refund requests and customer email addresses live today (which system or tool), and how would the status page and emails get their data from it, including how a customer reaches their own request page?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know where that data lives today or how the page would get it. I haven't decided how customers reach their own request page either."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who writes and reviews the notification message text before launch (P5), and what should the customer be told in each status, especially Declined and On hold, such as whether a reason is given or what the customer should do next?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, reviews and signs off all the message texts before launch. I haven't decided what each status should say, including whether Declined or On hold gives a reason or next steps."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who at Northwind will make the decisions you haven't settled yet (who can change a status and what each change requires, where the refund data lives, and how customers reach their own page), and is there a launch date, budget, or other limit the work has to fit within?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who will make those decisions, and I don't have a launch date or budget yet. The only firm limit I know of is that emails and the status page need to be in English and French at launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft lists four statuses in P2 but adds On hold in P6, so what should happen when a request goes On hold, and when it leaves On hold: does the customer get an email each time, and what moves it out of On hold (for example, the order number is found, or the customer supplies it)?"
+  },
+  {
+    "role": "Person",
+    "text": "On hold is a real fifth status, and it's for when we can't find the order number. I haven't decided what moves a request out of On hold or what happens when it leaves. My draft says customers get an email each time the status changes, but I haven't thought through On hold specifically."
+  }
+]

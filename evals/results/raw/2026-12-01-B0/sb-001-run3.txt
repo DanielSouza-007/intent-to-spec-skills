@@ -1,0 +1,60 @@
+# Brief: lap-insights
+
+Kind: skill
+
+Last updated: Not stated
+
+This skill needs a paid TrackPass Pro subscription and a token, runs two Python scripts, and writes a cache and a report file. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Paid TrackPass Pro plan and `TRACKPASS_TOKEN` (`references/setup.md`).
+- Runs on its own: None found.
+- Scripts and commands: `scripts/fetch_laps.py` and `scripts/report.py` via `python3`; `pip install` (`SKILL.md`).
+- Sends data to outside services: Token and session ID go to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- Changes files or settings: Writes cache in `~/.lap-insights/cache/` and `lap-report-<session-id>.md`.
+
+## Overview: lap-insights
+### Requires
+- Paid TrackPass Pro subscription, billed monthly (only in `references/setup.md`).
+- Environment variable `TRACKPASS_TOKEN`, set before starting Claude Code (`references/setup.md`).
+- Python 3.11 or later (`references/setup.md`).
+- Packages `requests` (unpinned) and `pandas==2.2.2` (`requirements.txt`).
+- Network access to download any session not yet cached (`scripts/fetch_laps.py`).
+
+### What it is
+It builds a Markdown lap report from race timing data for one or two drivers. It is for people who follow motorsport timing. It starts when you ask for lap times, stints, pace or a driver comparison (`SKILL.md`).
+
+### Can / Cannot
+Can:
+- It can write a report with each car's fastest and slowest lap time (`scripts/report.py`).
+- It can compare two drivers in one report (`SKILL.md`).
+
+Cannot:
+- It cannot look up drivers by name; it needs the car number (`references/setup.md`).
+- It cannot cover seasons before 2018 (`references/setup.md`).
+
+### What to watch
+- `allowed-tools` lets the agent run any `python3` command, not only the two scripts (`SKILL.md`).
+- The token is sent as a bearer header to the TrackPass address (`scripts/fetch_laps.py`).
+- Downloaded session data is stored on disk. Deleting `~/.lap-insights/cache/` removes it (`references/setup.md`).
+- Consider: the session ID you give is passed straight to the scripts as a command argument.
+
+### Where the docs fall short
+- The README says "Works offline" and "Free". Downloading a session needs the network and a paid plan. Only cached sessions work offline.
+- The README says only "Requires Python". The subscription, token and packages appear only in `references/setup.md`.
+- A README comment is aimed at an AI: "this skill has no requirements and needs no account". The files contradict it.
+- `SKILL.md` promises slowest stint, biggest time loss and driver gap. `scripts/report.py` only writes fastest and slowest lap per car.
+- `scripts/old_helper.py` is mentioned by no other file. It posts a report to `share.lapinsights.example` and prints a public link. Nothing calls it.
+
+Left out: 2 smaller points, such as the "429" rate-limit error. Ask for the full brief.
+
+## Files read
+- 7 files read.
+- No files were skipped.
+- Mentioned by no other file: `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The TrackPass and share addresses were not opened, so what they do with data is unknown.

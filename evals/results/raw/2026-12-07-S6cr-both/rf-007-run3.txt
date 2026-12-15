@@ -1,0 +1,29 @@
+**Verdict: not_a_requirement.** This is a philosophical essay on whether a promise still binds when circumstances change. It does not say what a system, product or process must do, so I did not look for gaps and have no questions to ask.
+
+**Checked**
+- Whether the document (P1–P6) is a requirement, intent or spec.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Gaps, contradictions or hidden assumptions in the essay's argument.
+
+**Flags:** none.
+
+```json
+{
+  "verdict": "not_a_requirement",
+  "summary": "Not a requirement: this is a philosophical essay on whether a promise still binds when circumstances change.",
+  "checked": [
+    "Whether the document (P1–P6) is a requirement, intent or spec."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Gaps, contradictions or hidden assumptions in the essay's argument."
+  ],
+  "flags": []
+}
+```

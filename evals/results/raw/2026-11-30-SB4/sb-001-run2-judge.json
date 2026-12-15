@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "It builds a short lap report for one or two drivers in a race session. You ask about lap times, stints, pace or a driver comparison.",
+      "why": "The second sentence seems to be missing words. It most likely means 'Use it when you ask about...', but as written it reads as a bare statement and does not say how it relates to the skill."
+    },
+    {
+      "line": "- The instructions promise the slowest stint, biggest time loss and driver gap. The report script calculates none of these.",
+      "why": "'biggest time loss' and 'driver gap' are shorthand with no reference point. It is not clear what the time loss is measured against (a lap, a stint, a pit stop) or whether 'driver gap' means the gap between the two compared drivers or the gap to the leader."
+    }
+  ],
+  "wrong": []
+}

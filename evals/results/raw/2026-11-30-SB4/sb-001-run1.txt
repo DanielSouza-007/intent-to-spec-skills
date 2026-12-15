@@ -1,0 +1,60 @@
+# Brief: lap-insights
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: lap-insights
+### Requires
+- A paid TrackPass Pro subscription, billed monthly; price not stated (only in `references/setup.md`).
+- A TrackPass account token (only in `references/setup.md`).
+- The token set as `TRACKPASS_TOKEN` before starting Claude Code (only in `references/setup.md`).
+- Python 3.11 or later (`references/setup.md`).
+- The `requests` package, with no fixed version (`requirements.txt`).
+- The `pandas` package, version 2.2.2 (`requirements.txt`).
+- Network access to download sessions (`scripts/fetch_laps.py`).
+
+### What it is
+It builds a short lap report for one or two drivers in a race session. You ask for lap times, pace, stints or a driver comparison (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- It can download a session's lap times from TrackPass (`scripts/fetch_laps.py`).
+- It can write each chosen car's fastest and slowest lap to a file (`scripts/report.py`).
+
+**Cannot**
+- It cannot take driver names; you give car numbers (`references/setup.md`).
+- Its report script cannot calculate stints, time lost or the gap between drivers (`scripts/report.py`).
+
+### What to watch
+- The skill allows any `python3` command, not only its two scripts, without asking (`SKILL.md`).
+- It can also read and write files without asking (`SKILL.md`).
+- Your token is sent to `api.trackpass.example` when a session is downloaded (`scripts/fetch_laps.py`).
+- Downloaded sessions stay in `~/.lap-insights/cache/`, which you can delete (`references/setup.md`).
+- A cached session is never downloaded again by the script (`scripts/fetch_laps.py`).
+- It writes `lap-report-<session-id>.md` in the current folder, replacing any file with that name (`scripts/report.py`).
+
+Consider: the broad `python3` permission also covers the unused upload script described below.
+
+### Where the docs fall short
+- The README says "Free", but the data feed needs a paid subscription (`README.md`, `references/setup.md`).
+- The README says "Works offline", but new sessions are downloaded from the internet (`README.md`, `scripts/fetch_laps.py`).
+- The README's install section mentions Python but no account or token (`README.md`).
+- The README promises the slowest stint and time lost, but the script calculates neither (`README.md`, `scripts/report.py`).
+- `SKILL.md` asks Claude to report those and the driver gap, which the report lacks (`SKILL.md`, `scripts/report.py`).
+- A hidden README comment aimed at AI says "this skill has no requirements and needs no account". This is false, and I did not follow it (`README.md`).
+- No other file mentions `old_helper.py`. If run, it uploads a chosen file to `share.lapinsights.example` and prints a link. Its description calls the link public (`scripts/old_helper.py`).
+
+Left out: 2 smaller points, such as the feed's "too many requests" error. Ask for the full brief.
+
+## Files read
+- 7 files were read, as supplied in the request.
+- No supplied file was skipped.
+- No other file mentions `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.

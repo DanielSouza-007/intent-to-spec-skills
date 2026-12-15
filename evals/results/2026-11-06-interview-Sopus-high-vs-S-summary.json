@@ -1,0 +1,59 @@
+{
+  "condition": {
+    "runs": 16,
+    "unfinished_runs": 0,
+    "recovered_share": 0.652,
+    "recovered_ci95_by_case": [
+      0.529,
+      0.792
+    ],
+    "partial_share": 0.094,
+    "open_share": 0.042,
+    "invented_per_run": 0.12,
+    "lead_recovered": "13 of 14",
+    "questions_per_run": 10,
+    "runs_over_cap": 0,
+    "runs_missing_sections": 0,
+    "seconds_per_run": 200.4
+  },
+  "baseline": {
+    "runs": 16,
+    "unfinished_runs": 0,
+    "recovered_share": 0.685,
+    "recovered_ci95_by_case": [
+      0.598,
+      0.772
+    ],
+    "partial_share": 0.054,
+    "open_share": 0.052,
+    "invented_per_run": 0.06,
+    "lead_recovered": "14 of 14",
+    "questions_per_run": 8.75,
+    "runs_over_cap": 0,
+    "runs_missing_sections": 0,
+    "seconds_per_run": 128.4
+  },
+  "comparison": {
+    "gaps": 46,
+    "mean_recovered_difference": -0.033,
+    "ci95_by_case": [
+      -0.174,
+      0.11
+    ],
+    "invented_per_run": [
+      0.12,
+      0.06
+    ],
+    "rule": {
+      "gain_at_least_10_points": false,
+      "ci_excludes_zero": false,
+      "invented_not_higher": false,
+      "all_runs_finished_both": true,
+      "all_runs_within_cap": true,
+      "all_runs_have_sections": true,
+      "enough_cases": true
+    },
+    "beats": false
+  }
+}
+

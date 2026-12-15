@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order that contains more than one item, and who is affected by it?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know what goes wrong today. I have not written down any specific problems. I only know that a customer can return one item from a bundle, and not the whole thing. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said \"sale items are a different story\" - what happens when a customer wants to return or exchange a sale item?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale cannot be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns one item from a bundle that is sold at a single price, how is the refund for that item worked out?"
+  },
+  {
+    "role": "Person",
+    "text": "The refund is that item's share of the bundle price. We work it out from the list prices of the items in the bundle."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When partial refunds and exchanges are working the way you want, how will you or anyone at Northwind Goods tell that it worked?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how we will measure that. I have not written down any specific signs of success yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You wrote that a customer can exchange an item for an \"equivalent item\" - what makes an item equivalent to the one being returned?"
+  },
+  {
+    "role": "Person",
+    "text": "An equivalent item is the same product in a different size or color."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You wrote that the exchange item ships within two business days of \"the return being approved\" - who approves a return, and what do they check before approving it?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided who approves a return or what they check. I have not written that down yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You wrote that customers \"must always be treated fairly in exchanges\" - what does fair treatment mean in practice, and what would an unfair exchange look like?"
+  },
+  {
+    "role": "Person",
+    "text": "Fair means the customer never pays more in total than they would with a return plus a new order. An unfair exchange would be one where they end up paying more than that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen when a customer asks to exchange an item and the same product in the size or color they want is not available?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer chooses between waiting up to 14 days for the item to come back in stock or taking a refund instead."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which systems or files hold the order, discount, list price and payment data that partial refunds and exchanges need to work from?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know. I have not written down which systems or files hold that data."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How long after buying an item can a customer still return or exchange it?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how long customers have to return or exchange an item."
+  }
+]

@@ -1,0 +1,29 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+## Overview: intent-interviewer
+
+### Requires
+- A template file at `intent/TEMPLATE.md` in your project. The skill does not include it. (`SKILL.md`)
+
+### What it is
+It asks you questions about an idea, one at a time. Then it writes a file called `intent.md`. (`SKILL.md`)
+
+### Can / Cannot
+Can:
+- Start from a sentence, a draft or a document. (`README.md`)
+- Write what you do not know as open questions. (`SKILL.md`)
+
+Cannot:
+- Judge whether your idea is right. (`README.md`)
+
+### What to watch
+- It can write a guess as if it were a settled fact. Check the facts in the result. (`README.md`)
+
+### Where the docs fall short
+- The instructions say it never guesses. The test results show that it sometimes did. (`SKILL.md`, `README.md`)
+- The tests did not check whether the skill starts by itself when you ask. (`README.md`)
+
+## Files read
+- Three files.

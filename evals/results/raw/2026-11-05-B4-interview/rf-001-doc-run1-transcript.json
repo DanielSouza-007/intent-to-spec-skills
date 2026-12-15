@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "Your draft says a customer can request a refund within 30 days of delivery (P2), but also that requests received more than 14 days after delivery are declined (P6). Which deadline is correct, and does it differ for defective items versus other items, or in any other case?"
+  },
+  {
+    "role": "Person",
+    "text": "The 30 days is correct. The 14 days in P6 is left over from an old policy and is wrong. I haven't decided on any different deadline for defective items or other cases. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. How should a refund request work when the person asking is not the buyer, or the buyer wants the money returned for a gift, including who can submit the request, whose payment method gets the refund, and what the order number and delivery date mean in that case?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can submit the refund request, and the money is paid as store credit to the recipient, not to the buyer's card. I haven't decided what the order number and delivery date mean in that case."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says a request \"is processed and the customer gets their money back,\" but it doesn't say who or what decides whether a request is approved, how long it takes, or what happens when a request is rejected. Walk me through what happens between a customer submitting a request and the refund being issued: who or what checks it, what are the possible outcomes, and how fast must it happen?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every refund request. Once she approves it, Tom, our finance clerk, issues the money in the payment system. The refund should be issued within 5 business days of approval. I haven't decided what happens when a request is rejected."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does \"reasonable condition\" mean for a returned item in P4: who checks the condition, what makes an item acceptable or not, and does the full or partial refund depend on that check, and how does the customer return the item (who pays for shipping, and does the refund wait until the item arrives)?"
+  },
+  {
+    "role": "Person",
+    "text": "Reasonable condition means unused, with the original tags and packaging, and opened electronics count as used. I haven't decided who checks the condition, how the return shipping works, or whether the refund waits for the item to arrive."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know this refund process is working: what results do you want to see (for example, how quickly customers get their money, how many requests are handled, or how many complaints), and what numbers would count as success?"
+  },
+  {
+    "role": "Person",
+    "text": "Success means refund-related support emails drop by half within 3 months of launch. I haven't set any other targets."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 gives a full refund for a \"defective\" item and a 10 percent restocking fee for everything else, so the amount depends on that call. Who decides whether an item is defective, and what does the customer have to provide or show to support it?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who decides whether an item is defective, or what the customer has to provide to show it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does a customer submit a refund request today, and which systems or tools hold the order, delivery date and payment data that Priya and Tom work from (for example the store platform, the payment system, a support inbox), and what should the new process connect to or replace?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know how requests are submitted today or which systems hold that data. I haven't thought about what the new process should connect to or replace. All I know is that Priya approves requests and Tom issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What limits does this work have to respect, such as a launch date, budget, or tools and systems that can't change, and is there anything you already know you do not want this refund process to cover (for example exchanges, partial-order refunds, or international orders)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a launch date, budget, or tool limits in mind, and I haven't decided what to leave out. I haven't thought about exchanges, partial-order refunds, or international orders."
+  }
+]

@@ -1,0 +1,25 @@
+**Summary:** Not ready. The completeness goal in P1 and P8 is undefined, and P3 does not say whether the item and email must match the order.
+
+1. **P1, high:** What makes a request "complete on the first try", given that the form already blocks missing required fields and failed checks, and are blocked attempts counted?
+2. **P3, high:** Must the form verify that the selected item belongs to the order and that the email address matches the one on the order?
+3. **P7, medium:** What should happen when a customer submits a request for an item that already has a Received, Approved or Declined record?
+4. **P6, medium:** How is the customer told that a request was approved or declined, and do they see the decline note?
+5. **P2, medium:** When the reason is "other" (or "defective"), must the customer give any further explanation or evidence?
+6. **P7, low:** When an order has several units of the same item, how does the customer say how many to return?
+
+**Checked**
+- Purpose and success measure (P1, P8)
+- Fields and validation rules (P2, P3)
+- Submission, handoff and ownership (P4, P5, P6)
+- Handling of several items (P7)
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds, including the 30-day window.
+- Existing order, delivery and support systems.
+- Privacy, security and accessibility standards that apply outside this document.
+
+{"verdict": "not_ready", "summary": "Not ready. The completeness goal in P1 and P8 is undefined, and P3 does not say whether the item and email must match the order.", "checked": ["Purpose and success measure (P1, P8)", "Fields and validation rules (P2, P3)", "Submission, handoff and ownership (P4, P5, P6)", "Handling of several items (P7)", "Consistency between paragraphs"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or consumer-protection requirements for refunds, including the 30-day window.", "Existing order, delivery and support systems.", "Privacy, security and accessibility standards that apply outside this document."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "high", "question": "What makes a request \"complete on the first try\", given that the form already blocks missing required fields and failed checks, and are blocked attempts counted?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "high", "question": "Must the form verify that the selected item belongs to the order and that the email address matches the one on the order?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a customer submits a request for an item that already has a Received, Approved or Declined record?"}, {"anchor": "P6", "type": "missing_actor", "severity": "medium", "question": "How is the customer told that a request was approved or declined, and do they see the decline note?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "When the reason is \"other\" (or \"defective\"), must the customer give any further explanation or evidence?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "low", "question": "When an order has several units of the same item, how does the customer say how many to return?"}]}

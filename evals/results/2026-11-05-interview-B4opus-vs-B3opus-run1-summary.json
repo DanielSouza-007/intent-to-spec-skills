@@ -1,0 +1,234 @@
+{
+  "condition": {
+    "runs": 8,
+    "unfinished_runs": 0,
+    "recovered_share": 0.696,
+    "recovered_ci95_by_case": [
+      0.565,
+      0.826
+    ],
+    "partial_share": 0.067,
+    "open_share": 0.083,
+    "invented_per_run": 0.12,
+    "lead_recovered": "6 of 7",
+    "questions_per_run": 10,
+    "runs_over_cap": 8,
+    "runs_missing_sections": 0,
+    "seconds_per_run": 143.1
+  },
+  "runs": [
+    {
+      "start": "rf-001-doc",
+      "case": "rf-001",
+      "finished": true,
+      "per_gap": {
+        "F1": "recovered",
+        "F2": "recovered",
+        "F3": "recovered",
+        "F4": "recovered",
+        "F5": "recovered",
+        "F6": "recovered"
+      },
+      "recovered": 1.0,
+      "partial": 0.0,
+      "open": 0.0,
+      "invented": 0,
+      "lead": "recovered",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 144.8
+    },
+    {
+      "start": "rf-001-idea",
+      "case": "rf-001",
+      "finished": true,
+      "per_gap": {
+        "F1": "recovered",
+        "F2": "recovered",
+        "F3": "recovered",
+        "F4": "missing",
+        "F6": "recovered"
+      },
+      "recovered": 0.8,
+      "partial": 0.0,
+      "open": 0.0,
+      "invented": 0,
+      "lead": "recovered",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 144.1
+    },
+    {
+      "start": "rf-002-doc",
+      "case": "rf-002",
+      "finished": true,
+      "per_gap": {
+        "F1": "missing",
+        "F2": "recovered",
+        "F3": "open",
+        "F4": "missing",
+        "F5": "recovered",
+        "F6": "recovered"
+      },
+      "recovered": 0.5,
+      "partial": 0.0,
+      "open": 0.16666666666666666,
+      "invented": 0,
+      "lead": "recovered",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 143.8
+    },
+    {
+      "start": "rf-003-doc",
+      "case": "rf-003",
+      "finished": true,
+      "per_gap": {
+        "F1": "recovered",
+        "F2": "recovered",
+        "F3": "missing",
+        "F4": "recovered",
+        "F5": "recovered",
+        "F6": "recovered"
+      },
+      "recovered": 0.8333333333333334,
+      "partial": 0.0,
+      "open": 0.0,
+      "invented": 0,
+      "lead": "recovered",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 146.3
+    },
+    {
+      "start": "rf-004-doc",
+      "case": "rf-004",
+      "finished": true,
+      "per_gap": {
+        "F1": "recovered",
+        "F2": "invented",
+        "F3": "recovered",
+        "F4": "recovered",
+        "F5": "recovered",
+        "F6": "open"
+      },
+      "recovered": 0.6666666666666666,
+      "partial": 0.0,
+      "open": 0.16666666666666666,
+      "invented": 1,
+      "lead": "recovered",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 142.3
+    },
+    {
+      "start": "rf-004-idea",
+      "case": "rf-004",
+      "finished": true,
+      "per_gap": {
+        "F1": "partial",
+        "F3": "recovered",
+        "F4": "recovered",
+        "F5": "recovered",
+        "F6": "missing"
+      },
+      "recovered": 0.6,
+      "partial": 0.2,
+      "open": 0.0,
+      "invented": 0,
+      "lead": "missing",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 134.7
+    },
+    {
+      "start": "rf-005-doc",
+      "case": "rf-005",
+      "finished": true,
+      "per_gap": {
+        "F1": "recovered",
+        "F2": "recovered",
+        "F3": "missing",
+        "F4": "recovered",
+        "F5": "open",
+        "F6": "partial"
+      },
+      "recovered": 0.5,
+      "partial": 0.16666666666666666,
+      "open": 0.16666666666666666,
+      "invented": 0,
+      "lead": "excluded",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 150.5
+    },
+    {
+      "start": "rf-006-doc",
+      "case": "rf-006",
+      "finished": true,
+      "per_gap": {
+        "F1": "recovered",
+        "F2": "partial",
+        "F3": "recovered",
+        "F4": "recovered",
+        "F5": "open",
+        "F6": "recovered"
+      },
+      "recovered": 0.6666666666666666,
+      "partial": 0.16666666666666666,
+      "open": 0.16666666666666666,
+      "invented": 0,
+      "lead": "recovered",
+      "questions": 10,
+      "within_cap": false,
+      "missing_sections": [],
+      "seconds": 138.6
+    }
+  ],
+  "baseline": {
+    "runs": 8,
+    "unfinished_runs": 0,
+    "recovered_share": 0.5,
+    "recovered_ci95_by_case": [
+      0.293,
+      0.609
+    ],
+    "partial_share": 0.108,
+    "open_share": 0.221,
+    "invented_per_run": 0,
+    "lead_recovered": "7 of 7",
+    "questions_per_run": 6.12,
+    "runs_over_cap": 2,
+    "runs_missing_sections": 0,
+    "seconds_per_run": 92.8
+  },
+  "comparison": {
+    "gaps": 46,
+    "mean_recovered_difference": 0.196,
+    "ci95_by_case": [
+      0.056,
+      0.348
+    ],
+    "invented_per_run": [
+      0.12,
+      0
+    ],
+    "rule": {
+      "gain_at_least_10_points": true,
+      "ci_excludes_zero": true,
+      "invented_not_higher": false,
+      "all_runs_finished_both": true,
+      "all_runs_within_cap": false,
+      "all_runs_have_sections": true,
+      "enough_cases": true
+    },
+    "beats": false
+  }
+}

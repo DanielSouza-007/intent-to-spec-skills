@@ -1,0 +1,55 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (v1.1 date given in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes an `intent.md` file (`SKILL.md`). The save location is Not stated.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`README.md`, `SKILL.md`). It is not in the files read.
+- `coverage-model.md` in the skill folder (`SKILL.md`).
+- Tested on Claude Sonnet 5.5, which `README.md` recommends. Opus 5.5 at high effort also ran.
+
+### What it is
+A skill that interviews a person about an idea and writes `intent.md`, so an AI agent can build from it (`SKILL.md`). It starts from a sentence, a draft or a document. It maps the input against 11 areas in `coverage-model.md`, then asks one open question at a time about the biggest gap.
+
+### Can / Cannot
+- Can ask up to 10 questions, one per message, and write `intent.md` with front matter and item IDs (`SKILL.md`).
+- Can record "I don't know" as an open question with an owner (`SKILL.md`).
+- Cannot suggest answers, judge the idea, give legal or financial advice, or design the solution (`SKILL.md`).
+- Does not check finished specs. `README.md` points to `missing-info-detector` for that.
+
+### What to watch
+- The skill can state an inference or an unclear draft line as settled fact. Read the result before building from it (`README.md`).
+- The invented-facts bar was not met: 1 in 16 runs on Sonnet, 2 in 16 on Opus, and 1 in the real run (`README.md`).
+- Testing used small, fictional, single-feature ideas and one simulated person. Multi-system or multi-stakeholder work was not tested (`README.md`).
+- The v1.1 template change was not rescored (`README.md`).
+- How to remove it: Not stated.
+
+### Where the docs fall short
+- `README.md` says working without the template is "parked". `SKILL.md` gives no instruction for a missing template.
+- `SKILL.md` Step 4 says to stop when no high gap is left, then says medium gaps are worth asking while questions remain. The two lines conflict.
+- The one-question-per-turn result (16 of 16) is for Opus. Nothing is stated for Sonnet, the recommended model (`README.md`).
+- `README.md` labels results "Verified primary", but they come from simulated answers and the author's own run. Saving prep time is "Not measured".
+- `coverage-model.md` still lists two open questions for Daniel: whether 11 areas are too many, and whether Evidence is worth a question.
+- The files contain no text aimed at an agent reader.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+Named but not provided: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md`, `intent/03-interviewer/`, and the logs under `evals/results/`.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

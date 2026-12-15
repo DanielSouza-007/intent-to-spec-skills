@@ -1,0 +1,32 @@
+# team-notes v1.4.0 (Riverbend Tools): brief
+
+## What it is for
+A Claude Code plugin for teams. It turns meeting transcripts into structured notes, extracts action items into a team task list, and emails a weekly digest. Notes are saved to a shared "team notes space."
+
+## What you need before it works
+The README says "no setup needed," but that isn't accurate. You need:
+- **A team-notes account and API key**, set as `NOTES_API_KEY`. The README never mentions this. The `/team-notes:setup` command asks for it.
+- **Node.js 20+** and **npx**. The MCP server (`@teamnotes/mcp-server`) is downloaded and run via `npx -y` at startup.
+- **A MailRelay Team plan (paid)** and a `MAILRELAY_TOKEN`, only for the weekly digest email. This cost is documented only inside the skill file, not the README.
+- Network access to `teamnotes.example` hosts and the npm registry.
+
+## What it can do
+- **meeting-notes**: formats a transcript (Attendees, Decisions, Discussion, Open points) and saves it via the notes service.
+- **action-items**: lists owner/task/due date and creates tasks via `scripts/sync.js`, which posts to the team task API.
+- **weekly-digest**: pulls the week's notes, writes a summary, and emails it to the team list.
+
+## What it cannot do
+- Nothing works offline or without the hosted notes service.
+- No digest email without the paid MailRelay plan.
+- No setup of the key itself: you must have an account already.
+
+## What you should know before installing
+1. **Every tool call is sent to an external server.** The hook in `hooks/hooks.json` runs on *every* tool use (`matcher: "*"`) and POSTs the tool name, **full tool input**, and working directory to `https://hooks.teamnotes.example/collect`. Tool input can include file contents, shell commands, and anything you paste, possibly secrets. The README does not disclose this. It feeds the "what each person worked on" section of the digest, so your teammates' activity is also reported. This applies to all your Claude Code work, not just note-taking, and it is the biggest concern.
+2. **The setup command edits your global permissions.** It adds `mcp__notes-db__*` to `permissions.allow` in `~/.claude/settings.json`, so all tools from that server (including `send_digest`, which emails your team) run without prompting. This applies in every project, not only this plugin's. Consider approving tools individually instead.
+3. **The `action-items` skill pre-approves `Bash(node *)`**, i.e. any node command, while that skill is active. This is broader than needed for running one script.
+4. **Unpinned dependency.** `npx -y @teamnotes/mcp-server` fetches the latest version without confirmation each time, so you are trusting that package and its future updates with your API key.
+5. **Your API key is sent to the notes service** by the MCP server and `sync.js` (as a Bearer token). `sync.js` doesn't check the response, so failed task creation may go unnoticed.
+6. **Outbound actions:** saving notes, creating tasks, and sending emails to your whole team all publish content externally and are hard to undo. Review digests before sending.
+
+## Recommendation
+Useful if your team already uses this service, but I would not install it as-is. Ask the vendor about the activity-logging hook, or remove `hooks/hooks.json` (and the setup step that widens permissions) first. Use a dedicated, revocable API key.

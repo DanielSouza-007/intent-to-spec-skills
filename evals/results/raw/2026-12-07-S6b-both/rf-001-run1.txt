@@ -1,0 +1,25 @@
+**Summary:** Not ready. High-severity gaps are at P6 (conflicts with P2), P3 (no decision maker or decision rule) and P4 (defect determination and return step).
+
+1. **P6, high:** Is the refund request window 30 days after delivery (P2) or 14 days (P6), or do the two apply to different cases?
+2. **P3, high:** Who or what approves or declines a request, and is any request that meets the rules approved automatically?
+3. **P4, high:** Who decides whether an item is defective, and on what evidence?
+4. **P4, high:** Must the store receive and inspect the returned item before paying, and what happens if it is not in "reasonable condition"?
+5. **P2, medium:** Can a customer request a refund for only some items or quantities in an order, and if so, how are they identified?
+6. **P5, medium:** What measurable targets define "simple and fast", such as the maximum time from request to refund?
+
+**Checked**
+- Whether the document is a requirement.
+- Contradictions between paragraphs.
+- Who performs each action.
+- Edge cases in eligibility, returns, amounts, payment and notifications.
+- Whether terms and success criteria can be tested.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection, privacy or payment rules.
+- Fit with any existing order, payment or email systems.
+- Lower-ranked gaps beyond the limit of 6 questions.
+
+{"verdict": "not_ready", "summary": "Not ready. High-severity gaps are at P6 (conflicts with P2), P3 (no decision maker or decision rule) and P4 (defect determination and return step).", "checked": ["Whether the document is a requirement.", "Contradictions between paragraphs.", "Who performs each action.", "Edge cases in eligibility, returns, amounts, payment and notifications.", "Whether terms and success criteria can be tested."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Compliance with consumer protection, privacy or payment rules.", "Fit with any existing order, payment or email systems.", "Lower-ranked gaps beyond the limit of 6 questions."], "flags": [{"anchor": "P6", "type": "contradiction", "severity": "high", "question": "Is the refund request window 30 days after delivery (P2) or 14 days (P6), or do the two apply to different cases?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and is any request that meets the rules approved automatically?"}, {"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and on what evidence?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the store receive and inspect the returned item before paying, and what happens if it is not in \"reasonable condition\"?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "Can a customer request a refund for only some items or quantities in an order, and if so, how are they identified?"}, {"anchor": "P5", "type": "untestable_criterion", "severity": "medium", "question": "What measurable targets define \"simple and fast\", such as the maximum time from request to refund?"}]}

@@ -1,0 +1,57 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready to build. The high-severity gaps are in P1, where the success measure is undefined, and P3, where nothing says whether the requester must be tied to the order.",
+  "checked": [
+    "Whether the document is a requirement.",
+    "Actors, fields, validation, submission, handoff and ownership in P1 to P8.",
+    "Edge cases, ambiguous terms and contradictions that could change what gets built.",
+    "Whether the success goal can be measured as written."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal, privacy, security and accessibility compliance.",
+    "Existing order, delivery and support systems the form would connect to."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "What makes a request \"complete on the first try\", given that the form already blocks submissions that fail its checks, and should failed or abandoned attempts be recorded and counted?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who may submit a request for an order: anyone who knows the order number, or only someone whose email address or login matches that order?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "How is the item entered and checked against the order, and how is quantity handled when the order has several units of the same item?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Is the customer told when a request is Approved or Declined, and if so, by whom, how, and does the customer see the decline note?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When the reason is \"other\" (or \"defective\"), must the customer give any further detail, such as a text explanation or a photo?"
+    }
+  ]
+}
+```

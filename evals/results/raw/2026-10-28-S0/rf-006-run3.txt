@@ -1,0 +1,5 @@
+Goal: find up to 6 gaps in the Northwind refund-report draft that would make an agent build the wrong thing, and return them as ranked JSON.
+
+Assumption: you are present, so Step 0 applies. I have not shown any findings.
+
+Before I do: in a sentence or two, what do you expect is missing or risky in this document?

@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with returns and warehouse intake at Northwind Goods that this document is meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a list of specific problems to point to. I wrote this to get the return process written down in one place, but I can't say what goes wrong today without guessing. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said some sellers ship straight from their own place. When a customer returns an item from one of those sellers, what happens to it?"
+  },
+  {
+    "role": "Person",
+    "text": "It goes back to the partner seller's address, not our warehouse. The partner inspects it themselves."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a partner seller inspects a return themselves, what has to happen before Northwind Goods issues the refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. The draft only covers our own warehouse inspection, so I'd need to work out how we'd know the partner has finished."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You wrote that damaged returns are escalated - who receives the escalation, and what do they decide?"
+  },
+  {
+    "role": "Person",
+    "text": "They go to Lena, the warehouse supervisor. She decides between a partial refund and a courier damage claim."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the customer pays return shipping, which is deducted from the refund, and P7 says it is free for defective items, but P5 records \"defective\" only after inspection - when and how is it decided whether the customer pays the shipping cost?"
+  },
+  {
+    "role": "Person",
+    "text": "Return shipping is free for defective items and for orders over 50 dollars. Everyone else pays a flat 6 dollars, deducted from the refund. I haven't decided how we'd know an item is defective before inspection, so I can't say exactly when that gets settled."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When this return process is running as you describe it, how will you tell that it works, and who will check it?"
+  },
+  {
+    "role": "Person",
+    "text": "We want 95 percent of returns inspected within 2 business days, and fewer than 2 percent of inspection results corrected later. I haven't decided who will check those numbers."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You wrote \"when a refund request is accepted\" - who accepts a refund request, and what decides whether it is accepted?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I haven't worked out who accepts a request or what the rules for accepting it are."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to a return when the customer drops the parcel at the courier counter after the 14 days of the return label have passed?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. The draft says labels are valid for 14 days, but I haven't worked out what happens with a late parcel."
+  }
+]

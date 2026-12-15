@@ -1,0 +1,25 @@
+**Summary:** Not ready. P1 sets a target for requests that "arrive complete on the first try", but "complete" and "first try" are undefined, and incomplete or failing requests are never submitted.
+
+1. **P1** (high): What counts as a "complete" request and a "first try", given that the form already blocks submissions that fail its checks, and should blocked attempts be recorded for the P8 report?
+2. **P3** (medium): Must the email address and selected item match the order, or is an existing, recently delivered order number enough?
+3. **P7** (medium): What should happen when a customer submits another request for an item that already has a refund record, including a declined one or an order with several units of that item?
+4. **P6** (medium): Is the customer told of the Approved or Declined decision, and if so, how and does it include the decline note?
+5. **P2** (low): When the reason is "other" (or "defective"), must or may the customer add a free-text explanation?
+
+**Checked**
+- Purpose and success target
+- Fields and validation rules
+- Submission, handoff and status changes
+- Handling of several items
+- Ownership and monthly reporting
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with refund, consumer protection or privacy law.
+- How the order system, refund records and payments work outside this document.
+- Visual design, accessibility and security testing.
+
+{"verdict": "not_ready", "summary": "Not ready. P1 sets a target for requests that arrive complete on the first try, but 'complete' and 'first try' are undefined, and incomplete or failing requests are never submitted.", "checked": ["Purpose and success target", "Fields and validation rules", "Submission, handoff and status changes", "Handling of several items", "Ownership and monthly reporting", "Consistency between paragraphs"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Compliance with refund, consumer protection or privacy law.", "How the order system, refund records and payments work outside this document.", "Visual design, accessibility and security testing."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "high", "question": "What counts as a 'complete' request and a 'first try', given that the form already blocks submissions that fail its checks, and should blocked attempts be recorded for the P8 report?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "Must the email address and selected item match the order, or is an existing, recently delivered order number enough?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a customer submits another request for an item that already has a refund record, including a declined one or an order with several units of that item?"}, {"anchor": "P6", "type": "missing_actor", "severity": "medium", "question": "Is the customer told of the Approved or Declined decision, and if so, how and does it include the decline note?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "low", "question": "When the reason is 'other' (or 'defective'), must or may the customer add a free-text explanation?"}]}

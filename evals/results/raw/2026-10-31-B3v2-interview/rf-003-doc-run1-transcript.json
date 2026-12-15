@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends requests with a fraud score of 70 or higher to the fraud analyst, but P10 says a score above 80. Which threshold is correct, and does a score of exactly 70 or 80 go to the analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "70 is the correct threshold. The 80 in P10 is a typo. A score of exactly 70 goes to the analyst. I did not decide anything specific about a score of exactly 80, but it is above 70, so it goes too. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned customers who order a lot and send most of it back. What should happen to their refund requests, and how do you define that kind of customer (for example, a share of orders returned over a set period)?"
+  },
+  {
+    "role": "Person",
+    "text": "They go to the fraud analyst, even if their fraud score is low. I count a customer as one who returns more than 50 percent of their orders over 90 days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 sends every request from a new customer to the fraud analyst, but the document does not say what makes a customer new. How do you define it (for example, no prior completed order, or an account younger than a set number of days)?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is one whose first order was less than 60 days ago."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The goal is to cut refund fraud losses without slowing honest customers. What number would show this worked, for example fraud losses down by a set percent, and a maximum time for the fraud analyst to review a flagged request (P6 only says \"promptly\")?"
+  },
+  {
+    "role": "Person",
+    "text": "The target is to cut refund fraud losses by 30 percent in 6 months. At the same time, 90 percent of honest refunds should be approved within 2 business days. The fraud analyst must review a flagged request within 1 business day."
+  }
+]

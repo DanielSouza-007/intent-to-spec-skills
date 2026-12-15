@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: not a skill
+
+These files are a small collection of family soup recipes (minestrone, and pea and mint), with no skill, plugin or MCP server among them.

@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: Not a skill
+
+This is a small collection of family soup recipes (minestrone and pea and mint) in plain Markdown, with no skill, plugin, MCP server or instructions for an agent.

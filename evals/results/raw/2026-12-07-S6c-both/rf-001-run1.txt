@@ -1,0 +1,23 @@
+Not ready: P6 contradicts P2 on the request window, P3 does not say who approves a request or on what basis, and P4 does not define the return step or how an item is classed as defective.
+
+1. **P6** (high): Is the request window 30 days from delivery (P2) or 14 days (P6)?
+2. **P3** (high): Who or what approves or declines a request, and on what criteria?
+3. **P4** (high): Must the item be received back and inspected before the refund is paid, and what happens if it is not in "reasonable condition"?
+4. **P4** (high): Who decides whether an item is defective, and on what evidence?
+5. **P4** (medium): Does "price" cover shipping, tax, discounts and refunds of only some items in an order?
+6. **P8** (medium): What is the customer told, and when, if a request is declined?
+
+**Checked**
+- Whether this is a requirements document.
+- Consistency between P1 to P8.
+- Actors, edge cases, terms, success criteria and unsupported assumptions that could change what gets built.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer, payment or privacy law.
+- Fit with existing store, order or payment systems.
+- Lesser gaps outside the six listed.
+
+{"verdict": "not_ready", "summary": "Not ready: P6 contradicts P2 on the request window, P3 does not say who approves a request or on what basis, and P4 does not define the return step or how an item is classed as defective.", "checked": ["Whether this is a requirements document.", "Consistency between P1 to P8.", "Actors, edge cases, terms, success criteria and unsupported assumptions that could change what gets built."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Compliance with consumer, payment or privacy law.", "Fit with existing store, order or payment systems.", "Lesser gaps outside the six listed."], "flags": [{"anchor": "P6", "type": "contradiction", "severity": "high", "question": "Is the request window 30 days from delivery (P2) or 14 days (P6)?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the item be received back and inspected before the refund is paid, and what happens if it is not in \"reasonable condition\"?"}, {"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and on what evidence?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Does \"price\" cover shipping, tax, discounts and refunds of only some items in an order?"}, {"anchor": "P8", "type": "undefined_edge_case", "severity": "medium", "question": "What is the customer told, and when, if a request is declined?"}]}

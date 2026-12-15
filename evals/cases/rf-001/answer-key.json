@@ -1,0 +1,21 @@
+{
+  "case": "rf-001",
+  "role": "pilot",
+  "authorship": "ai-drafted",
+  "note": "Flaw list approved by Daniel 2026-10-28. Document text drafted by Claude. Used to pilot the matcher and scorer.",
+  "flaws": [
+    {"id": "F1", "anchors": ["P4"], "types": ["ambiguous_term"], "severity": "medium",
+     "description": "'Reasonable condition' is not defined."},
+    {"id": "F2", "anchors": ["P3", "DOC"], "types": ["missing_actor"], "severity": "high",
+     "description": "The request 'is processed' but nobody is named who approves it or issues the refund."},
+    {"id": "F3", "anchors": ["P4", "DOC"], "types": ["undefined_edge_case", "hidden_assumption"], "severity": "medium",
+     "description": "No rule for an order paid partly with store credit. 'The price' assumes one payment."},
+    {"id": "F4", "anchors": ["P5"], "types": ["untestable_criterion", "ambiguous_term"], "severity": "medium",
+     "description": "'Simple and fast' cannot be checked as pass or fail."},
+    {"id": "F5", "anchors": ["P2", "P6", "DOC"], "types": ["contradiction"], "severity": "high",
+     "description": "P2 allows refunds within 30 days of delivery. P6 declines requests after 14 days."},
+    {"id": "F6", "anchors": ["DOC", "P1"], "types": ["missing_success_measure"], "severity": "medium",
+     "description": "Nothing says how the store will tell that the refund process works."}
+  ],
+  "clean_traps": ["P7"]
+}

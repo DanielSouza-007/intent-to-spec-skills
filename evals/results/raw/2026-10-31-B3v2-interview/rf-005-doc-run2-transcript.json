@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem happens today when a customer asks for a refund (for example, they get no updates and contact support), and do you have any evidence of how often or how much it costs?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers write to support asking \"where is my refund,\" and that's what I want to cut down. I don't have numbers on how often it happens or what it costs. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says \"real-time updates\" on the status page, but P3 sends an email on each status change. Do you need the page to update live while the customer has it open, or is it enough that the page shows the current status each time the customer loads it?"
+  },
+  {
+    "role": "Person",
+    "text": "By real-time, I mean the page shows a change within 1 minute. I haven't decided whether it has to refresh by itself while the customer has it open."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 lists four statuses, but P6 adds On hold. Is On hold a fifth status, and should the customer get an email when a request is put On hold?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, On hold is a real fifth status, so the list in P2 is incomplete. I haven't decided whether the customer gets an email when a request goes On hold."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does a customer reach the status page for their request, for example through a link in each email, or by signing in to their account?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. Linking from each email seems the obvious way, but I haven't settled it."
+  }
+]

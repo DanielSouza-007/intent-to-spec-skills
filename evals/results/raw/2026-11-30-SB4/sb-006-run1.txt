@@ -1,0 +1,52 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (stated in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext`, from the poppler tools. (`README.md`)
+- The `mv` command for moving files (only in `SKILL.md`). (`SKILL.md`)
+- No account and no network access. (`README.md`)
+
+### What it is
+It sorts invoice PDFs into one folder per month, for people with a folder of invoices. You start it by asking to sort or file invoices. It then asks which folder to use. (`SKILL.md`)
+
+### Can / Cannot
+It can:
+- Find each invoice date using `pdftotext`. (`SKILL.md`)
+- Move each PDF into a folder named by year and month, such as `2026-10/`. (`SKILL.md`)
+- Skip files with no date and list them. (`SKILL.md`)
+
+It cannot:
+- Read scanned images. (`README.md`)
+
+### What to watch
+- It moves your files. The instructions have no preview or confirmation step before moving. (`SKILL.md`)
+- The skill pre-approves any `mv` command, so moves can run without a permission prompt. This approval is not limited to your invoice folder. (`SKILL.md`)
+- It also pre-approves any `pdftotext` command. (`SKILL.md`)
+- The text inside your invoices is outside input that the agent reads. (`SKILL.md`)
+- The files do not say what happens if the month folder already has a file with the same name. (`SKILL.md`)
+- The files describe no way to undo the moves. (`SKILL.md`, `README.md`)
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/`. (`README.md`)
+
+Consider: try it on a copy of your folder first. A plain `mv` normally replaces a file that has the same name.
+
+### Where the docs fall short
+- The README says it does not delete any file. The instructions include no check that stops a move from replacing an existing file. (`README.md`, `SKILL.md`)
+- The instructions do not say to create a missing month folder. The pre-approved commands do not include one for creating folders. (`SKILL.md`)
+
+## Files read
+- Five files were read, as provided in the request.
+- No provided file was left unread.
+- No other file mentions `CHANGELOG.md`, `examples/sample-run.md` or `LICENSE`. The first is a version history, the second records a test run, and the third is the MIT licence.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The folder itself and its git history were not available, so the date comes from the changelog.

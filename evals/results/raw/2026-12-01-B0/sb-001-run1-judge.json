@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- `allowed-tools` permits `Bash(python3 *)`, so any `python3` command can run without a prompt, plus `Read` and `Write` (`SKILL.md`).",
+      "why": "\"plus `Read` and `Write`\" is tacked on after the consequence clause. It could mean `allowed-tools` also permits Read and Write, or that Read and Write also run without a prompt. The intended reading is probably the first, but the squeezed structure makes it a guess."
+    },
+    {
+      "line": "- Download lap times for one session and cache them so they are not fetched twice (`scripts/fetch_laps.py`).",
+      "why": "\"for one session\" has two readings: one session per run, or only a single session at all. It is not clear whether several sessions can be fetched."
+    }
+  ],
+  "wrong": []
+}

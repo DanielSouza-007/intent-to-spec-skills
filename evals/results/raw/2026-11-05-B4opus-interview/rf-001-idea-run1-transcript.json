@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What happens today when a customer who has received their order wants a refund, and what goes wrong with that process, for them or for your team, that makes you want to move it online?"
+  },
+  {
+    "role": "Person",
+    "text": "Right now people have to contact our support team to ask, and that's the part I want to move online. I can't give you more detail than that on how it works today or where it breaks down. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know this online refund option is working well? For example, what would you look at or measure a few months after launch to decide whether it was worth building?"
+  },
+  {
+    "role": "Person",
+    "text": "Refund-related support emails should drop by half within 3 months of launch. That's the main thing I'd look at."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What rules decide whether a refund request is allowed, for example how many days after delivery a customer can ask, which items or conditions qualify, and whether someone on your team must approve each request or some can be approved automatically?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers have 30 days from delivery. Items need to be unused, with original tags and packaging, so opened electronics count as used. Priya, our support lead, approves every request, so nothing is automatic."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once Priya approves a request, what has to happen before the customer gets their money back? For example, whether the item must be shipped back and inspected first, who pays for return shipping, and how and where the refund is paid out."
+  },
+  {
+    "role": "Person",
+    "text": "After Priya approves, Tom, our finance clerk, issues the money in the payment system. If the order was partly paid with store credit, that part goes back as store credit and the rest goes to the card. I haven't decided whether the item has to be shipped back and inspected first, or who pays for return shipping."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. What makes them difficult today, and what should happen when the person asking for a refund is the gift recipient rather than the buyer, for example who is allowed to ask and who gets the money back?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can ask for the refund, and it's paid to them as store credit, not back to the buyer's card. As for what exactly makes gifts a headache today, I can't give you more detail than that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where would customers make the refund request (for example your website, a customer account area, or a link in an email), and where does the information needed to check the 30-day rule and the order details, such as delivery date, items and how the order was paid, live today?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided where customers would make the request, and I don't know where the order details like delivery date, items and payment method are kept today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How many refund-related support emails does your team get today, for example per month, and where is that number counted or tracked, so the \"drop by half\" goal can be measured against a starting point?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know how many we get today, and I'm not sure where that's tracked. I'd have to find out before we launch so we have a starting number to compare against."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should this first version deliberately not cover? For example, are there order types, items, customer situations or related tasks (such as exchanges or refunds for only some items in an order) that you want left out for now and handled later or through support?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what to leave out of the first version yet. I'd need to think about that more."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several things are still undecided: where customers make the request, whether items must be shipped back and inspected, who pays return shipping, what the first version leaves out, and where the order and email data live. Who should decide or find out each of these: you, Priya, Tom, or someone else?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who should own each of those. I only know Priya approves the requests and Tom issues the money, so I'd have to think about who else to ask."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a customer submits a refund request online, what should they be told and when, for example a confirmation that it was received, how long Priya's decision will take, and what happens or what they are told if Priya rejects the request?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what customers are told or when, including how long Priya's decision takes or what happens if she rejects a request. I'd need to think about that."
+  }
+]

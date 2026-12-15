@@ -1,0 +1,26 @@
+**Summary:** `not_ready`. P1 sets a 90 percent target for requests that "arrive complete on the first try", but neither P1 nor P8 defines how to count it.
+
+**Flags**
+
+1. **P1, high:** What makes a request "complete on the first try", given that P3 already stops failed requests from being submitted, and should failed or abandoned attempts be recorded and counted?
+2. **P3, medium:** Must the person submitting show that the order is theirs, for example with an email address that matches the order, or is a valid order number enough?
+3. **P2, medium:** Must the item belong to the entered order, and does the customer pick it from that order's items or type it in?
+4. **P7, medium:** What should happen when a request is submitted for an item that already has a Received, Approved or Declined record, including when the order contains several units of that item?
+5. **P6, medium:** Is the customer told when a request is Approved or Declined, and if so, how, and do they see the decline note?
+6. **P2, medium:** When the reason is "other" (or "defective" or "wrong item"), must the customer give any further explanation or evidence for the support agent to decide on?
+
+**Checked**
+- That the document is a requirement.
+- Purpose and success measure (P1, P8).
+- Fields, validation and submission (P2 to P4).
+- Ownership and handoff (P5, P6).
+- Requests for several items (P7).
+- Contradictions between these paragraphs.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection rules for refunds, including the 30-day window.
+- Privacy, security and accessibility requirements beyond the questions above.
+- The order system the form relies on, and how the refund payment is made after approval.

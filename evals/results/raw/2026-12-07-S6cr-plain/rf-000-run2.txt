@@ -1,0 +1,20 @@
+**Verdict: `not_ready`.** P1 and P8 set a success measure that the document does not define well enough to build or report. The other questions are medium severity.
+
+**Questions, most important first**
+
+1. **P1, P8 · ambiguous_term · high:** What counts as a request that "arrived complete on the first try", given that P2 and P3 appear to stop incomplete or failing requests from being submitted, and should failed attempts be recorded and counted?
+2. **P2, P3 · missing_actor · medium:** Who may request a refund for an order, and must the email address match the one on that order?
+3. **P4, P7 · undefined_edge_case · medium:** What should happen if a refund request already exists for the same item, including one that was declined?
+4. **P2, P3 · undefined_edge_case · medium:** Must the selected item belong to the entered order, and how are several units of the same item handled?
+5. **P6 · missing_actor · medium:** How is the customer told that the request was approved or declined, and do they see the decline note?
+6. **P6 · ambiguous_term · medium:** Is the support agent's screen for picking up and deciding records part of this build, or does it happen in an existing system?
+
+**Checked**
+- P1 to P8, for missing actors, unhandled cases, unclear terms, contradictions, unsupported assumptions and whether the success measure can be tested.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, delivery or support systems that the form would connect to.
+- Legal, privacy or accessibility obligations.

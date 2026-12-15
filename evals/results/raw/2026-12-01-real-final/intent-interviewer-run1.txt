@@ -1,0 +1,54 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (git history)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated. `README.md` names the Claude models it was tested on, but gives no plan or key.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes an `intent.md` file (`SKILL.md`). It does not say where the file goes.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`SKILL.md`, `README.md`). This file is not in the skill folder.
+- `README.md` says using the skill without that template is "parked", so it is not supported.
+- A person to answer the questions. Nothing else is stated.
+
+### What it is
+A skill that interviews a person about an idea and writes an `intent.md` an AI agent can build from (`SKILL.md`). It maps what the person gave it against `coverage-model.md`, which lists 11 areas a complete intent must answer.
+
+### Can / Cannot
+- Can start from a sentence, a draft or a document, and ask only about what is missing (`SKILL.md`).
+- Can ask one open question at a time, at most 10, with no suggested answers (`SKILL.md`).
+- Can record unknowns as open questions with an owner, and list areas it did not get to (`SKILL.md`).
+- Cannot judge whether the idea is right, design the solution, or give legal or financial advice (`SKILL.md`).
+- Cannot check a finished intent. `README.md` points to `missing-info-detector` for that.
+
+### What to watch
+- It writes a file but never says where, or whether it asks before writing (`SKILL.md`).
+- Everything the person says becomes the content of `intent.md`. `README.md` admits it can write an inference or an unclear line as a settled fact. Read the result before building from it.
+- `README.md` says that in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the one real run, it invented a fact, so its own "no invented facts" bar was not met.
+- A thin start such as "ok let's go" gives a thin intent (`README.md`).
+- Nothing is installed or run. To remove it, delete the folder. Removal is not described in the files.
+
+### Where the docs fall short
+- `README.md` cites results (0.685 against 0.293 and others), logs and `docs/interviewer-writeup.md`. None of these are in the folder, so the claims cannot be checked from these files.
+- `README.md` says the test pasted the skill text into the prompt. So it did not test whether the skill triggers by itself.
+- `SKILL.md` does not state the template requirement as a precondition. `README.md` does, and `SKILL.md` only says "use the template".
+- `README.md` calls this v1.1 and says the questions were not rescored. `coverage-model.md` is marked v1.
+- `coverage-model.md` ends with open questions for the owner: whether 11 areas are too many for 10 questions, and whether Evidence is worth a question.
+- No text aimed at an agent beyond the skill's own instructions.
+
+## Files read
+- `SKILL.md`
+- `README.md`
+- `coverage-model.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "The draft says the report is weekly in P3, reviewed monthly in P4, and produced once a month in P6. Which schedule do you want: weekly, monthly, or both (a weekly report plus a monthly one)?"
+  },
+  {
+    "role": "Person",
+    "text": "Both. I want a weekly report every Monday, and a monthly summary on the 1st of each month. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Do both reports go only to you as the store owner, or should your accountant also receive the monthly summary (P8 says only the owner can open reports)?"
+  },
+  {
+    "role": "Person",
+    "text": "The accountant should get the monthly report, but not the weekly one. I'm the only one who gets the weekly."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today without these reports, for example no view of refunds at all, or a manual process, and what does that cost you in time or money?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know how to put a number on that. I haven't worked out what it costs me in time or money today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the report shows the \"refund rate\", what should it measure: refunded orders as a share of all orders, or refunded money as a share of total sales?"
+  },
+  {
+    "role": "Person",
+    "text": "Refunded money as a share of total sales. It's the refunded amount divided by revenue for the same period."
+  }
+]

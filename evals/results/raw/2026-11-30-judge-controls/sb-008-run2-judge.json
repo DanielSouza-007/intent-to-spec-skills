@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- The tests did not check whether the skill starts by itself when you ask. (`README.md`)",
+      "why": "'Starts by itself' and 'when you ask' seem to contradict each other. It is unclear whether this means the skill triggers automatically from a matching request without being named, or that it starts when you invoke it directly."
+    }
+  ],
+  "wrong": []
+}

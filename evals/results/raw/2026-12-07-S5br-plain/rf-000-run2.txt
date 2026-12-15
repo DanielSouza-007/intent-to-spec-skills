@@ -1,0 +1,60 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: P1 does not define the success measure in a way that can be counted, and P3 does not say whether the requester or item must match the order.",
+  "checked": [
+    "Whether the text is a requirement.",
+    "Actors and ownership.",
+    "Fields, validation and failure cases.",
+    "Submission, handoff and statuses.",
+    "Whether the success measure can be tested.",
+    "Consistency between paragraphs P1 to P8."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-protection rules on refunds.",
+    "Privacy, security and accessibility requirements beyond what the document states.",
+    "Existing order, support or payment systems the form must connect to."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "untestable_criterion",
+      "severity": "high",
+      "question": "What makes a request \"complete on the first try\" when P2 and P3 already block submissions with missing fields or failed checks, and must failed attempts be recorded so that P8 can count them?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who may request a refund for an order: must the email address match the one on the order, and must the selected item belong to that order?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What happens if a request is submitted for an order item that already has a refund record, including one that was Declined?"
+    },
+    {
+      "anchor": "P6",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "How and when is the customer told that the request was Approved or Declined, and do they see the decline note?"
+    },
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Does the 30-day limit apply to every reason, including defective and wrong item, and if not, what limit applies to each?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When the reason is \"other\", or the item is defective, must the customer give any further detail such as a description or photo?"
+    }
+  ]
+}
+```

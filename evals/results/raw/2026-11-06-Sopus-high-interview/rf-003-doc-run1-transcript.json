@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 says a fraud score of 70 or higher goes to the fraud analyst, and P10 says a score above 80 does - what fraud score should send a request to the fraud analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "70 or higher. The 80 in P10 is a typo. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What is the thing with people who order a lot and send most of it back?"
+  },
+  {
+    "role": "Person",
+    "text": "If a customer returns more than 50 percent of their orders over 90 days, their request goes to the fraud analyst. That applies even if their fraud score is low."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P7, what makes a customer a \"new customer\"?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is one whose first order was less than 60 days ago."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P4, who gives the second approval on a refund above $1,000?"
+  },
+  {
+    "role": "Person",
+    "text": "Maria, our finance director, gives the second approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says the $200 limit applies to the total of all refunds on the same order - how do the $1,000 limit and the second approval in P4 count earlier refunds on the same order?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I only wrote that the $200 limit counts all refunds on the same order, and I have not said how the $1,000 limit or the second approval handle earlier refunds."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P1 says the goal is to cut refund fraud losses without slowing down refunds for honest customers - how will you tell that these rules have done that?"
+  },
+  {
+    "role": "Person",
+    "text": "We will measure two things. Refund fraud losses should drop by 30 percent within 6 months, and 90 percent of honest refunds should be approved within 2 business days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says the fraud scoring system gives each request a score when it is submitted - what should happen to a request if the fraud scoring system does not give it a score?"
+  },
+  {
+    "role": "Person",
+    "text": "It goes to the fraud analyst, the same as if it had scored 70 or higher."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the order and return history come from that the new-customer rule and the rule about customers who return more than 50 percent of their orders over 90 days are checked against?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know. I have not decided where that history comes from."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says the fraud analyst reviews flagged requests \"promptly\" - what does \"promptly\" mean for that review?"
+  },
+  {
+    "role": "Person",
+    "text": "Within 1 business day."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says a refund above $1,000 needs a second approval from Maria before it is paid - what should happen to that refund when Maria is not available to give the second approval?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I only know Maria gives the second approval, and I have not said what happens if she is not available."
+  }
+]

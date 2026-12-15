@@ -1,0 +1,18 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- It can write a guess or an unclear draft line as fact. Check the facts before building. (`README.md`)",
+      "why": "'an unclear draft line' is vague. It is not clear whose draft is meant (the user's input or its own output), or what writing an unclear line 'as fact' would mean."
+    },
+    {
+      "line": "- Tests covered only small, fictional, single-feature ideas. One timed real use by the author is also reported. (`README.md`)",
+      "why": "It does not say what was timed or what the result of the real use was. A reported result is mentioned without its content."
+    },
+    {
+      "line": "- The current version changes the output format and was not scored again. (`README.md`)",
+      "why": "'scored' refers to a score that is never defined. It is unclear whether this means the 1-of-16 test or some other metric. 'changes the output format' does not say compared to what or how."
+    }
+  ],
+  "wrong": []
+}

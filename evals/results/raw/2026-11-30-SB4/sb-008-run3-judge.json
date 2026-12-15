@@ -1,0 +1,31 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "The description tells Claude to use it when someone wants this done.",
+      "why": "'The description' could mean the skill's own description or the intent.md the previous sentence calls 'a description'. 'This' has no clear referent: interviewing, writing intent.md, or building from it."
+    },
+    {
+      "line": "In simulated tests, it recovered about as many hidden facts as a strong prompt.",
+      "why": "'A strong prompt' is an undefined baseline: which prompt, and how strong. The number of facts recovered is not given, so the comparison cannot be judged."
+    },
+    {
+      "line": "Consider: read the \"Not covered\" line and open questions in every result.",
+      "why": "The 'Not covered' line is never explained. 'Every result' is unclear: it may mean each intent.md written, or each test result."
+    },
+    {
+      "line": "The scores are for the earlier version. The current version changed the output format and was not scored again.",
+      "why": "No scores were mentioned before, so it is unclear which scores are meant or what they measure. 'The earlier version' is never identified."
+    },
+    {
+      "line": "The tests did not check whether the skill starts by itself.",
+      "why": "'Starts by itself' is shorthand. It probably means Claude invoking the skill automatically from its description, but it could also mean starting the interview without a prompt."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- The coverage model says to stop when no important gap remains. `SKILL.md` also says medium gaps are worth asking about. It is unclear which applies. (`coverage-model.md`, `SKILL.md`)",
+      "why": "The coverage model and SKILL.md give the same stop rule: stop when no high gap remains, or at the question cap. The note that medium gaps are worth asking about while questions remain is in SKILL.md's own Step 4, next to that rule. So there is no conflict between the two files, and the brief misattributes the tension."
+    }
+  ]
+}

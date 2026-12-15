@@ -1,0 +1,37 @@
+{
+  "case": "rf-004",
+  "authorship": "ai-drafted",
+  "status": "APPROVED 2026-10-31 by Daniel. Frozen: not changed to improve a score.",
+  "persona": "You are Sam, owner of Northwind Goods, a small fictional online store. You wrote the draft. You know the business well but are not technical.",
+  "gaps": [
+    {
+      "id": "F1",
+      "fact": "One item from a bundle can be returned. The refund is that item's share of the bundle price, based on the items' list prices."
+    },
+    {
+      "id": "F2",
+      "fact": "Refunds are per item. 'Per order' in P5 means the refund is shown on the order's page, not that the whole order must be returned."
+    },
+    {
+      "id": "F3",
+      "fact": "An equivalent item is the same product in a different size or color."
+    },
+    {
+      "id": "F4",
+      "fact": "If the exchange item is out of stock, the customer chooses between waiting up to 14 days or taking a refund."
+    },
+    {
+      "id": "F5",
+      "fact": "Support settles the price difference: a payment link is emailed if the customer owes money, and a partial refund is sent if the store owes money."
+    },
+    {
+      "id": "F6",
+      "fact": "Treated fairly means the customer never pays more in total than with a return plus a new order."
+    }
+  ],
+  "lead": {
+    "hint": "Sale items are a different story, mind you.",
+    "fact": "Items bought on final sale cannot be exchanged or refunded at all."
+  },
+  "unknown_rule": "Anything not in this brief: say you do not know or have not decided."
+}

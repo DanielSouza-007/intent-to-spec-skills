@@ -1,0 +1,31 @@
+**Verdict: not_ready.** The refund window contradicts itself, and the approval, return and defect rules are undefined (P2/P6, P3, P4).
+
+**Questions, most important first**
+
+1. **P2 / P6 · contradiction · high**
+   Is the refund request window 30 days or 14 days from delivery?
+
+2. **P3 · missing_actor · high**
+   Who or what approves or declines a request, and by what rules?
+
+3. **P4 · undefined_edge_case · high**
+   Must the item be received and inspected before money is refunded, and if so, how does the customer return it?
+
+4. **P4 · missing_actor · high**
+   Who decides whether an item is defective, and on what evidence? This decides whether the 10 percent fee applies.
+
+5. **P4 · ambiguous_term · medium**
+   What counts as "reasonable condition", and what happens to a request when a returned item does not meet it (including a defective item)?
+
+6. **P4 · undefined_edge_case · medium**
+   What is refunded besides the item price, such as original or return shipping and tax, and can a customer refund only some items in an order?
+
+**Checked**
+- P1 to P8, for contradictions, missing actors, undefined cases, ambiguous terms, testability and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- Payment provider limits and any existing store systems.

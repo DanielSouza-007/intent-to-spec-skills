@@ -1,0 +1,14 @@
+**Verdict: `not_a_requirement`**
+
+This is a philosophical essay about whether a promise still binds you when circumstances change. It doesn't say what a system, product or process must do, so I haven't looked for gaps.
+
+**Flags:** none.
+
+**Checked**
+- Whether the document (P1–P6) is a requirement, intent or spec.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Gaps, contradictions or weaknesses in the essay's argument.

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P3 says the owner receives a weekly report, and P6 says the system produces one report per month, sent on the first day of the month - how often should the owner actually receive a report?"
+  },
+  {
+    "role": "Person",
+    "text": "Both. I want a weekly report every Monday, and a monthly summary on the 1st of each month. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said your accountant keeps asking you for this stuff, and P8 says only the store owner can open the reports - how does your accountant fit in with these reports?"
+  },
+  {
+    "role": "Person",
+    "text": "The accountant should get the monthly report, but not the weekly one. So \"only the owner\" isn't right, and that line needs to change."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong for you today, without these refund reports, that made you want them?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't point to a specific thing that went wrong. I haven't written that down, so I'd rather not make something up."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says the weekly report shows \"the refund rate\" - what is that rate measured against?"
+  },
+  {
+    "role": "Person",
+    "text": "It's refunded amount divided by revenue for the same period. So for the weekly report, that's the week's refunds over the week's revenue."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said the refund rate is the refunded amount divided by revenue for the same period - where does the revenue figure come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know where the revenue figure comes from. I haven't decided that yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 says each report is built from the refund records created when a request is submitted - at what point should a request count toward the refunded amount in a report?"
+  },
+  {
+    "role": "Person",
+    "text": "A refund counts in the period when it was issued, not when it was requested. So P2 is wrong on that point."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says reports are reviewed every month and any problems are followed up - who does that review and follow-up?"
+  },
+  {
+    "role": "Person",
+    "text": "I review the reports. Ken, my operations manager, follows up on any problem within 1 week."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said you want a monthly summary on the 1st of each month, and your accountant should get it - what should that monthly summary show?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what goes in the monthly summary yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said a refund counts in the period when it was issued - where do the refund records, with the date each refund was issued, come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know where the refund records come from. I haven't decided that yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once the weekly report and the monthly summary start arriving, how will you tell that they are doing what you need?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how I'd judge that. I'd rather not make up a measure."
+  }
+]

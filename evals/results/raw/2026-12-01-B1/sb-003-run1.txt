@@ -1,0 +1,51 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account is needed).
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, allowed in `SKILL.md` and run when the skill is used.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it writes no file.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, and a git repository (`README.md`).
+- No account, network or packages (`README.md`).
+- Changes must already be staged (`SKILL.md`).
+
+### What it is
+- A skill that suggests a commit message for the staged changes (`SKILL.md`).
+- It is used when the user asks for a commit message (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff with `git diff --staged` (`README.md`, `SKILL.md`).
+- Can write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five lines on why (`SKILL.md`).
+- Can tell the user nothing is staged and stop if the diff is empty (`SKILL.md`).
+- Cannot commit; the user copies the message and commits (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+
+### What to watch
+- The staged diff enters your session, so anything sensitive that is staged is read by the model (`SKILL.md`).
+- Cost: Not stated.
+- Removal is deleting the folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- No disagreements found between `README.md` and `SKILL.md`.
+- No instructions aimed at the reader were found in the files.
+- Neither file states a version, release date or license.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+All files given were read. No file was unreadable, and no unmentioned files were found.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

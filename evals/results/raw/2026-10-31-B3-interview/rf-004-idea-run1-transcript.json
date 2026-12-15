@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item, and who handles it now (for example support staff by hand, or nobody)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a clear answer on that. I haven't written down how it's handled today, so I'd rather not guess. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned sale items are a different story. What is different about them, and should returns and swaps of sale items be part of this work?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. So they shouldn't be part of this work, and the system should just refuse them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do customers place and view orders today (for example a web shop, a mobile app, or by phone), and which system holds the order data?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers order through our web shop. I don't know which system holds the order data, or whether there is an app or phone ordering. I have not decided that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What prompted this request, and what do you know that shows customers need it (for example complaints, lost sales, or support volume), even if it is only your opinion?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have hard numbers on that. I have not decided what to point to as proof, and I'd rather not make something up."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Should a customer complete a return or swap on their own in the web shop, or should they send a request that your staff approve first?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I only know that support handles the price difference after a swap, but I haven't thought about whether staff approve the request first."
+  }
+]

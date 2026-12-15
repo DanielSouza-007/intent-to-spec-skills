@@ -1,0 +1,5 @@
+Goal: find the gaps in this refund and exchange draft that would make an agent build the wrong thing.
+
+Assumption: you are a person at the terminal, not an automated run. So I am following Step 0 and holding the findings until you answer.
+
+Before I show anything: in a sentence or two, what do you expect is missing or risky in this document?

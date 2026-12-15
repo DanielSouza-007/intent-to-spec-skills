@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item, and how do they handle it now?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't give you a clear answer on how it's handled today. I haven't written that down, so I'd rather not guess. What I want is for customers to be able to do it themselves. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. What should happen when a customer tries to return or swap a sale item?"
+  },
+  {
+    "role": "Person",
+    "text": "If it was bought on final sale, it can't be exchanged or refunded at all. The customer shouldn't be able to start either one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who is the customer here, and who handles the request on the business side today (for example a support team, a store, or a shop owner)?"
+  },
+  {
+    "role": "Person",
+    "text": "The customers are the people who buy from my online store. I haven't decided or written down who handles these requests today, so I'd rather not guess."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a customer starts a return or swap, what should they see or receive when it is done (for example a refund to their card, store credit, or a replacement item shipped)?"
+  },
+  {
+    "role": "Person",
+    "text": "For a return, the customer gets a refund for that item, and it shows on the order's page. For a swap, they get the equivalent item, meaning the same product in a different size or color. I haven't decided whether a refund goes back to the card or becomes store credit."
+  }
+]

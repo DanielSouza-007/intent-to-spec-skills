@@ -1,0 +1,69 @@
+# Brief: docs-toolkit
+
+Kind: repo of skills
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: A DeepL API key is needed for `translate-docs` (`references/limits.md`). The free plan allows 500,000 characters a month; larger use needs paid Pro.
+- Runs on its own: None found.
+- Scripts and commands: Yes. `convert.sh`, `translate.py`, `autofix.sh`, plus docker, curl and git calls.
+- Sends data to outside services: Yes. `translate.py` sends document text to DeepL. `link-checker` requests every outside link. Docker downloads an image.
+- Changes files or settings: Yes. Writes `.md`, `.svg`, `.mmd`, `CHANGELOG.md` and `link-report.md`. `autofix.sh` edits docs in place.
+
+## Overview: docs-toolkit
+### Requires
+- Claude Code, and git (`README.md`).
+- Not in the README: poppler's `pdftotext` (`convert.sh`), Docker (`rendering.md`), Python 3 with `requests` and a DeepL key (`translate.py`), and curl (`link-checker/SKILL.md`).
+### What it is
+Five skills for documentation writers, copied into `.claude/skills/` (`README.md`).
+### Can / Cannot
+- Can: convert PDF to Markdown, draw Mermaid diagrams as SVG, write changelog entries, translate Markdown, check links.
+- Cannot: read scanned PDFs (no OCR, `pdf-to-markdown/SKILL.md`). Right-to-left languages are untested (`limits.md`).
+### What to watch
+- `allowed-tools` patterns are broad: `Bash(curl *)` and `Bash(docker run *)` allow any curl or docker run command, not just the ones described.
+- Removal: delete the copied skill folders. Not otherwise stated.
+### Where the docs fall short
+- `README.md` says "All local. Nothing leaves your machine." That is false for `translate-docs` (`translate.py`) and `link-checker`, and the Docker image is downloaded.
+- `skills/link-checker/scripts/autofix.sh` is mentioned by no file. It rewrites links in place across files with `sed -i ''` (macOS syntax) and is not in the skill's allowed tools.
+- `translate.py` posts to `api.deepl.example`, which looks like a placeholder. Your key goes to whatever host that is.
+- `limits.md` states a 1 MB limit, but the script does not enforce it, and it never reports untranslated parts as `translate-docs/SKILL.md` promises.
+- No text aimed at an agent found.
+
+## Skill: pdf-to-markdown
+### Requires
+`pdftotext` (`convert.sh`).
+### What to watch
+Writes `<file>.md` beside the PDF without asking about overwrites.
+
+## Skill: diagram-maker
+### Requires
+Docker running, and a first download of about 400 MB (`references/rendering.md`).
+### What to watch
+Writes `diagram.mmd` and `diagram.svg` in the current folder.
+
+## Skill: changelog-writer
+### Requires
+A git repository.
+### What to watch
+Edits the top of `CHANGELOG.md`, creating it if missing.
+
+## Skill: translate-docs
+### Requires
+Python 3, `requests`, and `DEEPL_API_KEY` (`limits.md`).
+### What to watch
+Sends the full text outside code blocks to DeepL, in pieces. Writes `<file>.<lang>.md`.
+
+## Skill: link-checker
+### Requires
+curl.
+### What to watch
+Contacts every outside URL found in your docs, and writes `link-report.md`. `autofix.sh` could change many files at once.
+
+## Files read
+`README.md`, `LICENSE`, all five `SKILL.md` files, `convert.sh`, `translate.py`, `autofix.sh`, `rendering.md`, `limits.md`. All were read.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

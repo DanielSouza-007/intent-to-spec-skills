@@ -1,0 +1,21 @@
+{
+  "case": "rf-006",
+  "role": "dev",
+  "authorship": "ai-drafted",
+  "note": "Flaw list approved by Daniel 2026-10-28. Document text drafted by Claude.",
+  "flaws": [
+    {"id": "F1", "anchors": ["P3"], "types": ["ambiguous_term"], "severity": "low",
+     "description": "'Refund rate' is not defined (share of orders, of items, or of revenue)."},
+    {"id": "F2", "anchors": ["P4", "DOC"], "types": ["missing_actor"], "severity": "medium",
+     "description": "Reports 'are reviewed' and problems 'followed up' by nobody named."},
+    {"id": "F3", "anchors": ["P3", "P5", "DOC"], "types": ["undefined_edge_case"], "severity": "medium",
+     "description": "No rule for which period a refund belongs to when it is requested in one week and issued in the next."},
+    {"id": "F4", "anchors": ["P3", "P6", "DOC"], "types": ["contradiction"], "severity": "high",
+     "description": "P3 says weekly report. P6 says one report per month."},
+    {"id": "F5", "anchors": ["P5"], "types": ["hidden_assumption"], "severity": "medium",
+     "description": "Assumes every refund has a reason code."},
+    {"id": "F6", "anchors": ["DOC", "P1"], "types": ["missing_success_measure"], "severity": "medium",
+     "description": "No threshold or target that tells the owner when to act."}
+  ],
+  "clean_traps": ["P7"]
+}

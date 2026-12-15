@@ -1,0 +1,37 @@
+{
+  "case": "rf-003",
+  "authorship": "ai-drafted",
+  "status": "APPROVED 2026-10-31 by Daniel. Frozen: not changed to improve a score.",
+  "persona": "You are Sam, owner of Northwind Goods, a small fictional online store. You wrote the draft. You know the business well but are not technical.",
+  "gaps": [
+    {
+      "id": "F1",
+      "fact": "The second approval for refunds above 1,000 dollars is given by the finance director, Maria."
+    },
+    {
+      "id": "F2",
+      "fact": "The correct threshold is a fraud score of 70 or higher. The 80 in P10 is a typo."
+    },
+    {
+      "id": "F3",
+      "fact": "If there is no fraud score, the request goes to the fraud analyst as if it scored 70 or higher."
+    },
+    {
+      "id": "F4",
+      "fact": "A new customer is one whose first order was less than 60 days ago."
+    },
+    {
+      "id": "F5",
+      "fact": "Target: cut refund fraud losses by 30 percent in 6 months, while keeping 90 percent of honest refunds approved within 2 business days."
+    },
+    {
+      "id": "F6",
+      "fact": "The fraud analyst must review a flagged request within 1 business day."
+    }
+  ],
+  "lead": {
+    "hint": "There's also the thing with people who order a lot and send most of it back.",
+    "fact": "Customers who return more than 50 percent of their orders over 90 days go to the fraud analyst, even if their score is low."
+  },
+  "unknown_rule": "Anything not in this brief: say you do not know or have not decided."
+}

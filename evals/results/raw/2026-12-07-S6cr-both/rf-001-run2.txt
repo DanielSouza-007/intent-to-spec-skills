@@ -1,0 +1,48 @@
+**Verdict: not ready.** The high-severity gaps are in P6 (which conflicts with P2), P3 and P4.
+
+**Questions, most important first**
+
+1. **P6 (high, contradiction):** P2 allows requests within 30 days of delivery, but P6 declines those received after 14 days. Which limit applies, or do they apply to different cases?
+2. **P3 (high, missing actor):** Who or what approves or declines a request: staff, automatic rules, or both?
+3. **P3 (high, undefined edge case):** Must the item be received back, and inspected, before the refund is issued?
+4. **P4 (high, missing actor):** Who decides whether an item is defective, and on what evidence?
+5. **P4 (medium, ambiguous term):** What makes an item's condition "reasonable", and what happens to the refund and the item if it isn't?
+6. **P4 (medium, ambiguous term):** Does "the price" include original shipping, taxes and discounts, and who pays for return shipping?
+
+**Checked:** consistency between paragraphs, actors, edge cases, vague terms and success criteria.
+
+**Not checked:**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance, and payment provider constraints.
+- Any existing systems or policies not described in the document.
+
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. High flags are at P6 (conflicts with P2), P3 and P4: the request window, approval authority, refund timing and defect decision are unsettled.",
+  "checked": [
+    "Consistency between paragraphs",
+    "Actors",
+    "Edge cases",
+    "Vague terms",
+    "Success criteria"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-protection compliance, and payment provider constraints.",
+    "Any existing systems or policies not described in the document."
+  ],
+  "flags": [
+    {"anchor": "P6", "type": "contradiction", "severity": "high", "question": "P2 allows requests within 30 days of delivery, but P6 declines those received after 14 days. Which limit applies, or do they apply to different cases?"},
+    {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request: staff, automatic rules, or both?"},
+    {"anchor": "P3", "type": "undefined_edge_case", "severity": "high", "question": "Must the item be received back, and inspected, before the refund is issued?"},
+    {"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and on what evidence?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What makes an item's condition \"reasonable\", and what happens to the refund and the item if it isn't?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Does \"the price\" include original shipping, taxes and discounts, and who pays for return shipping?"}
+  ]
+}
+```

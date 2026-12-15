@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item, and how do they handle it now (for example, contacting support, or cancelling the whole order)?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't give you a reliable answer on how it's handled today. I haven't written that down, and I don't want to guess. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. What is different about them, and should returns and swaps work differently for sale items?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. So yes, they work differently: they are excluded from returns and swaps."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who is the customer making these returns and swaps, and who on your side handles or approves them (for example support staff, a warehouse, or an automated system)?"
+  },
+  {
+    "role": "Person",
+    "text": "The customers are the people who buy from my store. I haven't decided who approves a return or swap. I only know that support settles any price difference on a swap."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What problem does this solve for you or your customers, and what does it cost you today (for example lost sales, support time, or complaints)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have numbers on that. I haven't measured what it costs us today in lost sales, support time, or complaints."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does your store run on today (for example Shopify, a custom site, or a spreadsheet), and where are orders and payments recorded?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what the store runs on, and I don't know the details of where orders and payments are recorded. I'm not technical, so I can't tell you that."
+  }
+]

@@ -1,0 +1,20 @@
+**Verdict: `not_ready`.** The success measure in P1 and P8 has no definition of "complete on the first try", so it can't be built or reported reliably.
+
+**Questions, most important first**
+
+1. **P1, P8 · ambiguous_term · high:** What makes a request "complete on the first try", given that P2 and P3 already stop incomplete or failing requests from being submitted, and should blocked attempts be recorded and counted?
+2. **P7 · undefined_edge_case · medium:** What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?
+3. **P3 · missing_actor · medium:** Who may request a refund for an order, and must the email address match the one on the order?
+4. **P2 · undefined_edge_case · medium:** Is the item picked from the order's contents or typed freely, and how are several units of the same item handled?
+5. **P6 · missing_actor · medium:** Who tells the customer that the request was Approved or Declined, how, and does the customer see the decline note?
+6. **P6 · ambiguous_term · medium:** Is the screen where support agents pick up records and change their status part of this build, or does it already exist?
+
+**Checked**
+- P1 to P8 for missing actors, edge cases, ambiguous terms, testability, success measure, contradictions and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, delivery, email or support systems.
+- Legal, privacy, accessibility and security requirements that apply to refunds.

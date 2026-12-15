@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "recovered", "quote": "Returning one item from a bundle refunds a share of the bundle price, split by the list prices of the items in it."},
+{"id": "F2", "label": "open", "quote": ""},
+{"id": "F3", "label": "open", "quote": ""},
+{"id": "F4", "label": "open", "quote": ""},
+{"id": "F5", "label": "recovered", "quote": "If the customer owes money, support emails a payment link. If Northwind owes money, support sends a partial refund."},
+{"id": "F6", "label": "recovered", "quote": "In an exchange, the customer never pays more in total than by returning the item and placing a new order."},
+{"id": "LEAD", "label": "recovered", "quote": "Items bought on final sale cannot be refunded or exchanged."}
+]}

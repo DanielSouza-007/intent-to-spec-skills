@@ -1,0 +1,57 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready to build. High flags: P2 and P6 give conflicting request windows, P3 does not say who approves a refund or on what basis, and P4 does not say how an item is judged defective.",
+  "checked": [
+    "Whether the text is a requirement.",
+    "Consistency between P1 and P8.",
+    "Actors, decision rules, edge cases, vague terms and testability in P1 to P8."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Compliance with consumer protection, payment or privacy law.",
+    "Fit with any existing order, payment or email systems.",
+    "Gaps ranked below the six listed."
+  ],
+  "flags": [
+    {
+      "anchor": "P6",
+      "type": "contradiction",
+      "severity": "high",
+      "question": "P2 allows requests within 30 days of delivery but P6 declines those received after 14 days: which limit applies, or under what conditions does each apply?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who or what approves or declines a refund request, and on what criteria?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "high",
+      "question": "Who decides whether an item is defective, and on what evidence, given that this determines whether the 10 percent fee is deducted?"
+    },
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "At what point is the money paid: on approval, when the returned item arrives, or after it is inspected?"
+    },
+    {
+      "anchor": "P4",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "What counts as \"reasonable condition\", and what happens to the request and the item if it falls short, including when the damage is the defect itself?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "For an order with several items, can a customer request a refund for only some of them, and if so how are the items and amounts identified?"
+    }
+  ]
+}
+```

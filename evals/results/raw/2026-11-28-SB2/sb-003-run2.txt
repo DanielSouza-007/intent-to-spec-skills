@@ -1,0 +1,41 @@
+# Brief: commit-message-helper
+Kind: skill
+
+## 10k feet: commit-message-helper
+
+### Requires
+- git, inside a git repository (`README.md`)
+- No account, network or packages (`README.md`)
+
+### What it is
+- Suggests a commit message for your staged changes. (`SKILL.md`)
+- Starts when you ask for a commit message or what to write for a commit. (`SKILL.md`)
+
+### Can / Cannot
+**Can**
+- Read the staged diff with `git diff --staged`. (`SKILL.md`)
+- Write one message: a summary of 50 characters or fewer, then up to five lines on why. (`SKILL.md`)
+
+**Cannot**
+- Commit. You copy the message and commit yourself. (`README.md`)
+- Read unstaged changes or other branches. (`README.md`)
+- Write any file. (`README.md`)
+
+### Owner awareness
+- `allowed-tools` permits only `git diff --staged`. (`SKILL.md`)
+- Input is your own staged diff, which may include text from other people. (`SKILL.md`)
+- Nothing runs on its own. No hooks, scripts or outside calls are listed. (`SKILL.md`)
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/`. (`README.md`)
+
+### Gaps and noise
+None found
+
+## Coverage
+- 2 files read.
+- No files left unread.
+- No files that no other file mentions.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.

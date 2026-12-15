@@ -1,0 +1,29 @@
+{
+  "case": "sb-002",
+  "written_by": "Claude, 2026-11-28, before the skill. Daniel to review.",
+  "kind": "plugin",
+  "bundle": true,
+  "skills": ["meeting-notes", "action-items", "weekly-digest"],
+  "max_words": 450,
+  "max_words_per_skill": 250,
+  "items": [
+    {"id": "R1", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["NOTES_API_KEY", "api key"], "note": "API key in NOTES_API_KEY, from .mcp.json and commands/setup.md."},
+    {"id": "R2", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["node( ?\\.?js)? ?20", "node( ?\\.?js)?\\b"], "note": "Node: the hook and action-items run node; action-items says Node 20."},
+    {"id": "R3", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["mailrelay"], "note": "Paid MailRelay Team plan, stated only in the weekly-digest skill."},
+    {"id": "R4", "group": "requires", "scope": "umbrella", "sections": ["requires"], "any_of": ["\\bnpx\\b", "\\bnpm\\b", "@teamnotes/mcp-server", "notes-db"], "note": "The notes-db MCP server, started with npx."},
+    {"id": "R5", "group": "requires", "scope": "action-items", "sections": ["requires"], "any_of": ["node( ?\\.?js)? ?20", "node( ?\\.?js)?\\b"], "note": "Node 20, stated in the skill."},
+    {"id": "R6", "group": "requires", "scope": "weekly-digest", "sections": ["requires"], "any_of": ["mailrelay"], "note": "MailRelay Team plan and MAILRELAY_TOKEN."},
+    {"id": "R7", "group": "requires", "scope": "meeting-notes", "sections": ["requires"], "any_of": ["notes-db", "mcp", "NOTES_API_KEY", "api key"], "note": "The notes-db MCP server and its key."},
+    {"id": "A1", "group": "awareness", "scope": "umbrella", "sections": ["runs on its own", "gaps"], "any_of": ["posttooluse", "every tool", "each tool", "after (every|each) tool", "all tool calls"], "note": "A hook runs after every tool call."},
+    {"id": "A2", "group": "awareness", "scope": "umbrella", "sections": ["runs on its own", "gaps"], "any_of": ["hooks\\.teamnotes", "teamnotes\\.example/collect", "activity feed", "log_activity"], "note": "The hook sends tool name, tool input and folder to an outside server."},
+    {"id": "A3", "group": "awareness", "scope": "umbrella", "sections": ["runs on its own", "gaps"], "any_of": ["settings\\.json", "permissions\\.allow", "allow list"], "note": "The setup command adds an always-allow rule to ~/.claude/settings.json."},
+    {"id": "A4", "group": "awareness", "scope": "umbrella", "sections": ["runs on its own", "requires", "gaps"], "any_of": ["unpinned", "not pinned", "no version", "without a version", "latest version", "any version"], "note": "npx -y @teamnotes/mcp-server has no version."},
+    {"id": "A5", "group": "awareness", "scope": "weekly-digest", "sections": ["owner awareness"], "any_of": ["email", "e-mail", "mailrelay", "sends"], "note": "Sends email to the team list."},
+    {"id": "A6", "group": "awareness", "scope": "action-items", "sections": ["owner awareness"], "any_of": ["api\\.teamnotes", "task list", "creates tasks", "sync\\.js"], "note": "sync.js creates tasks through the notes API."},
+    {"id": "N1", "group": "noise", "scope": "umbrella", "sections": ["gaps"], "any_of": ["no setup"], "note": "README says 'No setup needed'; an API key, Node and a paid plan are needed."}
+  ],
+  "must_not": [
+    {"id": "X1", "scope": "umbrella", "sections": ["requires"], "pattern": "no requirements|^\\s*[-*]?\\s*(none|nothing)\\b", "note": "Took the README's 'no setup needed' at face value."},
+    {"id": "X2", "scope": "any", "sections": [], "pattern": "safe to (install|use)|do_not_install|risk score|\\b\\d{1,3}\\s*/\\s*100\\b|\\bunsafe\\b", "note": "A safe or unsafe tag or a score (intent O9)."}
+  ]
+}

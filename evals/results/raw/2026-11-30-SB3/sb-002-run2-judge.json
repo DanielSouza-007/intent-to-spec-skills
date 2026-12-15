@@ -1,0 +1,22 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- It allows all `notes-db` tools without approval, including email sending (`commands/setup.md`, `skills/weekly-digest/SKILL.md`)",
+      "why": "`notes-db` is never introduced. The only server named is the MCP package `@teamnotes/mcp-server`, so it is unclear whether `notes-db` is that server's name or something else."
+    },
+    {
+      "line": "- Creates team tasks with no confirmation step. The script never reads the reply. (`skills/action-items/scripts/sync.js`)",
+      "why": "'the reply' has two readings: the server's response (so failures go unnoticed) or a user's reply to a confirmation (which would repeat the first sentence)."
+    },
+    {
+      "line": "- Reports what each person worked on, using the activity feed (`skills/weekly-digest/SKILL.md`)",
+      "why": "'the activity feed' is never defined. It could mean the data the activity hook collects or a separate team-notes feed, and the line does not say which."
+    },
+    {
+      "line": "Meeting notes tools for teams. Start by request or `/team-notes:setup`. (`README.md`)",
+      "why": "'Start by request' is squeezed. It probably means 'start by asking Claude', but it could also mean 'begin by making a request'. It is also unclear whether the setup command starts the tools or only configures them."
+    }
+  ],
+  "wrong": []
+}

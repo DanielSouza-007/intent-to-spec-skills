@@ -1,0 +1,62 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes an `intent.md` file in the project (`SKILL.md`).
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in. It is not among the files read (`README.md`).
+- `coverage-model.md` in the same folder (`SKILL.md`).
+- Model: tested on Claude Sonnet 5.5, which the README recommends, and on Opus 5.5 (`README.md`).
+- Software, keys and cost per run: Not stated.
+
+### What it is
+- It interviews a person about an idea and writes `intent.md`, which an AI agent can build from (`SKILL.md`).
+- It starts from a sentence, a draft or a document. It asks one open question at a time, at most 10 (`SKILL.md`).
+- You start it by asking to turn an idea or draft into an intent (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- It can map your input against 11 areas and ask only about the biggest gap (`coverage-model.md`).
+- It can record unknowns as open questions with an owner (`SKILL.md`).
+
+**Cannot**
+- It cannot suggest answers or design the solution (`SKILL.md`).
+- It cannot judge whether the idea is right (`README.md`).
+- It cannot check a finished intent. The README points to `missing-info-detector` for that (`README.md`).
+
+### What to watch
+- It can write an inference or an unclear line as a settled fact. Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the one real run (`README.md`).
+- It was tested only on small, fictional, single-feature ideas, with one simulated person (`README.md`).
+- The tests pasted the skill text into the prompt, so automatic triggering was not tested (`README.md`).
+- Re-running it on its own output is untested (`README.md`).
+- Consider: read the facts in the written file before building from it.
+
+### Where the docs fall short
+- The template it depends on is not included. The README says working without it is "parked", with no fallback (`README.md`).
+- The README cites logs, a write-up and an intent folder that are not in these files (`README.md`).
+- "Saves prep time" is marked as not measured (`README.md`).
+
+Left out: 2 smaller points, such as open design questions in the coverage model. Ask for the full brief.
+
+## Files read
+- 3 files were read.
+- No files were skipped.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The template, logs and `missing-info-detector` were not available to read.

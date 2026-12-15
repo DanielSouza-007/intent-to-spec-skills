@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: Not a skill
+
+This is a small collection of family soup recipes (a README and two recipe files). It contains no skill, plugin, MCP server or code, so no further brief applies.

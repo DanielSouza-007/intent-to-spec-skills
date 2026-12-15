@@ -1,0 +1,74 @@
+**Verdict: not ready.** One high-severity gap, in P1 and P8: "complete on the first try" is not defined.
+
+**Questions, most important first**
+
+1. **P1, P8 (high, ambiguous term):** What makes a request "complete on the first try", given that the form already requires all four fields and blocks failed checks, and which attempts count toward the share?
+2. **P2, P3 (medium, missing actor):** Who may submit a request for an order, and must the email address or the selected item match that order?
+3. **P4, P7 (medium, undefined edge case):** What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?
+4. **P6 (medium, missing actor):** Is the customer told of an Approved or Declined decision, and if so, how and with how much of the written note?
+5. **P2 (medium, undefined edge case):** When the reason is "other", must the customer explain it in text?
+
+**Checked:** the purpose and success measure, fields, validation, submission, ownership, handoff, multi-item requests, and consistency between these paragraphs.
+
+**Not checked:**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or policy requirements for refunds, privacy and accessibility.
+- Existing order, email or payment systems that the form depends on.
+
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. P1 and P8 do not define what \"complete on the first try\" means or which attempts are counted.",
+  "checked": [
+    "Purpose and success measure",
+    "Fields",
+    "Validation",
+    "Submission",
+    "Ownership",
+    "Handoff",
+    "Multi-item requests",
+    "Consistency between paragraphs"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or policy requirements for refunds, privacy and accessibility.",
+    "Existing order, email or payment systems that the form depends on."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "What makes a request \"complete on the first try\" (P1, P8), given that the form already requires all four fields and blocks failed checks, and which attempts count toward the share?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Who may submit a request for an order, and must the email address or the selected item match that order?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Is the customer told of an Approved or Declined decision, and if so, how and with how much of the written note?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When the reason is \"other\", must the customer explain it in text?"
+    }
+  ]
+}
+```

@@ -1,0 +1,15 @@
+{
+  "case": "rf-000",
+  "condition": "S5br-plain",
+  "run": 2,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.332 (Claude Code)",
+  "date": "2026-12-07",
+  "seconds": 13.2,
+  "returncode": 0,
+  "stderr": "",
+  "prompt_sha256": "24468826be8557c1633a0357763faa1fb90343616cc3e764d542dad5755c8d6c",
+  "output_chars": 2392,
+  "preamble": "A person asks: \"What is missing in this?\" Answer them by following the skill below.",
+  "restricted": true
+}

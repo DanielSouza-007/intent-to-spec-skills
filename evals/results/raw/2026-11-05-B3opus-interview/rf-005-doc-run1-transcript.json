@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today for customers after they ask for a refund, and what does it cost Northwind Goods? For example, are customers contacting support to ask where their refund is, or leaving bad reviews?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, customers contact support asking where their refund is. That's the problem we want to fix, and we'd count it as working if those \"where is my refund\" tickets drop by 40 percent within 3 months. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft lists four statuses (Received, Approved, Refunded, Declined), but section P6 adds On hold when the order number can't be found. Is On hold a fifth status, and if so, does the customer get an email when a request goes On hold and when it comes off hold, and what should that email ask them to do?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, On hold is a real fifth status, so the list in P2 is incomplete. I haven't decided what the On hold email should say or ask the customer to do."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do refund statuses live today (for example a helpdesk, an order system, or a spreadsheet), and who or what changes them? This tells us what the emails and status page would read from."
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't decided where the statuses live or what changes them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How many \"where is my refund\" tickets does support get today (for example per week or per month), and where is that number counted, so the 40 percent drop can be checked against a known baseline?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know how many tickets we get today, and I haven't decided where that number would be counted."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who should own the decisions that are still open (where statuses live, what the On hold email asks, and how the ticket baseline is counted), and who reviews and approves the message text before launch as P5 requires?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, reviews and signs off all the message texts before launch. As for who owns the other open decisions, I haven't decided that yet."
+  }
+]

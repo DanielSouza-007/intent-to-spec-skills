@@ -1,0 +1,62 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (git history)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+
+### Requires
+- Claude Code or another way to run skills: Not stated. (`SKILL.md`)
+- A template at `intent/TEMPLATE.md` in your project. It is not in this folder. (`SKILL.md`, `README.md`)
+- The bundled `coverage-model.md`. (`SKILL.md`)
+- A person to answer up to 10 questions. (`SKILL.md`)
+- Subscriptions, keys, software, network access and cost: Not stated. (`README.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md`. An AI agent can then build from that file. (`SKILL.md`)
+
+Ask to turn an idea, request or draft into an `intent.md`. (`SKILL.md`)
+
+### Can / Cannot
+Can:
+- Start from a sentence, draft or document. (`README.md`)
+- Ask one open question at a time, biggest gap first. (`SKILL.md`)
+- Record unknowns as open questions with an owner. (`SKILL.md`)
+
+Cannot:
+- Check a finished intent or spec; it points to `missing-info-detector`. (`README.md`)
+- Judge your idea, design the solution, or give legal or financial advice. (`SKILL.md`)
+- Claim testing across several systems or stakeholders. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. The save location and overwrite behaviour are not stated. (`SKILL.md`)
+- It reads whatever you give it, including documents. (`SKILL.md`)
+- It can write an inference or unclear draft line as settled fact. (`README.md`)
+- The files describe no hooks, outside services or added approval rules. (`SKILL.md`)
+- How to turn it off or remove it: Not stated. (`README.md`)
+
+Consider: read every fact in the result before building from it.
+
+### Where the docs fall short
+- `SKILL.md` says it never guesses. `README.md` reports invented facts in test and real runs. (`SKILL.md`, `README.md`)
+- The scores are for v1. The current v1.1 was not rescored. (`README.md`)
+- Tests pasted in the skill text. Whether it triggers by itself is untested. (`README.md`)
+- Testing used fictional ideas and a simulated person. One real use is also reported. (`README.md`)
+- The cited logs, write-up and plan are not in this folder. (`README.md`)
+- Working without the project template is "parked". (`README.md`)
+
+Left out: 3 smaller points, such as the unresolved design questions in `coverage-model.md`. Ask for the full brief.
+
+## Files read
+- 3 files read: `SKILL.md`, `README.md`, `coverage-model.md`.
+- Not read: none in this folder.
+- Files no other file mentions: none.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The project template and other files outside this folder were not read.

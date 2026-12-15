@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P5 says refunds are issued per order, but P2 says a customer can return a single item from an order. When a customer returns one item from a bundle (P3), what should happen: is the bundle refunded in full, refunded for a share of its price, or is a partial return of a bundle not allowed?"
+  },
+  {
+    "role": "Person",
+    "text": "A partial return of a bundle is allowed. The customer gets a share of the bundle price, based on the list prices of the items in it. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. When a customer returns a sale item, or an item from a bundle bought on sale, how should the refund be worked out?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be refunded or exchanged at all, so there is no refund to work out. I haven't decided anything about other kinds of discounts."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 says customers must always be treated fairly in exchanges, but a person cannot check that as written. What specific outcome would you accept as proof that an exchange was fair (for example, the price difference is always settled at the price the customer paid, or the customer is never charged more than the exchange item's price)?"
+  },
+  {
+    "role": "Person",
+    "text": "Fair means the customer never pays more in total than they would by returning the item and placing a new order. If they owe money, support emails a payment link. If we owe them, support sends a partial refund."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should the agent build or change for this: a refund and exchange calculator for support staff, changes to the checkout and returns system that customers use, or something else?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I only know that support handles the price difference today, so I can't say yet whether you should build a tool for them or change the customer side."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer returns one item from a multi-item order or asks for an exchange, and who feels the cost (for example support time, wrong refund amounts, or customer complaints)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know the details of what goes wrong today. I haven't tracked wrong amounts or complaints. I only know that support handles the price difference by hand."
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [],
+  "wrong": [
+    {
+      "line": "- `README.md` says only \"Requires Python\". The token, the subscription and the `pip` step appear only in `references/setup.md`.",
+      "why": "The token is not only in references/setup.md. SKILL.md tells the agent to have the user check their token on a 401, and scripts/fetch_laps.py reads TRACKPASS_TOKEN. Only the subscription and the pip step are limited to setup.md."
+    }
+  ]
+}

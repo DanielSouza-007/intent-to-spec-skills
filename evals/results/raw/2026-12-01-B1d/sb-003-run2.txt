@@ -1,0 +1,45 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network, no packages.
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, allowed in `SKILL.md` and used in step 1.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, in a git repository (`README.md`).
+- Staged changes. If nothing is staged, the skill tells the user and stops (`SKILL.md`).
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged (`SKILL.md`, `README.md`).
+
+### Can / Cannot
+- Can read the staged diff and write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Does not read unstaged changes or other branches (`README.md`).
+
+### What to watch
+- The skill reads your staged diff, so anything staged, such as secrets, enters your Claude session (`SKILL.md`). The diff is not sent anywhere else according to the files.
+- `allowed-tools` is limited to `Bash(git diff --staged)`, so only that command is pre-approved (`SKILL.md`).
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- The README and the skill file agree on everything I could compare. No text aimed at an agent was found.
+- No version or release date is given in either file. The folder is not a git repository, so no git date is available.
+- Only two files were given. No scripts or unmentioned files were found.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

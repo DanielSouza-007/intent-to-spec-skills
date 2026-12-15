@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- You ask for lap times, stints, pace or a comparison (`SKILL.md`).",
+      "why": "Under 'What it is', this is a bare statement about the user. It probably means the skill triggers when you ask for these things, but it never says so. It could also be read as a list of what the report contains."
+    },
+    {
+      "line": "- Claude Code skills folder (`README.md`)",
+      "why": "As a requirement this is squeezed. It does not say whether the skill must be installed into that folder, or whether such a folder must already exist, or where it is."
+    }
+  ],
+  "wrong": []
+}

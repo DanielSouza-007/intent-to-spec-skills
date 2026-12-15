@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "The draft says the customer gets an email at every status change, but On hold (P6) is not one of the four statuses in P2. Should a customer also get an email when a request goes On hold, and is On hold a fifth status?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, On hold is a real fifth status, so the list in P2 is incomplete. I have not decided whether it should trigger an email. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the status page shows \"real-time updates\", but P7 only says \"easy to understand\" - what is the longest delay between a status change and the status page showing it that you would accept, for example instant, within 1 minute, or within 1 hour?"
+  },
+  {
+    "role": "Person",
+    "text": "Within 1 minute. It does not need to be instant, but a customer should see the change quickly."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does a customer reach their status page today or in your plan (for example a link in the email, a login to their account, or a lookup by order number), and which existing system holds the refund requests?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how customers reach their status page. I also do not know which system holds the refund requests."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens today when a customer asks for a refund and wants to know the status, and what does that cost you (for example support emails or calls per week)?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know how many support emails or calls we get about this each week. I have not measured it, so I can't give you a cost."
+  }
+]

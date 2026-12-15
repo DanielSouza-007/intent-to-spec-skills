@@ -1,0 +1,27 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- `autofix.sh` rewrites links in your files using `sed -i ''` and `link-report.md` (`skills/link-checker/scripts/autofix.sh`).",
+      "why": "It is unclear how `link-report.md` is used. It could be the input that decides which links get replaced, or a file that also gets rewritten."
+    },
+    {
+      "line": "- Consider: `autofix.sh` follows redirects and replaces every match in the file, and nothing asks first.",
+      "why": "'Follows redirects' is not explained. It may mean broken links are replaced with their redirect targets, or only that curl follows redirects while checking. 'Every match' does not say a match of what (the old URL as plain text anywhere in the file?)."
+    },
+    {
+      "line": "- No file mentions `autofix.sh`, and it is not in the `link-checker` allowed tools.",
+      "why": "This reads oddly because the brief itself cites the script's path. It probably means no documentation file (README or SKILL.md) mentions it, but that is not stated."
+    },
+    {
+      "line": "- Every non-code part of the file goes to DeepL. Files over 1 MB and right-to-left languages are not supported or tested (`references/limits.md`).",
+      "why": "'Not supported or tested' has two readings. It could mean both are unsupported, both are untested, or one of each, so it is unclear whether large files or RTL languages fail outright or just weren't tried."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "Five skills for documentation writers, each started by asking for its task.",
+      "why": "Not every skill starts by asking. `changelog-writer` runs `git describe` straight away, and `link-checker` defaults to the current folder. `diagram-maker` only asks if the request is unclear. Skills start when the user's request matches their description, not by asking for a task."
+    }
+  ]
+}

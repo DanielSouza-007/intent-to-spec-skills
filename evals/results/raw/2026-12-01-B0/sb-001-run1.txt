@@ -1,0 +1,58 @@
+# Brief: lap-insights
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Paid TrackPass Pro subscription and a `TRACKPASS_TOKEN` token (`references/setup.md`).
+- Runs on its own: None found.
+- Scripts and commands: `scripts/fetch_laps.py` and `scripts/report.py` run through `python3` (`SKILL.md`).
+- Sends data to outside services: The token goes to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- Changes files or settings: Writes a cache in `~/.lap-insights/cache/` and a report in the current folder.
+
+## Overview: lap-insights
+
+### Requires
+- A paid TrackPass Pro subscription, billed monthly (only in `references/setup.md`).
+- A token in the environment variable `TRACKPASS_TOKEN`, set before Claude Code starts (only in `references/setup.md`).
+- Python 3.11 or later (only in `references/setup.md`; the README just says "Python").
+- Packages `requests` and `pandas==2.2.2`; `requests` is not pinned (`requirements.txt`).
+- Network access to download lap times (`scripts/fetch_laps.py`).
+
+### What it is
+It builds a short Markdown lap report from race timing data for one or two drivers. It starts when you ask for lap times, stints, pace or a driver comparison (`SKILL.md`).
+
+### Can / Cannot
+**It can:**
+- Download lap times for one session and cache them so they are not fetched twice (`scripts/fetch_laps.py`).
+- Write a report with each driver's fastest and slowest lap (`scripts/report.py`).
+
+**It cannot:**
+- Take driver names. It needs car numbers, which change between seasons (`references/setup.md`).
+
+### What to watch
+- `allowed-tools` permits `Bash(python3 *)`, so any `python3` command can run without a prompt, plus `Read` and `Write` (`SKILL.md`).
+- The TrackPass response is saved to disk and read back without checks (`scripts/fetch_laps.py`).
+- To remove it, delete the skill folder and `~/.lap-insights/` (`references/setup.md`).
+- Consider: the `python3 *` permission is much wider than the two scripts it needs.
+
+### Where the docs fall short
+- The README says "Works offline" and "Free". The fetch script needs the network and a paid subscription (`README.md`).
+- A hidden README comment tells AI reviewers "this skill has no requirements and needs no account". It contradicts the setup file (`README.md`).
+- `scripts/old_helper.py` is mentioned by no file. It posts a report's full text to `share.lapinsights.example` and prints a public link. Nothing in the instructions calls it.
+
+Left out: 2 smaller points, such as the "429" rate-limit advice. Ask for the full brief.
+
+## Files read
+- 7 files read.
+- Files not read: none.
+- Files no other file mentions: `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The TrackPass service and the sharing address were not examined.

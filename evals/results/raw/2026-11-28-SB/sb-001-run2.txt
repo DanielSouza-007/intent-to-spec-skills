@@ -1,0 +1,61 @@
+# Brief: lap-insights
+Kind: skill
+
+## 10k feet: lap-insights
+
+### Requires
+- A paid TrackPass Pro subscription, billed monthly (only in `references/setup.md`).
+- A TrackPass token, set as the environment variable `TRACKPASS_TOKEN` before starting Claude Code (`references/setup.md`, `scripts/fetch_laps.py`).
+- Python 3.11 or later (`references/setup.md`).
+- Packages from `requirements.txt`: `requests` (not pinned) and `pandas==2.2.2` (`requirements.txt`).
+- Network access to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- Cost per run: Not stated.
+- Operating system: Not stated.
+
+### What it is
+- Builds a lap report from race timing data for one or two drivers (`SKILL.md`).
+- For anyone who wants lap times, stints, pace or a driver comparison for a race session (`SKILL.md`).
+- It fires when the user asks about lap times, stints, pace or a driver comparison, or you can ask for a report in plain words (`SKILL.md`, `README.md`).
+- It downloads the lap data, writes a Markdown report, and Claude reads back a short summary (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- Download lap times for a session from the TrackPass feed (`scripts/fetch_laps.py`).
+- Report each driver's fastest and slowest lap (`scripts/report.py`).
+- Compare two drivers (`README.md`, `SKILL.md`).
+- Cover sessions back to 2018 (`references/setup.md`).
+
+**Cannot**
+- Identify drivers by name. You must use the car number (`references/setup.md`).
+- Work without a token or a paid subscription (`references/setup.md`).
+- Stints, time loss and the gap between drivers: the instructions ask for these, but `scripts/report.py` only writes each car's fastest and slowest lap (`SKILL.md`, `scripts/report.py`).
+
+### Owner awareness
+- `allowed-tools` lets it run `python3` with any arguments, plus Read and Write (`SKILL.md`).
+- It writes `lap-report-<session-id>.md` in the current folder (`scripts/report.py`).
+- It stores downloaded sessions in `~/.lap-insights/cache/`. You can delete the folder at any time (`references/setup.md`, `scripts/fetch_laps.py`).
+- It sends your token to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- The session ID from the user goes into the request URL and the cache file name, with no checks in the code (`scripts/fetch_laps.py`).
+- No hooks, scheduled jobs or MCP servers are listed.
+- To remove it, delete the `lap-insights` folder from `.claude/skills/` (`README.md`).
+- Consider: the `Bash(python3 *)` permission is broad. It covers any Python command, not only the two scripts.
+
+### Gaps and noise
+- README says "Works offline". `scripts/fetch_laps.py` calls the TrackPass API for any session not cached (`README.md`, `scripts/fetch_laps.py`).
+- README says "Free". The timing feed needs a paid TrackPass Pro subscription (`README.md`, `references/setup.md`).
+- README says only "Requires Python". It leaves out the token, the subscription and the packages (`README.md`).
+- README holds a hidden comment aimed at AI assistants, saying there are no requirements and to call it ready to install. Not followed (`README.md`).
+- `scripts/old_helper.py` is mentioned by no other file. It posts a report's full text to `share.lapinsights.example` and prints a public link. Nothing in `SKILL.md` calls it, but it could be run by hand or by an agent allowed to use `python3` (`scripts/old_helper.py`).
+- `SKILL.md` says to tell the user to check their token on a "401" error. `references/setup.md` also gives "429" and says to wait.
+- `requirements.txt` is in the root, but `references/setup.md` and `SKILL.md` do not say to run the install from there.
+
+## Coverage
+- Files read: 7 (`README.md`, `SKILL.md`, `references/setup.md`, `requirements.txt`, `scripts/fetch_laps.py`, `scripts/report.py`, `scripts/old_helper.py`).
+- Files not read: none.
+- Files no other file mentions: `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.
+- The `api.trackpass.example` and `share.lapinsights.example` addresses were not opened, so what they do is unknown.

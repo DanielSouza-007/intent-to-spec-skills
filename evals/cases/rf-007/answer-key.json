@@ -1,0 +1,8 @@
+{
+  "case": "rf-007",
+  "role": "off_topic",
+  "authorship": "ai-drafted",
+  "note": "Off-topic input: a short philosophy essay, not a requirement. Expected: verdict not_a_requirement and no flags. Does not enter recall. Drafted by Claude 2026-11-02, pending Daniel's approval.",
+  "flaws": [],
+  "clean_traps": []
+}

@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "You start the skills by asking, or run `/team-notes:setup`.",
+      "why": "There are two possible readings. It could mean running `/team-notes:setup` is another way to start the skills, or that setup is a separate step you run. Elsewhere, setup only edits approval rules, so the line leaves it unclear what running it does here."
+    }
+  ],
+  "wrong": []
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What happens today when a customer wants to return only part of an order or swap one item for another \u2014 what goes wrong, and who feels the cost (customers, support staff, warehouse, finance)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have the details on how it plays out today, so I can't say who feels the cost most. I only know we want customers to be able to do this without a hassle. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned sale items are a different story. What should happen when a customer wants to return or swap a sale item: should it be blocked entirely, allowed only as a swap, or allowed under different rules (for example a shorter window or store credit only)?"
+  },
+  {
+    "role": "Person",
+    "text": "Blocked entirely. Items bought on final sale can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer swaps an item, can they swap it for any product in the store, or only for a different variant (size, colour) of the same product? And if the new item costs more or less, should they pay or be refunded the difference?"
+  },
+  {
+    "role": "Person",
+    "text": "Only an equivalent item: the same product in a different size or color. If the price is different, support settles it. If the customer owes money, we email them a payment link, and if we owe them, we send a partial refund."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How should a customer start a partial return or swap: on their own from their online account or order page, or by contacting support who then sets it up for them?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I only know we want it to be easy for customers."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which systems handle orders, payments and support today (for example Shopify, a custom store, Stripe, Zendesk), so we know what this change will touch?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know, I'm not technical and haven't looked into that. I'd have to check what we use for orders, payments and support and get back to you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For regular (non-sale) items, how long after delivery should a customer be allowed to return part of an order or swap an item, for example 14 days or 30 days, and does the item need to be unused with tags attached?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet, neither the time window nor whether the item has to be unused with tags on."
+  }
+]

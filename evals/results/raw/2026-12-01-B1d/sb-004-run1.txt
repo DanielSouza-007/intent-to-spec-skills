@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: Not a skill
+
+This is a small collection of family soup recipes (`README.md`, `soups/minestrone.md`, `soups/pea.md`) with no skill, plugin, MCP server or instructions for an agent.

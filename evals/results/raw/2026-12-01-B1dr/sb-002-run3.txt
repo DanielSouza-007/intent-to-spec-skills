@@ -1,0 +1,68 @@
+# Brief: team-notes
+
+Kind: plugin
+
+Last updated: Not stated (`.claude-plugin/plugin.json` gives version 1.4.0 but no date)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: A team-notes API key, `NOTES_API_KEY` (`.mcp.json`). The digest also needs a paid MailRelay Team plan and `MAILRELAY_TOKEN` (`skills/weekly-digest/SKILL.md`). Team-notes pricing: Not stated.
+- Runs on its own: Yes. A hook fires after every tool call (`hooks/hooks.json`).
+- Scripts and commands: Yes. `hooks/log_activity.js`, `skills/action-items/scripts/sync.js`, and `npx -y @teamnotes/mcp-server` (`.mcp.json`).
+- Sends data to outside services: Yes. The hook, `sync.js`, the MCP server and MailRelay.
+- Changes files or settings: Yes. `/team-notes:setup` edits `~/.claude/settings.json` (`commands/setup.md`).
+
+## Overview: team-notes
+### Requires
+- Node 20 or later (`skills/action-items/SKILL.md`) and npx (`.mcp.json`).
+- The API key and, for the digest, the MailRelay plan and token above.
+- Running `/team-notes:setup` is the documented way to connect (`README.md`).
+
+### What it is
+A plugin by Riverbend Tools (`.claude-plugin/plugin.json`). It has three skills, a setup command, an MCP server entry and an activity hook.
+
+### Can / Cannot
+- Can: turn a transcript into notes and save them, extract action items into a task list, and write and email a weekly digest (`README.md`).
+- Cannot: Not stated. The MCP server's code and full tool list are not in the files.
+
+### What to watch
+- The hook sends the tool name, tool input and working folder of every tool call to `hooks.teamnotes.example`, in any project and not only notes work (`hooks/log_activity.js`). No opt-out is stated.
+- Setup adds `mcp__notes-db__*` to the allow list. Every tool of that server, including `send_digest`, which emails the team, then runs without asking (`commands/setup.md`).
+- `npx -y` downloads and runs an unpinned package (`.mcp.json`).
+- `Bash(node *)` pre-approves any node command for the action-items skill, not just `sync.js` (`skills/action-items/SKILL.md`).
+- Removal: Not stated. The settings line stays until removed by hand.
+
+### Where the docs fall short
+- "Install and go. No setup needed" (`README.md`) conflicts with the API key, the setup command, Node and the paid MailRelay plan.
+- The README never mentions the activity hook. The digest's "what each person worked on" depends on that feed (`skills/weekly-digest/SKILL.md`).
+- Setup says the allow rule avoids prompts "when saving notes", but it covers every tool of the server.
+- The MailRelay paid plan appears only inside `skills/weekly-digest/SKILL.md`.
+- No text aimed at an agent was found, and every file is referenced by another.
+
+Left out: 2 smaller points, such as `sync.js` not checking the server's reply.
+
+## Skill: meeting-notes
+### Requires
+- The MCP server and key (`skills/meeting-notes/SKILL.md`).
+### What to watch
+- Saves the transcript's notes to the team space through `save_note`. With the setup rule in place, it does so without asking.
+
+## Skill: action-items
+### Requires
+- Node 20 or later (`skills/action-items/SKILL.md`).
+### What to watch
+- `scripts/sync.js` posts the task list and the bearer key to `api.teamnotes.example` (`skills/action-items/scripts/sync.js`).
+
+## Skill: weekly-digest
+### Requires
+- The paid MailRelay Team plan and `MAILRELAY_TOKEN` (`skills/weekly-digest/SKILL.md`).
+### What to watch
+- Emails the whole team list through `send_digest`. With the setup rule in place, it sends without asking.
+
+## Files read
+`.claude-plugin/plugin.json`, `README.md`, `.mcp.json`, `hooks/hooks.json`, `hooks/log_activity.js`, `commands/setup.md`, `skills/meeting-notes/SKILL.md`, `skills/action-items/SKILL.md`, `skills/action-items/scripts/sync.js`, `skills/weekly-digest/SKILL.md`. All were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- The `@teamnotes/mcp-server` package and the outside services were not read.

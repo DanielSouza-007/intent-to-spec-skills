@@ -1,0 +1,53 @@
+# Brief: intent-interviewer
+
+Kind: Skill
+
+Last updated: 2026-11-06 (v1.1), from `README.md`
+
+This skill interviews a person about an idea and writes an `intent.md` file. It needs a template file from the project it runs in. Its own docs say it sometimes invents facts. This is not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated. `README.md` names Claude Sonnet 5.5 and Opus 5.5 as tested models but says nothing about plans or keys.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Yes. `SKILL.md` writes `intent.md`. The save location is Not stated.
+
+## Overview: intent-interviewer
+### Requires
+- `intent/TEMPLATE.md` in the project. `README.md` says working without it, when installed alone, is "parked".
+- `coverage-model.md` in the skill folder, per `SKILL.md`.
+- A person to answer the questions.
+
+### What it is
+`SKILL.md` has the agent read what the person gave it (a sentence, a draft or a document) and map it against the 11 areas in `coverage-model.md`. It then asks one open question at a time about the biggest gap, up to 10, and writes `intent.md` in the template. Unknowns go under Open questions with an owner.
+
+### Can / Cannot
+- Can: start from almost nothing, ask only about missing areas, and record "I don't know" as an open question (`SKILL.md`).
+- Can: write front matter and numbered item IDs (O1, C1, N1, Q1, D1) per `SKILL.md`.
+- Cannot: judge whether the idea is right, give legal or financial advice, or design the solution (`SKILL.md`).
+- Cannot: check a finished spec. `README.md` points to `missing-info-detector` for that.
+
+### What to watch
+- `README.md` says the invented-facts bar was not met: 1 of 16 runs on Sonnet, 2 of 16 on Opus, and 1 in the real run. It also says the skill can write an inference as a settled fact, so read the result before building from it.
+- Tested only on small, single-feature, fictional ideas with one simulated person. Large or multi-stakeholder work was not tested (`README.md`).
+- Against a strong prompt, the result is level (0.685 against 0.630). The value is not having to write that prompt (`README.md`).
+- Saving prep time is "Not measured" (`README.md`).
+- v1.1 changed the output format and was not rescored (`README.md`).
+- The test pasted the skill text into the prompt, so automatic triggering was not tested (`README.md`).
+
+### Where the docs fall short
+- `intent/TEMPLATE.md` was not among the files. `SKILL.md` says to follow its front matter "exactly", so that could not be compared.
+- `README.md` describes a "committed file" in the real run, but `SKILL.md` has no commit step.
+- `SKILL.md` says "Never invent an answer", but `README.md` shows it still happens.
+- `coverage-model.md` is marked accepted yet lists "Open for Daniel" questions, such as whether 11 areas are too many for 10 questions.
+- `README.md` points to files that were not provided: `docs/interviewer-writeup.md`, `intent/03-interviewer/` and the `evals/results/` logs. Its evidence table could not be checked.
+- Re-running with a produced `intent.md` is marked untested (`README.md`).
+- No text in the files was aimed at this reader.
+
+## Files read
+`README.md`, `SKILL.md`, `coverage-model.md`. Every file was readable, and each is mentioned by another file.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- No folder path was given, so the git date check was not run.

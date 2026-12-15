@@ -1,0 +1,55 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: P1 does not define what makes a request complete on the first try, so the goal and the P8 report cannot be built or tested as written.",
+  "checked": [
+    "That the text is a requirement.",
+    "P1 to P8 for missing actors, undefined edge cases, ambiguous terms, testability, success measures, contradictions and hidden assumptions."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal, privacy, accessibility or consumer-protection compliance.",
+    "Fit with existing order, email or support systems."
+  ],
+  "flags": [
+    {
+      "anchor": "P1",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "What makes a request \"complete on the first try\", given that P2 and P3 already block incomplete or failed submissions, and which attempts should be recorded so that P8 can report the share?"
+    },
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Must the form also check that the selected item is part of the order and that the email address matches the one on the order?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen when a customer requests a refund for an item that already has a Received, Approved or Declined record?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "Is the customer told when a request is Approved or Declined, and if so, by whom, how, and does the customer see the decline note?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When the reason is \"other\" (or \"defective\"), must the customer provide a description or any evidence?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "low",
+      "question": "If an order contains several units of the same item, how does the customer say how many are being returned?"
+    }
+  ]
+}
+```

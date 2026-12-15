@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends requests with a fraud score of 70 or higher to the fraud analyst, but P10 says a score above 80. Which threshold is correct: 70 or higher, or above 80?"
+  },
+  {
+    "role": "Person",
+    "text": "70 or higher is correct. The 80 in P10 is a typo. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned customers who order a lot and send most of it back. What should happen to their refund requests: should they go to the fraud analyst, get a new rule, or is this only a note and not part of this work?"
+  },
+  {
+    "role": "Person",
+    "text": "They should go to the fraud analyst, even if their fraud score is low. It applies to customers who return more than 50 percent of their orders over 90 days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For the rule on customers who return more than 50 percent over 90 days, do you measure the 50 percent by number of orders, number of items, or dollar value?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. All I have is \"more than 50 percent of their orders over 90 days\", so I was thinking in orders, but I have not settled how it is counted."
+  }
+]

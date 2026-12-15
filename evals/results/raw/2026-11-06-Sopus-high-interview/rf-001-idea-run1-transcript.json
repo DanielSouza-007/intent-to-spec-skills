@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund after their order arrives, and who does that cause trouble for?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't broken down exactly where it goes wrong today, so I can't give you a solid answer on that. I'd rather not guess at who it hurts most. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What decides whether a customer who asks for a refund after their order arrives gets one?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every request. The item has to be in reasonable condition, meaning unused with original tags and packaging, and the request has to come within 30 days of delivery."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said gift purchases are a bit of a headache - what makes them a headache when someone wants a refund after the order arrives?"
+  },
+  {
+    "role": "Person",
+    "text": "The person who got the gift, not the buyer, is the one who asks for the refund. It is paid as store credit to them, not back to the buyer's card. I have not decided anything beyond that about gifts."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to the item itself when a customer asks for a refund after their order arrives?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what happens to the item, such as whether the customer sends it back or what we do with it afterward."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that customers asking for a refund online after their order arrives is working, and who will check that?"
+  },
+  {
+    "role": "Person",
+    "text": "Refund-related support emails should drop by half within 3 months of launch. I have not decided who will check that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the delivery date that the 30 days are counted from come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know where the delivery date comes from. I have not decided that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens when Priya does not approve a refund request?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what happens when Priya says no."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the buyer asks for the refund themselves, not a gift recipient, how is the refund paid to them?"
+  },
+  {
+    "role": "Person",
+    "text": "It goes back to their card. If part of the order was paid with store credit, that part goes back as store credit."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When an order has more than one item, what can the customer ask a refund for?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I haven't thought about whether a customer can refund just one item or has to refund the whole order."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the person who got the gift asks for a refund, how do you know they are the person who got that gift?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how we would check that. I had not thought about how we would tell the recipient apart from the buyer."
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "skill": "missing-info-detector",
+  "label": "detector-S3-desc",
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.318 (Claude Code)",
+  "date": "2026-12-01",
+  "queries_file": "evals/triggers/missing-info-detector.json",
+  "description": "Reads one requirement, intent.md or spec and says in one line whether it is ready for an AI agent to build from, then gives at most 6 ranked questions about what the agent would have to guess, plus what it checked and did not check. Use when someone asks what is missing, unclear or contradictory in a requirement, an intent or a spec, or whether it is ready to build.",
+  "should_trigger_fired": "10 of 10",
+  "near_miss_fired": "0 of 10",
+  "results": [
+    {
+      "id": "t01",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.8
+    },
+    {
+      "id": "t02",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 3.2
+    },
+    {
+      "id": "t03",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.7
+    },
+    {
+      "id": "t04",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.5
+    },
+    {
+      "id": "t05",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.3
+    },
+    {
+      "id": "t06",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.4
+    },
+    {
+      "id": "t07",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.3
+    },
+    {
+      "id": "t08",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 3.2
+    },
+    {
+      "id": "t09",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 3.2
+    },
+    {
+      "id": "t10",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 3.5
+    },
+    {
+      "id": "n01",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 8.9
+    },
+    {
+      "id": "n02",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 4.3
+    },
+    {
+      "id": "n03",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 7.7
+    },
+    {
+      "id": "n04",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 3.8
+    },
+    {
+      "id": "n05",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 2.4
+    },
+    {
+      "id": "n06",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 2.5
+    },
+    {
+      "id": "n07",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 4.2
+    },
+    {
+      "id": "n08",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 4.2
+    },
+    {
+      "id": "n09",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 15.4
+    },
+    {
+      "id": "n10",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 9.5
+    }
+  ]
+}

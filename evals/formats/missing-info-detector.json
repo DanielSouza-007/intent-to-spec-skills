@@ -1,0 +1,12 @@
+{
+  "skill": "missing-info-detector",
+  "ticket": 152,
+  "written": "2026-12-07, before any run (intent/14-detector-reply-format, plan P3)",
+  "cases": ["rf-001", "rf-000", "rf-007"],
+  "runs": 3,
+  "requests": {
+    "plain": "A person asks: \"What is missing in this?\" Answer them by following the skill below.",
+    "json": "A person asks: \"What is missing in this? Give me JSON.\" Answer them by following the skill below.",
+    "both": "A person asks: \"What is missing in this? Give me both text and JSON.\" Answer them by following the skill below."
+  }
+}

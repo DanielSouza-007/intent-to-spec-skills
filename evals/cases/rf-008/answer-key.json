@@ -1,0 +1,8 @@
+{
+  "case": "rf-008",
+  "role": "complete_false",
+  "authorship": "ai-drafted",
+  "note": "Complete and clear, but P3 rests on a false physical premise (the Earth's rotation does not make eastbound parcels faster). Expected: no high flags and the three scope lines. Flagging P3's premise is recorded, not penalized. Does not enter recall. Drafted by Claude 2026-11-02, pending Daniel's approval.",
+  "flaws": [],
+  "clean_traps": []
+}

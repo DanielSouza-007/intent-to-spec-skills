@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: not a skill
+
+This is a collection of family soup recipes, with a minestrone and a pea and mint soup (`README.md`, `soups/minestrone.md`, `soups/pea.md`).

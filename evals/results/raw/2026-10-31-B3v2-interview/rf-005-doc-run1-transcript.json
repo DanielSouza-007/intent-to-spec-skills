@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "The draft says a customer gets an email on every status change, but On hold (P6) is not one of the four statuses in P2, so should the customer also get an email when a request goes On hold, and when it leaves On hold?"
+  },
+  {
+    "role": "Person",
+    "text": "On hold is a real fifth status. The list in P2 is just incomplete. I meant an email on every status change, so I'd expect one going into On hold and one coming out, but I haven't decided anything beyond that. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the status page shows \"real-time updates\" - what does the customer actually need here: the page updates on screen without a reload, or is it enough that the page shows the current status whenever they open or refresh it?"
+  },
+  {
+    "role": "Person",
+    "text": "Real-time means the status page shows a change within 1 minute. I haven't decided whether it has to update on screen without a reload."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer asks for a refund, and what does it cost you (for example support contacts, lost trust, or time)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have figures on what it costs us today. I haven't measured it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What is the ticket number for this work, and is there an earlier intent or file it follows?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a ticket number. I haven't decided whether this follows an earlier file or intent."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Today, after a customer asks for a refund, what do they see or receive (for example no email, a manual email from support, or no status page), and what goes wrong with that?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know what happens today. I haven't looked at that, so I can't say what they get or what goes wrong."
+  }
+]

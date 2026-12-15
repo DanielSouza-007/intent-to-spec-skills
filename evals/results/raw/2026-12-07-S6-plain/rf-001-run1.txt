@@ -1,0 +1,22 @@
+**Not ready:** the refund window contradicts itself (P2, P6), and the approval and return steps are undefined (P3, P4).
+
+1. **P2 / P6, high:** Is the refund window 30 days or 14 days after delivery, and if both apply, what happens to a request made on days 15 to 30?
+2. **P3, high:** Who or what approves or declines a request, and by what criteria?
+3. **P4, high:** Must the item be received and inspected before the refund is issued, and how does the customer return it?
+4. **P4, medium:** Who decides whether an item is defective, and on what evidence?
+5. **P4, medium:** What makes an item's condition "reasonable", and what happens to the refund if it falls short?
+6. **P2 / P4, medium:** Can a customer request a refund for only some items in an order, and does "the price" include shipping and tax?
+
+**Checked**
+- Contradictions between P1 and P8
+- Who performs each step
+- Edge cases in eligibility, returns, amounts, payment and notifications
+- Vague terms and whether the criteria can be tested
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- Existing order, payment or email systems, which the document does not describe.
+- Lesser gaps left out of the six-question limit, such as notice of a declined request (P8) and how to measure "simple and fast" (P5).

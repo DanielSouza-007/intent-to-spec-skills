@@ -1,0 +1,49 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network and no packages.
+- Runs on its own: None found.
+- Scripts and commands: One, `git diff --staged`, named in `SKILL.md`.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- Nothing else is stated.
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged (`SKILL.md`). The model runs it when you ask for a commit message.
+
+### Can / Cannot
+- Can read the staged diff and write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Can stop and tell you nothing is staged when the diff is empty (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+
+### What to watch
+- It reads your whole staged diff, so anything staged, including secrets, goes into the session (`SKILL.md`).
+- The diff is untrusted input. Text inside staged files could be aimed at the agent. `SKILL.md` has no instruction to ignore it.
+- `SKILL.md` lists `allowed-tools: Bash(git diff --staged)`, which pre-approves that one command. I read it as a permission, not a ban on other tools, so "does not commit" rests on the written instruction.
+- Nothing runs on its own, and no hooks or scripts are present.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` says "no network", but the files cannot show what the surrounding session does with the diff.
+- `README.md` says it "does not write any file", but `SKILL.md` only gives the instruction not to commit. Neither file enforces it.
+- No files exist that neither file mentions, and neither file contains text aimed at an agent beyond its normal steps.
+- No version, release date or license is stated.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

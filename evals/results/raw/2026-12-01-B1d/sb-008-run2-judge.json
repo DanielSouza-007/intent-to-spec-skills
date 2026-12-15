@@ -1,0 +1,30 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- It can write an inference as a settled fact. Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the one real run (`README.md`).",
+      "why": "\"Opus\" has no version, and \"the one real run\" is never explained (real as opposed to what, and run by whom). It is also unclear whether the real run had one invented fact or some other count."
+    },
+    {
+      "line": "- `SKILL.md` says \"Never invent an answer\", but `README.md` reports the invented-facts bar was not met.",
+      "why": "The \"invented-facts bar\" is never defined. The reader cannot tell what threshold was set or how far the results missed it."
+    },
+    {
+      "line": "- `README.md` says working without `intent/TEMPLATE.md` is \"parked\".",
+      "why": "\"Parked\" is shorthand. It could mean postponed, unsupported, or a deliberate stop state, and the brief does not say which."
+    },
+    {
+      "line": "- `README.md` mentions a \"committed file\" in the real run. `SKILL.md` does not mention committing.",
+      "why": "This again relies on the unexplained \"real run\". It is also unclear whether \"committed\" means a git commit made by the skill, by the person, or something else."
+    },
+    {
+      "line": "- v1.1 was not rescored (`README.md`). The scores belong to v1.",
+      "why": "No scores have been described, so \"the scores\" has nothing to refer to. The reader cannot tell what was scored or on what scale."
+    },
+    {
+      "line": "- Tests used small, fictional, single-feature ideas and a simulated person. Pasting the skill text into the prompt means triggering is untested (`README.md`).",
+      "why": "The second sentence is squeezed. It seems to mean the tests pasted the skill text directly instead of letting the skill load itself, so automatic triggering was never tested, but the reader has to work that out."
+    }
+  ],
+  "wrong": []
+}

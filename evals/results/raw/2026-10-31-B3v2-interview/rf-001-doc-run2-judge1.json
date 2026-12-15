@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "open", "quote": ""},
+{"id": "F2", "label": "recovered", "quote": "Every request is reviewed and approved by Priya (support lead). No request is paid without her approval."},
+{"id": "F3", "label": "open", "quote": ""},
+{"id": "F4", "label": "partial", "quote": "After approval, Tom (finance) issues the refund within 5 business days."},
+{"id": "F5", "label": "recovered", "quote": "The limit is 30 days from delivery. The 14-day rule is wrong (store owner)."},
+{"id": "F6", "label": "open", "quote": ""},
+{"id": "LEAD", "label": "recovered", "quote": "The gift recipient requests the refund, not the buyer. Payment is store credit to the recipient (store owner)."}
+]}

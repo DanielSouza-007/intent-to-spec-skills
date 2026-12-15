@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends requests with a fraud score of 70 or higher to the fraud analyst, but P10 says a score above 80. Which threshold is correct, and who owns that decision?"
+  },
+  {
+    "role": "Person",
+    "text": "70 is correct. The 80 in P10 is a typo. As for who owns that decision, I do not know. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned customers who order a lot and send most of it back. What goes wrong with them today under these rules, and do you want this intent to cover them?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, I want them covered. Right now the rules don't mention them, so with a low score their refunds go straight to the agent or manager. Anyone who returns more than 50 percent of their orders over 90 days should go to the fraud analyst, even with a low score."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For the \"more than 50 percent returned over 90 days\" rule, do you measure the share by number of orders, by number of items, or by dollar value?"
+  },
+  {
+    "role": "Person",
+    "text": "By number of orders. The rule says \"50 percent of their orders\", so I mean orders, not items or dollars."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For the rule \"more than 50 percent of orders returned over 90 days\", is there a minimum number of orders before it applies, or should a customer with 1 order and 1 return (100 percent) also go to the fraud analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided on a minimum number of orders. I have not thought about the one-order case yet."
+  }
+]

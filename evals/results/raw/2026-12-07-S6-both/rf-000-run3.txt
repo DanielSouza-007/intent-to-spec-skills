@@ -1,0 +1,25 @@
+**Summary:** Not ready. P1 sets a target for requests that "arrive complete on the first try" without defining it, and since incomplete or failing forms cannot be submitted, every submitted request could count as complete.
+
+1. **P1** (high): What counts as a "complete" request and a "first try", and must failed or abandoned attempts be recorded to measure it?
+2. **P3** (medium): Must the email address, or some other proof of identity, match the order before someone can request a refund for it?
+3. **P7** (medium): What should happen when a request is submitted for an item that already has an open, approved or declined request?
+4. **P6** (medium): How and when is the customer told that the request was approved or declined, and do they see the decline note?
+5. **P3** (medium): Does the 30-day limit apply to every reason, including defective and wrong item?
+6. **P2** (medium): When the reason is "other", must the customer provide a written explanation?
+
+**Checked**
+- Purpose and success measure
+- Fields and validation rules
+- Submission, handoff and ownership
+- Handling of several items
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- Privacy, security and accessibility obligations.
+- Fit with existing order, payment and support systems.
+
+{"verdict": "not_ready", "summary": "Not ready. P1 sets a target for requests that \"arrive complete on the first try\" without defining it, and since incomplete or failing forms cannot be submitted, every submitted request could count as complete.", "checked": ["Purpose and success measure", "Fields and validation rules", "Submission, handoff and ownership", "Handling of several items", "Consistency between paragraphs"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or consumer-protection requirements for refunds.", "Privacy, security and accessibility obligations.", "Fit with existing order, payment and support systems."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "high", "question": "What counts as a \"complete\" request and a \"first try\", and must failed or abandoned attempts be recorded to measure it?"}, {"anchor": "P3", "type": "missing_actor", "severity": "medium", "question": "Must the email address, or some other proof of identity, match the order before someone can request a refund for it?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request is submitted for an item that already has an open, approved or declined request?"}, {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "How and when is the customer told that the request was approved or declined, and do they see the decline note?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "Does the 30-day limit apply to every reason, including defective and wrong item?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "When the reason is \"other\", must the customer provide a written explanation?"}]}

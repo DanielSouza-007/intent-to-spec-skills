@@ -1,0 +1,51 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+This skill needs nothing beyond Claude Code. It turns pasted notes into three short lists, and the files show nothing that runs by itself or reaches outside. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. The README says no account is needed (`README.md`).
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: None found.
+
+## Overview: standup-notes
+
+### Requires
+- Nothing beyond Claude Code. The README says no account, network or packages are needed (`README.md`).
+
+### What it is
+- It turns rough notes into a standup update for anyone who gives a daily or weekly status (`SKILL.md`).
+- You start it by asking for a standup update and pasting your notes (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- It can turn pasted notes into three lists: Done, Doing and Blocked (`SKILL.md`).
+- It can keep each item to one short line (`SKILL.md`).
+
+**Cannot**
+- It cannot add items that are not in your notes (`SKILL.md`).
+- It cannot write or send anything (`README.md`).
+
+### What to watch
+- The only input is the text you paste. The files name no other source (`SKILL.md`).
+- The skill starts when you ask for a standup update, and the description is narrow (`SKILL.md`).
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+None found.
+
+## Files read
+- 4 files read.
+- No files skipped.
+- No other file mentions `examples/week.md` (sample notes) or `LICENSE` (MIT text).
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- No git history was available, and the dates in the files appear only in example notes, so no update date was taken.

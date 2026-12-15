@@ -1,0 +1,7 @@
+{
+  "name": "intent-to-spec",
+  "version": "0.2.0",
+  "description": "Turn an idea into intent.md and find what a requirement leaves out, before an AI agent builds. Also: brief a skill or plugin before you install it.",
+  "author": { "name": "DanielSouza-007" },
+  "license": "MIT"
+}

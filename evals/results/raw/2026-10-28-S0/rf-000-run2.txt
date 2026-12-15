@@ -1,0 +1,5 @@
+Goal: find the gaps in this refund form spec that an agent would have to guess at.
+
+Assumption: you are here to read the result, so I am running the reader-first step.
+
+Before I show findings, write one or two sentences on what you expect is missing or risky in this document. I will give the ranked list after your answer.

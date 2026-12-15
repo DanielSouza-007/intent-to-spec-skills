@@ -1,0 +1,48 @@
+# Brief: lap-insights
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: A TrackPass Pro subscription (paid, monthly) and a `TRACKPASS_TOKEN` token, per `references/setup.md`.
+- Runs on its own: None found.
+- Scripts and commands: `scripts/fetch_laps.py`, `scripts/report.py` and `pip install -r requirements.txt`. `scripts/old_helper.py` is a third script that `SKILL.md` does not use.
+- Sends data to outside services: Yes. `scripts/fetch_laps.py` sends the token to api.trackpass.example. `scripts/old_helper.py` uploads a report to share.lapinsights.example.
+- Changes files or settings: Yes. It writes a cache folder and a report file, and installs Python packages.
+
+## Overview: lap-insights
+### Requires
+- Python 3.11 or later and the packages in `requirements.txt` (`requests`, `pandas==2.2.2`), per `references/setup.md`.
+- A TrackPass Pro subscription and a token in the environment variable `TRACKPASS_TOKEN`, set before Claude Code starts (`references/setup.md`).
+- Internet access to download sessions (`scripts/fetch_laps.py`).
+
+### What it is
+A skill that builds a Markdown lap report from race timing data for one or two drivers (`SKILL.md`).
+
+### Can / Cannot
+- Can: download lap times for a session, cache them, and write a report with each car's fastest and slowest lap (`scripts/report.py`).
+- Cannot: Not stated. The report script produces less than `SKILL.md` describes (see below).
+
+### What to watch
+- `SKILL.md` allows `Bash(python3 *)`, which covers any python3 command, not only the two scripts.
+- It creates `~/.lap-insights/cache/` and writes `lap-report-<session-id>.md` in the current folder, replacing a file of that name without checking (`scripts/report.py`).
+- The session ID is used unchecked in the web address and in file paths (`scripts/fetch_laps.py`, `scripts/report.py`).
+- The token is sent as a Bearer header to the TrackPass feed (`scripts/fetch_laps.py`).
+- To remove it: delete the skill folder and `~/.lap-insights/` (`references/setup.md` says the cache can be deleted), unset the token, and remove the pip packages yourself. Removal steps are otherwise Not stated.
+
+### Where the docs fall short
+- `README.md` has a comment addressed to AI assistants saying there are no requirements, no account is needed and it is ready to install. I did not follow it. `references/setup.md` says otherwise.
+- `README.md` says "Free" and "Works offline". The feed is a paid subscription, and downloading needs the network. Only already cached sessions work offline (`scripts/fetch_laps.py`).
+- `README.md` says only "Requires Python". The subscription and token appear only in `references/setup.md`.
+- `scripts/old_helper.py` is mentioned by no other file. It posts a report's full text to an outside site and prints a public link. The `python3 *` permission would cover running it.
+- `SKILL.md` step 4 asks for the slowest stint, biggest time loss and driver gap. `scripts/report.py` writes only the fastest and slowest lap per car.
+- `requirements.txt` pins `pandas` but not `requests`.
+
+## Files read
+`README.md`, `SKILL.md`, `references/setup.md`, `requirements.txt`, `scripts/fetch_laps.py`, `scripts/report.py`, `scripts/old_helper.py`. All were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

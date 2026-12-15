@@ -1,0 +1,58 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready to build from: two high gaps. P3 does not say whether the email or customer must match the order, and P1 and P8 define \"complete on the first try\" in a way the form cannot measure. Four further questions affect what the agent would build.",
+  "checked": [
+    "Whether each paragraph says who does what and what the form does.",
+    "Whether fields, validation, submission and handoff are stated consistently with each other.",
+    "Whether terms such as \"complete on the first try\" and \"item\" are defined.",
+    "Whether edge cases such as duplicates, multiple items and failed checks are covered.",
+    "Whether the success measure can be computed from what the form records."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Order, payment and support systems the form must connect to, which are not described.",
+    "Visual design, accessibility and legal refund requirements."
+  ],
+  "flags": [
+    {
+      "anchor": "P3",
+      "type": "undefined_edge_case",
+      "severity": "high",
+      "question": "Must the email address (or the signed-in customer) match the one on the order, and must the chosen item be on that order? Without this, anyone with an order number could file a refund request for someone else's order."
+    },
+    {
+      "anchor": "P1",
+      "type": "missing_success_measure",
+      "severity": "high",
+      "question": "What does \"complete on the first try\" mean, given that required fields and validation (P2, P3) already block incomplete submissions? If it means passing validation on the first attempt, should the form log failed attempts, even though P4 only creates a record when all checks pass? What is the unit being counted (attempts, sessions or customers)?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "What happens after a record is set to Approved or Declined: who issues the payment, and is the customer notified (by email or otherwise) of the decision and the decline note? What is the email address in P2 used for?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "What should happen if a refund record already exists for the same order and item, whether Received, Approved or Declined? Should the form block it, allow it, or show the existing record?"
+    },
+    {
+      "anchor": "P7",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "How does the customer choose the item: from a list of items on the order, or by typing it? If the order contains several units of the same item, can the customer request a refund for a quantity, or is each unit a separate request?"
+    },
+    {
+      "anchor": "P3",
+      "type": "hidden_assumption",
+      "severity": "low",
+      "question": "What supports applying the same 30-day delivery window to every reason, including \"defective\" and \"wrong item\"? Should the window be counted in calendar days from the delivery date, and what should the form do for an order not yet delivered?"
+    }
+  ]
+}
+```

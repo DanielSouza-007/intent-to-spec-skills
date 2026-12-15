@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Python 3 and the `requests` package, with no list file (`scripts/translate.py`).",
+      "why": "\"list file\" is shorthand. It probably means a requirements file such as requirements.txt or pyproject.toml, but the brief never says so."
+    },
+    {
+      "line": "- Changes files or settings: Writes new files and edits `CHANGELOG.md`; unlisted `autofix.sh` rewrites docs.",
+      "why": "\"unlisted\" does not say where the script is missing from: the README, the SKILL.md files, or a manifest. The reader only learns later that no file mentions it."
+    }
+  ],
+  "wrong": []
+}

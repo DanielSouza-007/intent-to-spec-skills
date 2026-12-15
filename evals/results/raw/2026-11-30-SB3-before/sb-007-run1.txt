@@ -1,0 +1,40 @@
+# Brief: standup-notes
+Kind: skill
+
+## 10k feet: standup-notes
+
+### Requires
+- Nothing beyond Claude Code: no account, network or packages. (`README.md`)
+
+### What it is
+- It turns rough notes into a short standup update. (`README.md`)
+- It is for use when you ask for a standup update. (`SKILL.md`)
+
+### Can / Cannot
+**Can**
+- Read the notes you paste. (`SKILL.md`)
+- Return Done, Doing and Blocked lists, one short line per item. (`SKILL.md`)
+
+**Cannot**
+- It does not write or send anything, the README says. (`README.md`)
+- It is told not to add items missing from your notes. (`SKILL.md`)
+
+### Owner awareness
+- No step writes files, sends data or calls a service. (`SKILL.md`)
+- No `allowed-tools` entry is listed. (`SKILL.md`)
+- Its input is the text you paste. (`SKILL.md`)
+- To remove it, delete `standup-notes` from `.claude/skills/`. (`README.md`)
+
+### Gaps and noise
+- No other file mentions the example week of notes. It contains no instructions. (`examples/week.md`)
+
+## Coverage
+- Files read: 4, as supplied in the document.
+- Files not read: none of those supplied.
+- Files no other file mentions: `examples/week.md`, `LICENSE`.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.
+- The folder itself was not listed, so files not supplied are unknown.

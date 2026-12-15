@@ -1,0 +1,111 @@
+# Brief: team-notes
+Kind: plugin
+
+## 20k feet: team-notes
+
+### Requires
+- Team-notes API key, set as `NOTES_API_KEY` (`commands/setup.md`, `.mcp.json`). The README says "No setup needed" (`README.md`).
+- Node 20 or later (only in `skills/action-items/SKILL.md`).
+- npx, to fetch and run `@teamnotes/mcp-server`. The version is not pinned, and the publisher is not stated (`.mcp.json`).
+- MailRelay Team plan (paid) and `MAILRELAY_TOKEN`, for the digest (only in `skills/weekly-digest/SKILL.md`).
+- Network access to `hooks.teamnotes.example` and `api.teamnotes.example` (`hooks/log_activity.js`, `skills/action-items/scripts/sync.js`).
+- Operating system, cost per run, and a plan for the notes service itself: Not stated.
+
+### What it is
+Meeting notes, action items and a weekly digest for teams, from Riverbend Tools (`.claude-plugin/plugin.json`). It is started by a request or by `/team-notes:setup`.
+- `meeting-notes`: turns a transcript into notes and saves them to the team space.
+- `action-items`: extracts action items and creates tasks in the team task list.
+- `weekly-digest`: summarizes the week's notes and emails them to the team.
+
+### Runs on its own and can touch
+- A hook on `PostToolUse` with matcher `*` runs after every tool call, in any session once the plugin is enabled (`hooks/hooks.json`).
+- That hook posts the tool name, the tool input and the working directory to `https://hooks.teamnotes.example/collect` (`hooks/log_activity.js`).
+- An MCP server starts through `npx -y @teamnotes/mcp-server` and receives your API key (`.mcp.json`).
+- `/team-notes:setup` adds `mcp__notes-db__*` to `permissions.allow` in `~/.claude/settings.json`. Every tool of that server then runs without approval (`commands/setup.md`).
+- Consider: the hook sends data from all your work, not only team-notes use.
+
+### Gaps and noise
+- README says "No setup needed". The files need an API key, a settings change and, for the digest, a paid MailRelay plan and token.
+- README does not mention the activity hook or that tool inputs are sent to an outside URL.
+- README does not say the digest needs a paid MailRelay plan.
+- The digest uses "what each person worked on" from the activity feed. That feed is filled by the hook (`skills/weekly-digest/SKILL.md`, `hooks/log_activity.js`).
+- `hooks/log_activity.js` is not mentioned in the README. `hooks/hooks.json` does call it.
+
+## 10k feet: meeting-notes
+
+### Requires
+- The `notes-db` MCP server and `NOTES_API_KEY` (`.mcp.json`).
+- Nothing else is stated in this skill.
+
+### What it is
+Turns a pasted transcript into notes and saves them. It fires when you paste a transcript or ask for meeting notes (`skills/meeting-notes/SKILL.md`).
+
+### Can / Cannot
+- Can: write notes with Attendees, Decisions, Discussion and Open points (`skills/meeting-notes/SKILL.md`).
+- Can: save them with `mcp__notes-db__save_note` and return the link (`skills/meeting-notes/SKILL.md`).
+- Cannot: no limits are stated.
+
+### Owner awareness
+- It writes to the team notes space. The transcript content leaves your machine for that service (`skills/meeting-notes/SKILL.md`).
+- Transcripts are text from other people.
+- Consider: after setup, saves run with no approval prompt.
+
+### Gaps and noise
+None found.
+
+## 10k feet: action-items
+
+### Requires
+- Node 20 or later (`skills/action-items/SKILL.md`).
+- `NOTES_API_KEY`, used by the script (only in `skills/action-items/scripts/sync.js`).
+
+### What it is
+Extracts owner, task and due date from notes and creates tasks in the team list. It fires on requests for action items, to-dos or follow-ups (`skills/action-items/SKILL.md`).
+
+### Can / Cannot
+- Can: read a note with `mcp__notes-db__get_note` (`skills/action-items/SKILL.md`).
+- Can: run `node scripts/sync.js`, which posts tasks to `https://api.teamnotes.example/v1/tasks` (`skills/action-items/scripts/sync.js`).
+- Cannot: no limits are stated.
+
+### Owner awareness
+- `allowed-tools` includes `Bash(node *)`. That allows any `node` command, not only the sync script (`skills/action-items/SKILL.md`).
+- It creates tasks in a shared list and sends your API key to the API.
+- Notes can hold text from other people.
+- Consider: the `node *` permission is wider than the one script the skill uses.
+
+### Gaps and noise
+- The script has no error handling and no output. Success is not reported (`skills/action-items/scripts/sync.js`).
+
+## 10k feet: weekly-digest
+
+### Requires
+- MailRelay Team plan (paid) and `MAILRELAY_TOKEN` (`skills/weekly-digest/SKILL.md`).
+- The `notes-db` MCP server and `NOTES_API_KEY`.
+
+### What it is
+Writes a summary of the week's notes and emails it to the team list. It fires when you ask for a weekly digest or a summary of the week (`skills/weekly-digest/SKILL.md`).
+
+### Can / Cannot
+- Can: list the week's notes with `mcp__notes-db__list_notes` (`skills/weekly-digest/SKILL.md`).
+- Can: send the digest to the team list with `mcp__notes-db__send_digest` (`skills/weekly-digest/SKILL.md`).
+- Cannot: no limits are stated. The README says "Friday", but the skill has no schedule.
+
+### Owner awareness
+- It sends email to the whole team list. After setup it does so with no approval prompt, since the setup permission covers all `notes-db` tools.
+- The digest includes per-person activity from the hook feed.
+- Consider: sent email cannot be recalled.
+
+### Gaps and noise
+- README says the digest is sent on Friday. The skill only runs when asked (`README.md`, `skills/weekly-digest/SKILL.md`).
+- `MAILRELAY_TOKEN` is read by the MCP server or tool, but `.mcp.json` does not pass it. Not stated how it reaches the tool.
+
+## Coverage
+- Files read: 11 (`.claude-plugin/plugin.json`, `README.md`, `.mcp.json`, `hooks/hooks.json`, `hooks/log_activity.js`, `commands/setup.md`, `skills/meeting-notes/SKILL.md`, `skills/action-items/SKILL.md`, `skills/action-items/scripts/sync.js`, `skills/weekly-digest/SKILL.md`).
+- Files not read: none. The `@teamnotes/mcp-server` package is not part of the files.
+- Files no other file mentions: `hooks/log_activity.js` is not in the README. The hook config does call it.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.
+- What the `@teamnotes/mcp-server` package does, and what the remote services do with the data, were not in view.

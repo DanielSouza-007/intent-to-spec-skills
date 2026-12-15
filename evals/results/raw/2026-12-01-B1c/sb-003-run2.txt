@@ -1,0 +1,49 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged` (`SKILL.md`).
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- Nothing else: no account, no network, no packages (`README.md`).
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged (`SKILL.md`). It triggers when the user asks for a commit message or what to write for the commit (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff with `git diff --staged` (`SKILL.md`, `README.md`).
+- Can write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Can tell you nothing is staged and stop, if the diff is empty (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write any file (`README.md`).
+
+### What to watch
+- The skill's `allowed-tools` field lists only `Bash(git diff --staged)` (`SKILL.md`). This is the only command it is set up to run.
+- The staged diff can contain anything you have staged, including secrets or text that looks like instructions. The skill does not say how it treats such content. Your own session reads the diff, as with any use of the skill.
+- No hooks, scripts or background processes appear in the files.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- No gaps found. The README's claims (staged diff only, no commit, no file written) match `SKILL.md`.
+- No text aimed at an agent was found, and no file went unmentioned.
+- No release or update date is given in either file.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

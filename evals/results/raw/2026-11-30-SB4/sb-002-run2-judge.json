@@ -1,0 +1,23 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- It reports what each person worked on, using the activity feed. (`skills/weekly-digest/SKILL.md`)",
+      "why": "\"The activity feed\" is never defined. It could mean the data the hook sends to hooks.teamnotes.example, or a separate feed in the notes service. The reader cannot tell where the per-person data comes from."
+    },
+    {
+      "line": "- No step says how to read the activity feed. (`skills/weekly-digest/SKILL.md`)",
+      "why": "It refers to the same undefined \"activity feed\", so it is unclear what source is missing read instructions."
+    },
+    {
+      "line": "- It sends notes made from your transcript to the team notes space. (`skills/meeting-notes/SKILL.md`)",
+      "why": "\"The team notes space\" is introduced without explanation. It is not said whether this is the notes-db MCP server, the api.teamnotes.example service, or a shared workspace, so the destination has to be guessed."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- A team-notes API key in `NOTES_API_KEY` (only in `commands/setup.md`, `.mcp.json`)",
+      "why": "`skills/action-items/scripts/sync.js` also reads `NOTES_API_KEY` for its Bearer token, so the key is not used only in those two files."
+    }
+  ]
+}

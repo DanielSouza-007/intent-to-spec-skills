@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What should happen when a customer wants to return one item that was sold as part of a bundle?"
+  },
+  {
+    "role": "Person",
+    "text": "They can return just that one item. The refund is that item's share of the bundle price, based on the list prices of the items in the bundle. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. How should a return or exchange work for a sale item?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. That's the rule."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What is the difference between a sale item and an item bought on final sale?"
+  },
+  {
+    "role": "Person",
+    "text": "I meant final sale. I was being loose with the words. Whether other discounted items follow different rules, I have not decided."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says a customer can exchange an item for an \"equivalent item\", and P5 says the exchange item can cost more or less. What makes an item equivalent?"
+  },
+  {
+    "role": "Person",
+    "text": "An equivalent item is the same product in a different size or color."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today, and for whom, that partial refunds and exchanges for orders with more than one item are meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not written down what goes wrong today. I do not know the details, so I can't say who is affected or how."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 lets a customer return a single item, and P5 says \"Refunds are issued per order.\" What does \"issued per order\" mean?"
+  },
+  {
+    "role": "Person",
+    "text": "It means the refund shows up on that order's page. It doesn't mean the whole order has to be returned. The refund is still for the individual item."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says the exchange item ships \"within two business days of the return being approved.\" Who approves a return?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided who approves returns. That is not something I have worked out yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 says customers must always be \"treated fairly in exchanges.\" What would someone check to tell whether an exchange treated a customer fairly?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer should never pay more in total than they would with a return plus a new order. If the store owes them money, they get the difference back. If they owe money, they get a payment link."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P8 says \"Each order can have one exchange.\" What counts as one exchange?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what counts as one exchange. I have not worked that out yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once partial refunds and exchanges are in place, how will someone tell that they worked?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how we will measure that. I have not worked out what success looks like yet."
+  }
+]

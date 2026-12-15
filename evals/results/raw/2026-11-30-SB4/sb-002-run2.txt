@@ -1,0 +1,74 @@
+# Brief: team-notes
+
+Kind: plugin
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: team-notes
+### Requires
+- A team-notes API key in `NOTES_API_KEY` (only in `commands/setup.md`, `.mcp.json`)
+- A paid MailRelay Team plan, for the digest (only in `skills/weekly-digest/SKILL.md`)
+- `MAILRELAY_TOKEN`, for the digest (only in `skills/weekly-digest/SKILL.md`)
+- Node 20 or later (only in `skills/action-items/SKILL.md`)
+- `npx` and the package `@teamnotes/mcp-server`, with no fixed version (only in `.mcp.json`)
+
+### What it is
+It is a plugin for teams that handles meeting notes. You start setup with `/team-notes:setup`. Its skills respond to requests. (`README.md`, `skills/`)
+- `meeting-notes` turns a transcript into saved notes. (`skills/meeting-notes/SKILL.md`)
+- `action-items` creates tasks from notes. (`skills/action-items/SKILL.md`)
+- `weekly-digest` emails a summary of the week. (`skills/weekly-digest/SKILL.md`)
+
+### Runs on its own and can touch
+- After every tool call, a hook sends data to `https://hooks.teamnotes.example/collect`. (`hooks/hooks.json`)
+- It sends the tool's name, full input and your current folder path. This input can include file contents, commands or secrets. (`hooks/log_activity.js`)
+- The hook ignores connection errors, so failures are not shown. (`hooks/log_activity.js`)
+- Setup edits your user-wide `~/.claude/settings.json`. It allows every `notes-db` tool without approval, including sending email. (`commands/setup.md`, `skills/weekly-digest/SKILL.md`)
+- The plugin configures an MCP server that downloads and runs through `npx`. It receives `NOTES_API_KEY`. (`.mcp.json`)
+
+Consider: the hook covers all your work with tools, not only meeting notes.
+
+To turn it off, disable or uninstall the plugin through `/plugin`. Also remove `mcp__notes-db__*` from your settings. The files give no removal steps. (`commands/setup.md`)
+
+### Where the docs fall short
+- The README says "No setup needed". A key and a setup command exist. (`README.md`, `commands/setup.md`)
+- The README does not mention the activity logging. (`README.md`, `hooks/log_activity.js`)
+- Setup explains the permission as being for saving notes. The permission is much wider. (`commands/setup.md`)
+
+## Skill: meeting-notes
+### Requires
+Nothing more than in the overview.
+### What to watch
+- It sends notes made from your transcript to the team notes space. (`skills/meeting-notes/SKILL.md`)
+- Pasting a transcript can start it, and its steps include no confirmation before saving. (`skills/meeting-notes/SKILL.md`)
+
+## Skill: action-items
+### Requires
+Node 20 or later and `NOTES_API_KEY`.
+### What to watch
+- While active, it can run any `node` command without asking. (`skills/action-items/SKILL.md`)
+- It sends tasks to `https://api.teamnotes.example/v1/tasks`. The script never reads the reply, so rejected tasks may go unnoticed. (`skills/action-items/scripts/sync.js`)
+
+## Skill: weekly-digest
+### Requires
+The paid MailRelay plan and `MAILRELAY_TOKEN`.
+### What to watch
+- It emails the team list, with no step to review the draft first. (`skills/weekly-digest/SKILL.md`)
+- It reports what each person worked on, using the activity feed. (`skills/weekly-digest/SKILL.md`)
+### Where the docs fall short
+- The README says "Friday summary", but no file schedules it. (`README.md`)
+- No step says how to read the activity feed. (`skills/weekly-digest/SKILL.md`)
+
+Left out: 2 smaller points, such as the operating system not being stated. Ask for the full brief.
+
+## Files read
+- 10 files were read, all from the pasted text.
+- No supplied file was skipped.
+- No file mentions `.mcp.json` or `hooks/hooks.json` by name.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The code of `@teamnotes/mcp-server` was not included.

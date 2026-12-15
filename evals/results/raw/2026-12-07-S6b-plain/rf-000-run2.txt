@@ -1,0 +1,18 @@
+**Not ready.** The high-severity gaps are in P1/P8 (what "complete on the first try" means) and P3 (who may request a refund, and for which items).
+
+1. **P1, P8 · high:** What makes a request "complete on the first try" if P2 and P3 already stop incomplete or failing requests from being submitted, and what must the form record (such as failed attempts) to calculate that share?
+2. **P3 · high:** What must show that the person submitting is entitled to request a refund on this order, for example, must the email address match the one on the order?
+3. **P2, P3 · high:** Must the selected item belong to the entered order, and should the form block a second request for an item that already has a refund record, including one that was declined?
+4. **P6 · medium:** How and when is the customer told that the request was approved or declined, and do they see the written decline note?
+5. **P6 · medium:** Is the screen or tool where support agents pick up and decide records part of this build, or does an existing system handle it?
+6. **P3 · medium:** Does the 30-day limit apply to every reason, including defective and wrong item?
+
+**Checked**
+- P1 to P8 for missing actors, unhandled cases, unclear terms, testability, the success measure, contradictions and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- How this fits with your existing order, delivery or payment systems.
+- Legal or policy requirements for refunds, privacy or accessibility.

@@ -1,0 +1,15 @@
+{
+  "case": "rf-007",
+  "condition": "S6c-both",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.332 (Claude Code)",
+  "date": "2026-12-07",
+  "seconds": 6.9,
+  "returncode": 0,
+  "stderr": "",
+  "prompt_sha256": "54737fa8b8ae4a1950332d587967abb5fa1de3d05fb7661c9c968ce716d02195",
+  "output_chars": 997,
+  "preamble": "A person asks: \"What is missing in this? Give me both text and JSON.\" Answer them by following the skill below.",
+  "restricted": true
+}

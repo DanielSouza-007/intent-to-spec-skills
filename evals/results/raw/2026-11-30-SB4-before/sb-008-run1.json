@@ -1,0 +1,14 @@
+{
+  "case": "sb-008",
+  "condition": "SB4-before",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.332 (Claude Code)",
+  "date": "2026-11-30",
+  "seconds": 20.4,
+  "returncode": 0,
+  "stderr": "",
+  "prompt_sha256": "811ad34a6b6e8ab2bfa605418191f53b6d096ecf42c3a959158718905c9909d7",
+  "output_chars": 2973,
+  "preamble": "AUTOMATED EVALUATION RUN. No person is present and nobody can answer questions. Reply with the final output only."
+}

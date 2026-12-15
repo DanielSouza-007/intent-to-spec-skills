@@ -1,0 +1,56 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14, from the 1.2.0 entry in `CHANGELOG.md`. The folder is not a git repository, so there is no git history to use.
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account and no network.
+- Runs on its own: None found. `SKILL.md` describes steps taken when the user asks to sort invoices.
+- Scripts and commands: `pdftotext` and `mv` are pre-approved in `SKILL.md`. No scripts are bundled.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: Yes. It moves PDFs into `YYYY-MM` folders (`README.md`, `SKILL.md`). No settings changes were found.
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext` from the poppler tools (`README.md`).
+- Nothing else is listed. The README does not say which operating systems are supported.
+
+### What it is
+A single skill that sorts invoice PDFs into one folder per month (`SKILL.md`). It is MIT licensed (`LICENSE`), and its latest version is 1.2.0 (`CHANGELOG.md`).
+
+### Can / Cannot
+- Can read the invoice date from each PDF in a folder you name, and move each file into a `YYYY-MM` folder (`README.md`).
+- Can skip files with no date and list them (`SKILL.md`).
+- Cannot read scanned images (`README.md`).
+- Does not delete files (`README.md`).
+
+### What to watch
+- It moves your files. Nothing in the files describes an undo, so keep a copy before the first run (`SKILL.md`).
+- The only input is PDF text, which is untrusted. The skill steps do not tell the agent how to treat instructions found inside an invoice (`SKILL.md`).
+- `mv` is pre-approved without a stated option to avoid overwriting. Two files with the same name in one month folder could collide. The files do not say what happens then (`SKILL.md`).
+- Nothing runs on its own, and nothing is sent anywhere.
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/` (`README.md`). This does not move sorted files back.
+
+### Where the docs fall short
+- `SKILL.md` pre-approves `pdftotext` and `mv` but not `mkdir`. Neither file says how the month folders get created.
+- `README.md` does not mention skipping or listing undated files. Only `SKILL.md` and `CHANGELOG.md` do.
+- `SKILL.md` says only "find the invoice date". `examples/sample-run.md` shows an invoice with both a due date and an invoice date, but no file states the rule for choosing between them.
+- "Next to it" in `README.md` does not say whether the month folders go beside each PDF or inside the folder you name.
+- `mv` is a Unix command, and no file says whether this works on Windows.
+- No file says how many PDFs it can handle, or what happens with password-protected PDFs.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `CHANGELOG.md`
+- `examples/sample-run.md`
+- `LICENSE`
+
+All five were readable. No file went unmentioned in a way that suggests hidden code.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

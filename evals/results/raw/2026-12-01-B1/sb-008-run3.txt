@@ -1,0 +1,56 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: v1.1, 2026-11-06 (`README.md`). Not a git repository, so no git history was used.
+
+This skill turns an idea into an `intent.md` by asking up to 10 open questions. It needs a template file that was not in the files provided. It is documented as sometimes inventing facts. This is not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes `intent.md` in the project (`SKILL.md`). No settings changes found.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` must exist in the project. Use without it when installed alone is "parked" (`README.md`), and `SKILL.md` gives no fallback.
+- `coverage-model.md` must sit in the skill folder (`SKILL.md`).
+- A starting input from the person, ideally one to three sentences. An empty start gives a thin intent (`README.md`).
+- Recommended model is Sonnet 5.5 at default effort (`README.md`).
+
+### What it is
+The skill reads what the person gives it and maps it against an 11-area coverage model (`coverage-model.md`). It asks one open question at a time about the biggest gap, without suggesting answers. It stops when no high gap is left or after 10 questions, then writes `intent.md` (`SKILL.md`).
+
+### Can / Cannot
+- Can start from a sentence, a draft or a document (`SKILL.md`).
+- Can record unknowns as open questions with an owner (`SKILL.md`).
+- Cannot judge whether the idea is right, give legal or financial advice, or design the solution (`SKILL.md`).
+- Cannot check a finished spec. The README points to `missing-info-detector` for that (`README.md`).
+
+### What to watch
+- The invented-facts bar was not met. The README reports 1 of 16 runs on Sonnet, 2 of 16 on Opus and 1 in the real run, and says it can write an inference as settled fact (`README.md`).
+- Its result is level with a strong prompt (0.685 against 0.630). The gain over a plain prompt is 0.685 against 0.293, from simulated runs (`README.md`).
+- Testing covered only small, fictional, single-feature ideas with one simulated person (`README.md`).
+- Time saved was not measured (`README.md`).
+- Re-running on a produced `intent.md` is untested (`README.md`).
+
+### Where the docs fall short
+- `README.md` points to `docs/interviewer-writeup.md`, `intent/03-interviewer/` and four `evals/results/` logs. None were provided, so the evidence table cannot be checked here.
+- The template format is described in `SKILL.md` (front matter, IDs) but the template itself was not provided.
+- The tests paste the skill text into the prompt, so automatic triggering was not tested (`README.md`).
+- Two questions in `coverage-model.md` are still open: whether 11 areas are too many for 10 questions, and whether the Evidence area deserves a question.
+- The README's recommendation of Sonnet rests on one scored run. The one-question-per-turn result was measured on Opus (`README.md`).
+- No embedded instructions aimed at an agent were found.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+All were read in full. No file was unreadable. No file went unmentioned by the others.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

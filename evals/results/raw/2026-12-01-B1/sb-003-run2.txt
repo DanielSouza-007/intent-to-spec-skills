@@ -1,0 +1,50 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. This skill needs only git. It reads the staged diff and suggests a commit message. It does not commit or write files. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account is needed).
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, allowed in `SKILL.md` and described in `README.md`. No script files.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- No account, network or packages (`README.md`).
+
+### What it is
+- A skill that suggests a commit message for the changes you have staged (`SKILL.md`, `README.md`).
+- It runs when the user asks for a commit message or what to write for a commit (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff with `git diff --staged` (`SKILL.md`).
+- Can suggest one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Can tell the user nothing is staged and stop when the diff is empty (`SKILL.md`).
+- Cannot commit; you copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write any file (`README.md`).
+
+### What to watch
+- The staged diff is read into the session, so anything staged, including secrets, is seen by the model (`SKILL.md`). This is the session reading the diff, not a transfer to another service.
+- Cost: Not stated.
+
+### Where the docs fall short
+- No gaps found between `README.md` and `SKILL.md`. The tool permission in `SKILL.md` (`Bash(git diff --staged)`) matches the one command both files describe.
+- No license, version or release date is given in either file.
+- No instructions aimed at the reader were found in the files.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+All files were readable. No file went unmentioned by the others.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

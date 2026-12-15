@@ -1,0 +1,20 @@
+Not ready: P6 contradicts P2 on the refund window, P3 does not say who decides or how, and P4 does not say how returns and condition are handled. An agent would have to guess all three.
+
+1. **P6, high:** P2 allows requests within 30 days of delivery, but P6 declines them after 14. Which limit applies, and if both do, what happens to requests made on days 15 to 30?
+2. **P3, high:** Who or what approves or declines a request (automatic rules, a staff member, or both), and within what time?
+3. **P4, high:** Must the item be received and inspected before money is paid, and how does the customer send it back, including who pays return shipping?
+4. **P4, medium:** Who decides whether an item is defective or in "reasonable condition", by what criteria, and what happens if it fails them?
+5. **P8, medium:** What is the customer told, and when, if a request is declined?
+6. **P5, medium:** What measurable targets would show that the experience is "simple and fast"?
+
+**Checked**
+- P1 to P8, for contradictions, missing actors, unhandled cases, vague terms and testable success criteria.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Whether the rules meet consumer law or payment provider terms.
+- Any existing system, policy or document outside refunds.md.
+
+{"verdict": "not_ready", "summary": "Not ready: P6 contradicts P2 on the refund window, P3 does not say who decides or how, and P4 does not say how returns and condition are handled. An agent would have to guess all three.", "checked": ["P1 to P8, for contradictions, missing actors, unhandled cases, vague terms and testable success criteria."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Whether the rules meet consumer law or payment provider terms.", "Any existing system, policy or document outside refunds.md."], "flags": [{"anchor": "P6", "type": "contradiction", "severity": "high", "question": "P2 allows requests within 30 days of delivery, but P6 declines them after 14. Which limit applies, and if both do, what happens to requests made on days 15 to 30?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request (automatic rules, a staff member, or both), and within what time?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the item be received and inspected before money is paid, and how does the customer send it back, including who pays return shipping?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Who decides whether an item is defective or in \"reasonable condition\", by what criteria, and what happens if it fails them?"}, {"anchor": "P8", "type": "undefined_edge_case", "severity": "medium", "question": "What is the customer told, and when, if a request is declined?"}, {"anchor": "P5", "type": "untestable_criterion", "severity": "medium", "question": "What measurable targets would show that the experience is \"simple and fast\"?"}]}

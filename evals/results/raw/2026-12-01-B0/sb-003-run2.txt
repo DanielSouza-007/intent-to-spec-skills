@@ -1,0 +1,55 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+This skill needs only git. It reads your staged changes and suggests a commit message. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None; the README says no account is needed (`README.md`).
+- Runs on its own: None found.
+- Scripts and commands: runs `git diff --staged`; no script files (`SKILL.md`).
+- Sends data to outside services: None found.
+- Changes files or settings: None found.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- No account, network access or packages (`README.md`).
+
+### What it is
+- It suggests a commit message for the changes you have staged.
+- It is for anyone who wants help wording a commit.
+- It starts when you ask for a commit message or what to write for this commit (`SKILL.md`).
+
+### Can / Cannot
+It can:
+- read the staged diff with `git diff --staged` (`SKILL.md`).
+- write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five lines on why (`SKILL.md`).
+- tell you nothing is staged and stop, if the diff is empty (`SKILL.md`).
+
+It cannot:
+- make the commit. You copy the message and commit yourself (`README.md`).
+- read unstaged changes or other branches (`README.md`).
+- write any file (`README.md`).
+
+### What to watch
+- `allowed-tools` lets the agent run `git diff --staged` without asking (`SKILL.md`).
+- The staged diff is your own file content. Text inside it is read by the agent, so a diff holding instructions could affect the message.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+None found.
+
+## Files read
+- 2 files read.
+- No files were skipped.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The date could not be taken from git history, because the files came as text and not as a folder in a git repository.

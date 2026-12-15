@@ -1,0 +1,16 @@
+{
+  "start": "rf-004-idea",
+  "case": "rf-004",
+  "condition": "B3",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.312 (Claude Code)",
+  "date": "2026-10-31",
+  "seconds": 48.5,
+  "questions": 4,
+  "question_marks": 4,
+  "calls": 9,
+  "finished": true,
+  "notes": [],
+  "prompt_sha256": "0e49781d4b58f1100a3a80e7fc9ec2c77865ebfb35db7940329a1b7107763e97"
+}

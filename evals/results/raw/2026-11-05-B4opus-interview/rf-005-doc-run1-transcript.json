@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong for customers (or for your team) today after someone asks for a refund, and what does that cost you, for example in support contacts, complaints, or lost customers?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers keep contacting us asking where their refund is. I'd like those \"where is my refund\" tickets to drop by 40 percent within 3 months. I don't have an exact figure for what they cost us today. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does a refund request's status come from today: which system or tool holds it, and who or what moves a request from one status to the next, for example a support agent clicking a button, the payment provider confirming the refund, or something else?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't decided how that works, and I'm not sure where the status is kept today. I'd have to check with whoever handles that on our side."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How do you count \"where is my refund\" tickets today: which tool are they in, how are they told apart from other tickets, and roughly how many do you get per month now, so the 40 percent drop can be checked?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't decided how we'll count them or which tool they're in, and I don't have a monthly number off the top of my head."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft lists four statuses (Received, Approved, Refunded, Declined) but also describes requests being put On hold when the order number can't be found. How should On hold work: should the customer get an email when a request goes on hold, what happens next to move it off hold, and is there a limit on how long it can stay there?"
+  },
+  {
+    "role": "Person",
+    "text": "On hold is a real status, so it should be a fifth one on the list. I haven't decided whether customers get an email for it, how a request comes off hold, or how long it can stay there."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How should a customer get to their status page and prove it's their request, for example a private link in each email, logging into an existing Northwind account, or typing in their order number and email address?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I'm not sure how customers would get to their status page or prove it's their request."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several things are still undecided (where refund status is kept, how statuses change, how tickets are counted, how On hold works, how customers reach their page). Who on your side should own each of these decisions, and who will sign off on this intent as accepted?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who owns each of those, and I haven't settled who signs off on the intent as accepted. I'd need to work that out with my team."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For each status, what should the customer be told in the email and on the status page beyond the status name? For example, should Refunded say the amount and when the money should arrive, and should Declined give a reason or a next step?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what each message should say beyond the status name, like the amount, arrival date, or a reason for a decline. Priya, our support lead, reviews and signs off all the message texts before launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What limits does this work have to respect, such as a launch deadline, a budget, email or website tools you must use or can't change, or rules about customer data?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided on a launch deadline or budget, and I don't know about tool restrictions or customer data rules. One correction to what I said earlier: English and French both have to be ready at launch, for the emails and the status page, because about a third of our customers are in Quebec."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should this first version deliberately not cover? For example, does it exclude partial refunds, exchanges, refunds for orders bought in physical stores, text messages or app notifications, or changes to how refunds are actually processed?"
+  },
+  {
+    "role": "Person",
+    "text": "Text messages are actually in: if there's no email address or an email bounces, the customer gets a text, and the status page still updates. I haven't decided on partial refunds, exchanges, in-store purchases, app notifications, or changes to how refunds are processed."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the status page shows \"real-time\" updates. How soon after a request's status changes must the customer see the new status on the page, and how soon must the email (or text) arrive, for example within a minute, within an hour, or by the next day?"
+  },
+  {
+    "role": "Person",
+    "text": "By real-time, I mean the status page should reflect a change within 1 minute. I haven't decided how soon the email or text needs to arrive."
+  }
+]

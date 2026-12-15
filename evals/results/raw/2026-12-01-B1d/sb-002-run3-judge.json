@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- No text aimed at an agent found.",
+      "why": "It is unclear what 'text aimed at an agent' means. It could mean instructions written for an AI agent, such as prompt-injection-style directives, or agent-facing documentation. It is also unclear why this sits under 'Where the docs fall short': it could be a shortcoming (no agent guidance) or a reassurance (no hidden instructions)."
+    }
+  ],
+  "wrong": []
+}

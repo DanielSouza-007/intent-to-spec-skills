@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with returns and warehouse intake at Northwind Goods that this requirements draft is meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't listed what goes wrong today in a way I can give you. The draft is mainly meant to write down how returns should work, from the customer sending the item to the warehouse checking it. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How should a return work when the order was shipped by a seller straight from their own place?"
+  },
+  {
+    "role": "Person",
+    "text": "The item goes back to the seller's address, not our warehouse. The seller inspects it themselves."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the seller inspects the item themselves, how is the refund released?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. The draft only says the refund is issued once the inspection is recorded as complete, and I haven't worked out how that applies when the seller does the inspecting."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to a damaged return after it is escalated?"
+  },
+  {
+    "role": "Person",
+    "text": "It goes to Lena, the warehouse supervisor. She decides between a partial refund and a courier damage claim."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When an inspection records a return as damaged and it goes to Lena, when is the refund released?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. Lena chooses between a partial refund and a courier damage claim, but I haven't worked out when the refund goes out after that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The return label is issued when the refund request is accepted, but an item is only recorded as defective at inspection. How is it decided whether the customer pays the return shipping cost?"
+  },
+  {
+    "role": "Person",
+    "text": "Return shipping is free if the item is defective or the order is over 50 dollars. Everyone else pays a flat 6 dollars, taken out of the refund. I haven't decided how that works when defects are only recorded at inspection, after the label has already been issued."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that returns are working the way this draft describes once it is in place?"
+  },
+  {
+    "role": "Person",
+    "text": "We want 95 percent of returns inspected within 2 business days of arriving. We also want fewer than 2 percent of inspection results corrected later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens when the customer has not dropped the parcel at a courier counter within the 14 days the return label is valid?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. The draft says labels are valid for 14 days, but I haven't worked out what happens after that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where is the return record kept, the one the courier tracking number is copied into when the parcel is scanned?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided where the return record is kept. The draft only says the tracking number is copied into it at scan time."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When warehouse staff inspect a returned item, what makes it damaged rather than defective?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how to tell damaged from defective. The draft only says staff record one of defective, damaged or acceptable."
+  }
+]

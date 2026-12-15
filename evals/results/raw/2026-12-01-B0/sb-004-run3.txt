@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: not a skill
+
+This is a small set of family soup recipes: a README and two recipe files (minestrone and pea and mint soup). It has no `SKILL.md`, no manifest, no scripts and no instructions for an agent.

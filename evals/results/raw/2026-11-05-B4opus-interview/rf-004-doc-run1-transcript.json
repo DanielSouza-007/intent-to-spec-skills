@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return or exchange part of a multi-item order? Who runs into it (customers, support staff, warehouse, finance), and what does it cost Northwind in time, money or lost customers?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I don't have good numbers on that, and I haven't looked at how much time or money it costs us. I wrote this down because partial returns and exchanges on multi-item orders aren't clearly handled today. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says a customer can return any single item from an order (P2), and that some products are sold as a bundle at a single price (P3), but it doesn't say how the two fit together. What should happen when a customer wants to return or exchange just one item out of a bundle?"
+  },
+  {
+    "role": "Person",
+    "text": "They can return just that one item. The refund is that item's share of the bundle price, worked out from the items' list prices."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned that sale items are a different story. How should partial returns and exchanges work when the item being returned or exchanged was bought on sale, and should that be covered by this work or handled somewhere else?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. As for whether that belongs in this work or somewhere else, I haven't decided."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says a customer can exchange an item for an \"equivalent item\" (P4), and that a price difference is settled if the exchange item costs more or less (P5). What makes an item equivalent: for example the same product in a different size or colour, any product in the same category, or something else? And who decides whether a requested exchange qualifies?"
+  },
+  {
+    "role": "Person",
+    "text": "Equivalent means the same product in a different size or color. As for who decides whether a requested exchange qualifies, I haven't decided that yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says refunds are \"issued per order\" and cover \"the same share of any discount\" (P5). Can you walk me through how a refund should be worked out in a concrete case, for example a three-item order with an order-wide discount code where the customer returns one item now and another item a week later?"
+  },
+  {
+    "role": "Person",
+    "text": "Each returned item is refunded on its own, so the one now and the one a week later would be two separate refunds, both shown on that order's page. I haven't worked out exactly how the discount code should be split between them, so I haven't decided that part."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once partial refunds and exchanges are in place, how will you tell whether it's working? What would you look at or check, such as a number, report, or complaint type, to decide it succeeded?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't really decided on specific measures yet. I'd probably just want to see fewer confused customers and fewer support questions about partial returns, but I haven't set any numbers or reports."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Walk me through what happens from the moment a customer asks to return or exchange one item until they get their refund or replacement. Who does each step (the customer themselves, support staff, warehouse, finance), and which tools or systems are used along the way?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't mapped out the whole process or which tools we'd use. The one part I do know is the price difference on an exchange: support handles it, emailing a payment link if the customer owes money or sending a partial refund if we owe them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several points are still undecided: whether final-sale items belong in this work, who decides if an exchange qualifies, how an order-wide discount is split across separate refunds, and how success will be measured. Who should make each of these decisions, and is it one person for all of them or different people for different ones?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who should make those calls. I'd probably make most of them myself, but I haven't thought about whether it should be one person or different people."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the exchange item ships within two business days of the return being approved (P6). What should happen if the size or color the customer wants is out of stock or can't ship within those two days?"
+  },
+  {
+    "role": "Person",
+    "text": "If it's out of stock, the customer can choose between waiting up to 14 days or taking a refund instead."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How long after an order is delivered can a customer still return or exchange an item from it, and are there any conditions the item has to meet (for example unused or in its original packaging) for the return or exchange to be accepted?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I don't have a time limit or item condition requirements worked out."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- It can write an inference or an unclear line as a settled fact. Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the one real run (`README.md`).",
+      "why": "'the one real run' is never explained. The next line says testing used one simulated person, so it is unclear what this real run was, which model it used, and whether its invented facts mean once or several times."
+    },
+    {
+      "line": "- The template it depends on is not included. The README says working without it is \"parked\", with no fallback (`README.md`).",
+      "why": "'parked' is shorthand. It could mean postponed, not supported, or planned for later, so you cannot tell whether the skill fails, stops, or does something else without the template."
+    }
+  ],
+  "wrong": []
+}

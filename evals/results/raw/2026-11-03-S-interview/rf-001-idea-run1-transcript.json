@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund after their order arrives?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know the exact details of what goes wrong today. I have not written that down. I only know we want customers to be able to ask for refunds online. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What makes gift purchases a headache when a customer asks for a refund?"
+  },
+  {
+    "role": "Person",
+    "text": "The person who got the gift can request the refund, not just the buyer. It gets paid as store credit to them, not back to the buyer's card. I have not thought through what else makes it messy."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What decides whether a refund request is accepted or refused?"
+  },
+  {
+    "role": "Person",
+    "text": "The item has to be in reasonable condition, meaning unused with the original tags and packaging. Opened electronics count as used. The request also has to come within 30 days of delivery, and Priya, our support lead, approves or refuses each one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that customers asking for refunds online is working once it is live?"
+  },
+  {
+    "role": "Person",
+    "text": "Refund-related support emails should drop by half within 3 months of launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the delivery date come from that starts the 30 days?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know where the delivery date comes from. I have not decided that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does the customer receive when Priya approves a refund on an order that is not a gift?"
+  },
+  {
+    "role": "Person",
+    "text": "They get their money back on the card they paid with. If part of the order was paid with store credit, that part comes back as store credit instead."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to the item itself once Priya approves a refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I have not thought about whether the item gets sent back or what happens to it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens when the buyer of a gift, not the person who received it, asks for the refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what happens when the buyer asks. I only know the person who received the gift can request it, and the refund does not go to the buyer's card."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which systems hold your orders and payments, and which of them does an online refund request have to touch?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know which systems hold our orders and payments. I have not decided what a refund request has to touch. I only know Tom, our finance clerk, issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does Priya find out the condition of the item when she decides on a refund request?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how Priya finds that out. I have not thought about whether the customer sends photos or the item comes back first."
+  }
+]

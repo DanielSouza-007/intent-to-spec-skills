@@ -1,0 +1,1 @@
+{"result": "not_a_system", "summary": "Not a system. The input is a collection of soup recipes with no software, script, agent, service or automation to run.", "checked": ["README.md", "soups/minestrone.md", "soups/pea.md"], "not_checked": ["Whether the owner understands any of this.", "Whether the docs are true.", "Whether the system is secure."]}

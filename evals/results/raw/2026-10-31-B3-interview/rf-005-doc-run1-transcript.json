@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P3 says an email is sent on every status change, but P6 adds an On hold status that P2 does not list. Should On hold also trigger an email, and is it a fifth status?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, On hold is a real fifth status. The list in P2 is incomplete. I have not decided yet whether it should trigger an email. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does \"real-time updates\" in P4 mean in practice: must the page change on screen without a reload, or is it enough that the page shows the current status each time a customer opens it?"
+  },
+  {
+    "role": "Person",
+    "text": "Real-time means the status page reflects a change within 1 minute. I have not decided whether the page must update on screen without a reload."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who is asking for this and who decides it is done, and is there a ticket number for it?"
+  },
+  {
+    "role": "Person",
+    "text": "I am the owner and I am asking for it, so I decide when it is done. I do not have a ticket number for it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 says the status page must be easy to understand. What would you check to decide it is? For example, a named person reads it and correctly states their refund status, or the page uses a fixed set of plain labels."
+  },
+  {
+    "role": "Person",
+    "text": "I would test it with customers. If 9 out of 10 test customers can tell their refund status within 10 seconds of looking at the page, it is easy to understand."
+  }
+]

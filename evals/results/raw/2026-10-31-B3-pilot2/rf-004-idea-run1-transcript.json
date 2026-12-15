@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem happens today when a customer wants to return part of an order or swap an item - for example, do they have to contact support, cancel the whole order, or have no option at all?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know the details of how it works today. I only wrote down what I want customers to be able to do. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. What should happen with sale items: are they excluded from returns and swaps, handled under different rules, or something else?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. They are excluded from both."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who are the customers and which store or system do they use to place orders (for example a web shop, a mobile app, or a phone line), and where should they start a return or swap?"
+  },
+  {
+    "role": "Person",
+    "text": "Northwind Goods is an online store, so customers order through our website. As for where they start a return or swap, I have not decided that yet. The refund shows on the order's page."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should a customer get when they return part of an order - money back to the original payment method, store credit, or something else - and for a swap, what rules apply if the new item costs more or less than the old one?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided whether the money goes back to the original payment method or becomes store credit. For a swap, support settles the price difference. If the customer owes money, we email a payment link. If we owe them, we send a partial refund. Either way, they should never pay more in total than if they had returned the item and placed a new order."
+  }
+]

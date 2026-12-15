@@ -1,0 +1,58 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends a request with a fraud score of 70 or higher to the fraud analyst, and P10 sends a request with a fraud score above 80 to the fraud analyst, so what score sends a request to the fraud analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "The threshold is 70 or higher. The 80 in P10 is a typo. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned people who order a lot and send most of it back, so what should happen to their refund requests?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers who return more than 50 percent of their orders over 90 days go to the fraud analyst, even if their score is low."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P7 you say a request from a \"new customer\" goes to the fraud analyst, so what makes a customer new?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is one whose first order was less than 60 days ago."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that the new rules have cut refund fraud losses without slowing down refunds for honest customers?"
+  },
+  {
+    "role": "Person",
+    "text": "The target is to cut refund fraud losses by 30 percent in 6 months, while 90 percent of honest refunds are still approved within 2 business days. I have not decided yet how we will measure it or where the numbers will come from."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P4, a refund above $1,000 \"needs a second approval before it is paid\", so who gives that second approval?"
+  },
+  {
+    "role": "Person",
+    "text": "The finance director, Maria, gives the second approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P6 you say the fraud analyst reviews flagged requests \"promptly\", so how long can a flagged request wait for the fraud analyst's decision?"
+  },
+  {
+    "role": "Person",
+    "text": "One business day. The fraud analyst has to review a flagged request within 1 business day."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For customers who \"return more than 50 percent of their orders over 90 days,\" how is that percentage worked out?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how to calculate it. I only know the rule is more than 50 percent of their orders over 90 days."
+  }
+]

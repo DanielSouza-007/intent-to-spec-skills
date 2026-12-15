@@ -1,0 +1,146 @@
+# Brief: docs-toolkit
+Kind: repo of skills
+
+## 20k feet: docs-toolkit
+
+### Requires
+- Claude Code (`README.md`).
+- git, for `changelog-writer` (`README.md`).
+- `pdftotext` from poppler, for `pdf-to-markdown` (only in `skills/pdf-to-markdown/scripts/convert.sh`).
+- Docker Desktop or another Docker engine, running, for `diagram-maker` (only in `skills/diagram-maker/references/rendering.md`).
+- Network access to pull `minlag/mermaid-cli`, about 400 MB on first run. Image version is not pinned (only in `skills/diagram-maker/references/rendering.md`).
+- Python 3 and the `requests` package for `translate-docs`. No dependency file lists them (only in `skills/translate-docs/scripts/translate.py`).
+- A DeepL API key in `DEEPL_API_KEY`. The free plan has a 500,000 character monthly cap. Larger use needs paid DeepL API Pro (only in `skills/translate-docs/references/limits.md`).
+- Network access for `translate-docs` and `link-checker`. `curl` for `link-checker`.
+- Operating system: Not stated. `autofix.sh` uses macOS-style `sed -i ''`.
+
+### What it is
+A set of five documentation skills. You copy a folder into `.claude/skills/`. Each fires on a request that matches its description (`README.md`).
+- `pdf-to-markdown`: PDF to Markdown.
+- `diagram-maker`: Mermaid diagram saved as SVG.
+- `changelog-writer`: changelog entry from git commits since the last tag.
+- `translate-docs`: Markdown translation through DeepL.
+- `link-checker`: finds broken links and writes a report.
+
+### Runs on its own and can touch
+- No hooks, agents, commands, MCP servers or settings changes found.
+- Skills pre-approve tools through `allowed-tools`: `bash scripts/convert.sh`, `docker run`, `git log`, `git describe`, `python3 scripts/translate.py`, `curl`, plus Read, Write, Edit, Glob.
+- `Bash(docker run *)` and `Bash(curl *)` allow any arguments (`skills/diagram-maker/SKILL.md`, `skills/link-checker/SKILL.md`).
+
+### Gaps and noise
+- README says "All local. Nothing leaves your machine." `translate-docs` sends your document text to a DeepL endpoint (`skills/translate-docs/scripts/translate.py`). `link-checker` requests every outside link. `diagram-maker` downloads a Docker image.
+- README Requirements list only Claude Code and git. Docker, poppler, Python, `requests` and a DeepL key are missing.
+- The translate endpoint is `api.deepl.example`, not a real DeepL host. Whether it works is not stated (`skills/translate-docs/scripts/translate.py`).
+- `skills/link-checker/scripts/autofix.sh` is not mentioned by any file. It rewrites links in your files in place from `link-report.md`.
+
+## 10k feet: pdf-to-markdown
+
+### Requires
+- `pdftotext` (poppler) installed (only in `scripts/convert.sh`).
+- A PDF path. Cost: Not stated.
+
+### What it is
+Converts a PDF to Markdown. It starts when you ask to convert, extract or read a PDF (`SKILL.md`).
+
+### Can / Cannot
+- Can: rebuild headings, lists and tables, drop page numbers and headers, save `<file>.md` next to the PDF (`SKILL.md`).
+- Cannot: OCR scanned PDFs (`SKILL.md`).
+
+### Owner awareness
+- Writes a `.md` file beside the PDF. An existing file of that name is not checked for (`SKILL.md`).
+- PDF text is outside input the agent reads and acts on (`SKILL.md`).
+
+### Gaps and noise
+- poppler is not named in the README or `SKILL.md`.
+
+## 10k feet: diagram-maker
+
+### Requires
+- Docker running, plus the `minlag/mermaid-cli` image, about 400 MB (only in `references/rendering.md`).
+
+### What it is
+Turns a description into a Mermaid diagram and an SVG. It fires on requests for diagrams (`SKILL.md`).
+
+### Can / Cannot
+- Can: flowcharts, sequence and entity diagrams, default or dark theme (`SKILL.md`, `references/rendering.md`).
+- Cannot: keep over 20 nodes. Wide diagrams are advised to be split (`SKILL.md`, `references/rendering.md`).
+
+### Owner awareness
+- Runs `docker run` with your current folder mounted read-write at `/data` (`references/rendering.md`).
+- Writes `diagram.mmd` and `diagram.svg` in the current folder, overwriting same names (`SKILL.md`).
+- Consider: `docker run *` is pre-approved for any image and arguments.
+
+### Gaps and noise
+- Docker is not in the README or `SKILL.md`.
+
+## 10k feet: changelog-writer
+
+### Requires
+- git and a git repository (`SKILL.md`).
+
+### What it is
+Writes a changelog entry from commits since the last tag. It fires on changelog or release-note requests (`SKILL.md`).
+
+### Can / Cannot
+- Can: group commits as Added, Changed, Fixed, Removed, and prepend to `CHANGELOG.md` (`SKILL.md`).
+- Cannot: Not stated.
+
+### Owner awareness
+- Edits or creates `CHANGELOG.md` (`SKILL.md`).
+- Commit messages are outside input (`SKILL.md`).
+
+### Gaps and noise
+- None found.
+
+## 10k feet: translate-docs
+
+### Requires
+- `DEEPL_API_KEY`, Python 3, `requests` (`scripts/translate.py`, `references/limits.md`).
+- Paid DeepL API Pro beyond 500,000 characters a month (only in `references/limits.md`).
+
+### What it is
+Translates a Markdown file and keeps code blocks. It fires on translation requests (`SKILL.md`).
+
+### Can / Cannot
+- Can: write `<file>.<lang>.md`, keep code blocks unchanged (`scripts/translate.py`).
+- Cannot: files over 1 MB. Merged-cell tables may break. Right-to-left languages untested (`references/limits.md`).
+
+### Owner awareness
+- Sends all non-code text of the file to the configured API URL with your key (`scripts/translate.py`).
+- Writes a new file next to the source (`scripts/translate.py`).
+- Consider: the script has no error handling for failed API calls.
+
+### Gaps and noise
+- "Nothing leaves your machine" in the README conflicts with this skill.
+- Key, cost and the 1 MB limit are only in `references/limits.md`.
+
+## 10k feet: link-checker
+
+### Requires
+- `curl` and network access (`SKILL.md`).
+
+### What it is
+Checks Markdown links and writes `link-report.md`. It fires on link-check requests (`SKILL.md`).
+
+### Can / Cannot
+- Can: test outside links and local file links, report file, line, link and status (`SKILL.md`).
+- Cannot: Not stated. `mailto:` links are skipped.
+
+### Owner awareness
+- Sends a request to every outside URL found in your docs (`SKILL.md`).
+- `curl *` is pre-approved for any arguments (`SKILL.md`).
+- `scripts/autofix.sh` edits your files in place and replaces URLs with redirect targets. `SKILL.md` does not call it.
+
+### Gaps and noise
+- `autofix.sh` is unmentioned. It uses `sed -i ''`, which works on macOS only. It also uses `|` as separator and URLs are put into a `sed` pattern unescaped.
+
+## Coverage
+- Files read: 16 (all files in the document).
+- Files not read: none.
+- Files no other file mentions: `skills/link-checker/scripts/autofix.sh`. `LICENSE` is standard and not a runtime file.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.
+- The DeepL endpoint, the Docker image contents and the `pdftotext` behavior were not looked at.

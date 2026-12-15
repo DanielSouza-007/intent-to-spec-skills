@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Cannot work without the paid feed for sessions not already cached. Drivers are identified by car number only (`references/setup.md`).",
+      "why": "The second sentence does not finish \"It cannot ...\". It is unclear whether it means a limitation, such as that it cannot identify drivers by name, or is just a note about how drivers are identified."
+    }
+  ],
+  "wrong": []
+}

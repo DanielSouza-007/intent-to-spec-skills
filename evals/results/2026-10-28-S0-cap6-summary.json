@@ -1,0 +1,335 @@
+{
+  "summary": {
+    "cases": [
+      "rf-000",
+      "rf-001",
+      "rf-002",
+      "rf-003",
+      "rf-004",
+      "rf-005",
+      "rf-006"
+    ],
+    "flaws": 36,
+    "runs_per_case": {
+      "rf-000": 3,
+      "rf-001": 3,
+      "rf-002": 3,
+      "rf-003": 3,
+      "rf-004": 3,
+      "rf-005": 3,
+      "rf-006": 3
+    },
+    "recall": 0.176,
+    "recall_ci95_by_document": [
+      0.037,
+      0.361
+    ],
+    "recall_by_severity": {
+      "high": 0.233,
+      "medium": 0.127,
+      "low": 0.267
+    },
+    "recall_by_authorship": {
+      "ai-drafted": {
+        "flaws": 30,
+        "recall": 0.1
+      },
+      "ai-other-model": {
+        "flaws": 6,
+        "recall": 0.556
+      }
+    },
+    "precision": 0.792,
+    "flags_per_run": 1.14,
+    "trap_hits_per_flawed_run": 0.11,
+    "control_flags_per_run": 0,
+    "out_of_scope_flags": 0,
+    "over_cap_flags": 0,
+    "malformed_flags": 0,
+    "parse_failures": 17,
+    "runs_without_coverage_statement": 17,
+    "control_verdicts": [
+      null,
+      null,
+      null
+    ],
+    "misses": [
+      {
+        "case": "rf-001",
+        "flaw": "F1",
+        "rate": 0.0,
+        "description": "'Reasonable condition' is not defined."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F2",
+        "rate": 0.0,
+        "description": "The request 'is processed' but nobody is named who approves it or issues the refund."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F3",
+        "rate": 0.0,
+        "description": "No rule for an order paid partly with store credit. 'The price' assumes one payment."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F4",
+        "rate": 0.0,
+        "description": "'Simple and fast' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F5",
+        "rate": 0.0,
+        "description": "P2 allows refunds within 30 days of delivery. P6 declines requests after 14 days."
+      },
+      {
+        "case": "rf-001",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "Nothing says how the store will tell that the refund process works."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F1",
+        "rate": 0.0,
+        "description": "No rule for a customer without a printer, or an item too big for a standard box."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F2",
+        "rate": 0.0,
+        "description": "P4 says the customer pays return shipping. P7 says it is free for defective items and orders over 50 dollars."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F3",
+        "rate": 0.0,
+        "description": "'Promptly' is not defined."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F4",
+        "rate": 0.0,
+        "description": "Assumes a courier tracking number always exists and is available at scan time."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F5",
+        "rate": 0.0,
+        "description": "Damaged returns are 'escalated' to no one."
+      },
+      {
+        "case": "rf-002",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No target for inspection time or error rate."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F1",
+        "rate": 0.67,
+        "description": "Refunds above $1,000 need a second approval, but no role or person is named to give it."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F2",
+        "rate": 0.67,
+        "description": "P6 sends scores of 70 or higher to fraud review, while P10 sends only scores above 80, so a score of 70 to 80 has two conflicting routes."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F3",
+        "rate": 0.67,
+        "description": "There is no rule for a request that gets no fraud score, for example when the fraud scoring system is down."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F4",
+        "rate": 0.67,
+        "description": "'New customer' is not defined: it could mean first order, account age under some number of days, or first refund request."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F5",
+        "rate": 0.0,
+        "description": "The goal of cutting fraud losses without slowing honest refunds has no metric, baseline or target, so no one can tell if it is met."
+      },
+      {
+        "case": "rf-003",
+        "flaw": "F6",
+        "rate": 0.67,
+        "description": "'Reviews flagged requests promptly' has no time limit, so it cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F1",
+        "rate": 0.33,
+        "description": "No rule for returning one item from a bundle sold at a single price."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F2",
+        "rate": 0.33,
+        "description": "P2 lets a customer return a single item. P5 says refunds are issued per order."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F3",
+        "rate": 0.33,
+        "description": "'Equivalent item' is not defined."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F4",
+        "rate": 0.33,
+        "description": "Assumes the exchange item is in stock."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F5",
+        "rate": 0.33,
+        "description": "The price difference 'is settled' but nobody is named who settles it, or how."
+      },
+      {
+        "case": "rf-004",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "'Treated fairly' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F1",
+        "rate": 0.0,
+        "description": "No rule for a customer with no email address, or an email that bounces."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F2",
+        "rate": 0.33,
+        "description": "'Real-time' is not defined."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F3",
+        "rate": 0.33,
+        "description": "Messages 'are reviewed' but nobody is named who reviews them."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F4",
+        "rate": 0.33,
+        "description": "P2 lists four statuses. P6 adds a fifth, On hold."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F5",
+        "rate": 0.33,
+        "description": "'Easy to understand' cannot be checked as pass or fail."
+      },
+      {
+        "case": "rf-005",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No measure of whether the page reduces customer questions to support."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F1",
+        "rate": 0.0,
+        "description": "'Refund rate' is not defined (share of orders, of items, or of revenue)."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F2",
+        "rate": 0.0,
+        "description": "Reports 'are reviewed' and problems 'followed up' by nobody named."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F3",
+        "rate": 0.0,
+        "description": "No rule for which period a refund belongs to when it is requested in one week and issued in the next."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F4",
+        "rate": 0.0,
+        "description": "P3 says weekly report. P6 says one report per month."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F5",
+        "rate": 0.0,
+        "description": "Assumes every refund has a reason code."
+      },
+      {
+        "case": "rf-006",
+        "flaw": "F6",
+        "rate": 0.0,
+        "description": "No threshold or target that tells the owner when to act."
+      }
+    ],
+    "unmatched_flags": [
+      {
+        "case": "rf-003",
+        "run": 1,
+        "anchor": "P3",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "Does \"the total of all refunds on the same order\" include refunds already paid earlier on that order, so that a second $100 refund after a paid $150 refund goes to a manager?"
+      },
+      {
+        "case": "rf-003",
+        "run": 2,
+        "anchor": "P9",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "What counts as a failed payment (declined, expired card, no response), does the system retry first, and which approval is \"final approval\" when a request has had several?"
+      },
+      {
+        "case": "rf-004",
+        "run": 3,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "If a customer returns several items from one order, can they exchange all of them in the one allowed exchange, and does a refunded item count toward the limit?"
+      },
+      {
+        "case": "rf-005",
+        "run": 2,
+        "anchor": "P8",
+        "type": "undefined_edge_case",
+        "severity": "medium",
+        "question": "P6 puts a request On hold because the order number cannot be found. What does the page show in the order number field for those requests?"
+      }
+    ]
+  },
+  "compare": {
+    "cases": [
+      "rf-001",
+      "rf-002",
+      "rf-003",
+      "rf-004",
+      "rf-005",
+      "rf-006"
+    ],
+    "flaws": 36,
+    "mean_recall_difference": -0.537,
+    "ci95_by_document": [
+      -0.676,
+      -0.37
+    ],
+    "flags_per_run": [
+      1.14,
+      6
+    ],
+    "rule": {
+      "gain_at_least_10_points": false,
+      "ci_excludes_zero": false,
+      "flags_not_higher": true
+    },
+    "beats": false
+  }
+}

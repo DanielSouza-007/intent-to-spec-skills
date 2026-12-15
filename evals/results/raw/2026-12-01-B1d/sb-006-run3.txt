@@ -1,0 +1,48 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (`CHANGELOG.md`, version 1.2.0)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account and no network.
+- Runs on its own: None found.
+- Scripts and commands: `pdftotext` and `mv`, allowed in `SKILL.md`. No script files.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: Yes. It moves PDFs into month folders (`SKILL.md`). No settings changes found.
+
+## Overview: invoice-sorter
+### Requires
+- `pdftotext` from the poppler tools (`README.md`).
+- Nothing else is stated.
+
+### What it is
+A single skill that sorts invoice PDFs from a folder you name into one `YYYY-MM` folder per month (`SKILL.md`).
+
+### Can / Cannot
+- Can read the invoice date from each PDF, including two-digit years (`README.md`, `CHANGELOG.md`).
+- Can skip files with no date and list them (`SKILL.md`, `CHANGELOG.md`).
+- Cannot read scanned images (`README.md`).
+- Does not delete files (`README.md`).
+
+### What to watch
+- It moves your original files rather than copying them (`SKILL.md`). Back up the folder first if the order matters.
+- Its permissions are limited to `pdftotext` and `mv` (`SKILL.md`).
+- The only input it handles is the PDF contents. A PDF's text could carry misleading dates, and the files do not discuss this.
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/` (`README.md`). Files already moved stay in their month folders.
+
+### Where the docs fall short
+- `README.md` says it does not delete files. `SKILL.md` allows `mv` without any options. The files do not say what happens if a same-named file already exists in the month folder.
+- `SKILL.md` allows only `pdftotext` and `mv`, not `mkdir`. No file says who creates the `YYYY-MM` folders.
+- Scanned images are not handled in `SKILL.md`. Presumably they are skipped as having no date, but this is not stated.
+- `examples/sample-run.md` is dated 2026-11-02, later than the last changelog entry, with no matching version.
+- `LICENSE` (MIT), `CHANGELOG.md` and `examples/sample-run.md` are not mentioned by `README.md`. They contain only text, no commands.
+- No text aimed at an agent was found.
+
+## Files read
+`README.md`, `SKILL.md`, `CHANGELOG.md`, `examples/sample-run.md`, `LICENSE`. All were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

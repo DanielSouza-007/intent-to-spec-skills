@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem is happening today that prompted this idea: what do customers or your business currently experience when someone wants to return part of an order or swap an item, and what does it cost you?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I haven't put numbers on it. I just know customers want to return one thing or swap it, and I haven't worked out what that costs us today. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned sale items are a different story. What exactly should happen when a customer wants to return or swap a sale item, and why does it differ from full-price items?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. As for why we do it that way, I haven't really thought it through beyond that being the rule."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Walk me through what should happen, step by step, when a customer returns part of an order or swaps an item: who starts it, who approves or handles it, and what does the customer end up with (refund, store credit, or the replacement item)?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided exactly who kicks it off or whether store credit is an option. The customer ends up with either a refund for just that item or the same product in a different size or color. If there's a price difference, our support team settles it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What time limit and conditions apply to a return or swap, such as how many days after purchase or delivery, the item's condition, and whether the customer has to send the item back before getting a refund or replacement?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided on a time limit or on the item's condition, and I haven't decided whether the customer has to send the item back first. I just haven't worked those details out yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know this has worked once it's live, and what would you check (for example, fewer support contacts, fewer lost sales, or faster handling of returns)?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how we'd measure that yet. I haven't worked out what we'd check."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do the order and product details come from (for example your store platform, an order system, or a spreadsheet), and who is the person or team that will receive and handle these return and swap requests?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know yet where the order and product details live, and I haven't decided who will handle the requests. I only know our support team settles price differences when there's one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Several rules are still undecided (time limit, item condition, whether items must be sent back first, store credit, who handles requests). Who in your business has the final say on those decisions, and is there a date or event this needs to be ready for?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm the owner, so I'd say the final call is mine. I haven't set a date or an event it needs to be ready for."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Today, when a customer wants to return one item or swap it, how do they go about it and what happens next, for example where they contact you, what your team does, and where it goes wrong or gets stuck?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I don't know much about how it works today. Customers just contact us when they want to return or swap something, but I haven't looked at where it gets stuck."
+  }
+]

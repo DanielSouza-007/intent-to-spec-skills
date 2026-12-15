@@ -1,0 +1,20 @@
+**Verdict: `not_ready`.** The high-severity gaps are in P2/P6, P3 and P4: the request window contradicts itself, and the approval, defect and return rules are undefined.
+
+1. **P2, P6** (high): Is the request window 30 days or 14 days after delivery, and if both apply, what happens to a request made on days 15–30?
+2. **P3** (high): Who or what approves or declines a request, and on what criteria?
+3. **P4** (high): Who decides whether an item is defective, and what evidence do they use?
+4. **P3, P4** (high): Must the item be received and inspected before the refund is paid, and if so, how does the customer return it?
+5. **P4** (medium): What makes an item's condition "reasonable", and what happens to the request and the item if it fails that test?
+6. **P4** (medium): Can a customer request a refund for only some items in an order, and how are the original and return shipping costs handled?
+
+**Checked**
+- Whether this is a requirements document (it is).
+- P1–P8 for contradictions, missing actors, undefined edge cases, ambiguous terms, untestable criteria, missing success measures and unsupported assumptions.
+- The list is limited to the six gaps ranked most important, so it is not every possible question.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance, including the refund window and restocking fee.
+- Fit with your existing order, payment and email systems, which the document does not describe.

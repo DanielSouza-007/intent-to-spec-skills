@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns one item from a bundle (P3), what should happen: is the bundle returned whole, or can a single item be returned, and if a single item, how is its refund amount worked out from the single bundle price?"
+  },
+  {
+    "role": "Person",
+    "text": "A single item can be returned. The bundle does not have to go back whole. The refund is that item's share of the bundle price, based on the list prices of the items in the bundle. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a bundle or an item was bought on sale, what should the refund for a returned item be based on: the price the customer paid, the list price, or something else?"
+  },
+  {
+    "role": "Person",
+    "text": "If it was bought on final sale, it can't be refunded or exchanged at all. For other discounted prices, I haven't decided what the refund is based on. The only rule I have is that a bundle price is split by the items' list prices."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says a refund covers the returned items and the same share of any discount, which would mean the customer gets back what they actually paid for that item. You said the refund basis for discounted prices is not decided. Does P5 stand for order-level discounts (such as a promo code on the whole order), with the undecided part being only item-level sale prices, or is P5 also undecided?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I wrote P5 without thinking through discounts, so I can't say it holds for promo codes either. I don't have a rule for any discount yet, apart from final sale items, which can't be refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return or exchange only part of a multi-item order, and who is affected (customers, support staff, finance)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have that written down, so I can't tell you what goes wrong today or who is hit by it. I wrote this draft to set the rules, not to describe the current problems."
+  }
+]

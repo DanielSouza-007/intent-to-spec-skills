@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today, and for whom, when a customer wants to return part of an order or swap an item for another one?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't give you a good answer on that. I haven't written down what goes wrong today, so I don't want to guess. I only know that customers want to return part of an order or swap an item, and I want that to work properly. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story; what is different about returning part of an order or swapping an item when sale items are involved?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. So those are left out of both returns and swaps."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Apart from items bought on final sale, what rules decide whether a customer can return part of an order or swap an item for another one?"
+  },
+  {
+    "role": "Person",
+    "text": "A customer can return just one item from a bundle. A swap has to be for an equivalent item, which means the same product in a different size or color. I haven't decided anything else, like time limits or item condition."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns just one item from a bundle, how is the amount they get back decided?"
+  },
+  {
+    "role": "Person",
+    "text": "They get that item's share of the bundle price, based on the list prices of the items in the bundle."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who does each step when a customer returns part of an order or swaps an item, from the customer asking to the money or the new item going back to them?"
+  },
+  {
+    "role": "Person",
+    "text": "Support handles the money side of a swap. If the customer owes money, support emails a payment link. If I owe the customer, support sends a partial refund. I haven't decided who does the other steps, like who receives the request or who ships the new item."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said you want returning part of an order or swapping an item to work properly; how will you tell that it works properly, and who will check it?"
+  },
+  {
+    "role": "Person",
+    "text": "I'd say it works if the customer never pays more in total than they would with a return plus a new order. I haven't decided who checks that or how."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In a swap, when the customer owes money or you owe the customer, how is that amount decided?"
+  },
+  {
+    "role": "Person",
+    "text": "The amount is the price difference between the item they bought and the one they swap to. I haven't decided any more detail than that, like which prices count."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which tools, files or services are involved when a customer returns part of an order or swaps an item, from the order and its list prices to the payment link and the partial refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I only know support sends the payment link and the partial refund. I don't know which tools or services are involved beyond that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You first said sale items are a different story, and then said items bought on final sale are left out of returns and swaps; which items count as bought on final sale?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how to define that. I only know that an item bought on final sale can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer wants to swap an item and the equivalent item, the same product in a different size or color, is not available, what should happen?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer chooses between waiting up to 14 days for the item to come back in stock or taking a refund."
+  }
+]

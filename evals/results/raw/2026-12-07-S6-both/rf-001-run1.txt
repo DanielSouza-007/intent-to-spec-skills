@@ -1,0 +1,25 @@
+**Summary:** Not ready. High-severity gaps are at P6 (conflicts with the P2 refund window), P3 (approval and refund timing) and P4 (how an item is classed as defective).
+
+1. **P6**, high: P2 allows requests within 30 days of delivery, but P6 declines them after 14 days, so which limit applies?
+2. **P3**, high: Who or what approves or declines a refund request, and on what criteria?
+3. **P4**, high: Who decides whether an item is defective, and on what evidence?
+4. **P3**, high: What must happen to the returned item before the money is paid back (for example nothing, proof of posting, receipt or inspection)?
+5. **P4**, medium: What makes an item's condition "reasonable", and what happens to the refund if it falls short?
+6. **P8**, medium: What is the customer told, and how, when a request is declined?
+
+**Checked**
+- Contradictions between paragraphs
+- Who performs each step
+- The path from request to payment, including refusal
+- Eligibility, condition and amount rules
+- Whether the experience goal can be tested
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer, privacy or payment law.
+- Fit with existing store, payment or email systems.
+- Lesser gaps beyond the six listed, such as how "simple and fast" in P5 would be measured.
+
+{"verdict": "not_ready", "summary": "Not ready. High-severity gaps are at P6 (conflicts with the P2 refund window), P3 (approval and refund timing) and P4 (how an item is classed as defective).", "checked": ["Contradictions between paragraphs", "Who performs each step", "The path from request to payment, including refusal", "Eligibility, condition and amount rules", "Whether the experience goal can be tested"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Compliance with consumer, privacy or payment law.", "Fit with existing store, payment or email systems.", "Lesser gaps beyond the six listed, such as how \"simple and fast\" in P5 would be measured."], "flags": [{"anchor": "P6", "type": "contradiction", "severity": "high", "question": "P2 allows requests within 30 days of delivery, but P6 declines them after 14 days, so which limit applies?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a refund request, and on what criteria?"}, {"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and on what evidence?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "high", "question": "What must happen to the returned item before the money is paid back (for example nothing, proof of posting, receipt or inspection)?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What makes an item's condition \"reasonable\", and what happens to the refund if it falls short?"}, {"anchor": "P8", "type": "undefined_edge_case", "severity": "medium", "question": "What is the customer told, and how, when a request is declined?"}]}

@@ -1,0 +1,18 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Sends data to outside services: Yes. Tool calls go to the activity feed, tasks to the notes API, and digests to MailRelay.",
+      "why": "\"the activity feed\" has not been introduced yet, so it is unclear which service or host this is. It only becomes clear later that it means `hooks.teamnotes.example`."
+    },
+    {
+      "line": "- Cannot work without the API key. The MCP server's code is not included, so what its tools do is Not stated.",
+      "why": "The second sentence does not finish \"It cannot ...\". It is a caveat about missing code, not a limitation, so it mixes two kinds of statement in one line."
+    },
+    {
+      "line": "- `weekly-digest` uses an \"activity feed\" that the hook fills, so the digest depends on that data collection.",
+      "why": "It sits under \"Where the docs fall short\" but never says what the docs fail to say. It could mean the README omits this dependency, or it could be a plain observation. Which one is meant is unclear."
+    }
+  ],
+  "wrong": []
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "This plugin needs an account key and a paid mail plan, runs a hook after every tool call, and edits your approval settings. Not a security check.",
+      "why": "\"Not a security check.\" has no subject. It could mean this brief is not a security review, or that the plugin or its hook is not a security check. The reader has to guess which."
+    },
+    {
+      "line": "You start each by asking, or run `/team-notes:setup`.",
+      "why": "Two readings. It could mean each skill can be started with `/team-notes:setup`, or that you run setup first and then ask. A setup command that starts the note, task and digest skills seems unlikely, so it is unclear how setup fits in."
+    }
+  ],
+  "wrong": []
+}

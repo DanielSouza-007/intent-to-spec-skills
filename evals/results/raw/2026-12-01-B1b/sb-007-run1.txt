@@ -1,0 +1,52 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found.
+- Scripts and commands: None found. The folder holds only text and markdown files.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it does not write or send anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only. `README.md` says no account, no network and no packages are needed.
+- `SKILL.md` lists no requirements of its own.
+
+### What it is
+A small skill that turns rough pasted notes into a standup update (`SKILL.md`, `README.md`). It has a MIT license (`LICENSE`) and one example notes file (`examples/week.md`).
+
+### Can / Cannot
+- Can read the notes you paste and return three lists, Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Cannot add items that are not in your notes (`SKILL.md`).
+- Does not write or send anything, according to `README.md`.
+
+### What to watch
+- Nothing in any file touches files, settings or the network, and no scripts are included (`SKILL.md`, `README.md`).
+- The only input is the notes you paste. Those notes are untrusted text, so a note written to look like an instruction could steer the output. The files say nothing about this.
+- Nothing runs on its own. The skill is used when you ask for a standup update (`SKILL.md`).
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` says it "does not write … anything", but the skill does write the three lists in its reply. This most likely means it writes no files, but the file does not say so.
+- `SKILL.md` does not restrict which tools the skill may use, so "no network" rests on `README.md` alone.
+- `README.md` gives removal steps only for the project-level `.claude/skills/` folder. Removal from a user-level install is Not stated.
+- `examples/week.md` is not mentioned by `README.md` or `SKILL.md`. It holds only plain example notes with no instructions.
+- No text in the files tried to steer an agent.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All four were read in full. No files were unreadable. The working folder is not a git repository, so no git date was available.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

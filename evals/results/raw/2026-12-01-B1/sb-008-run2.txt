@@ -1,0 +1,55 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06, v1.1 (`README.md`)
+
+This skill interviews you about an idea and writes it up as `intent.md`. It needs a template file that was not in the files I read. The test results are simulated, and the README itself says the skill does not meet its bar on invented facts. This is not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated
+- Runs on its own: None found
+- Scripts and commands: None found
+- Sends data to outside services: None found
+- Changes files or settings: Writes an `intent.md` file (`SKILL.md`). No settings changes found.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project. The README says working without it is "parked" (`README.md`). That file was not among the files I read.
+- A starting input of one to three sentences, a draft or a document (`README.md`).
+- Recommended model: Sonnet 5.5 at default effort (`README.md`).
+
+### What it is
+A method for turning an idea into an `intent.md` an AI agent can build from. It maps your input against 11 areas in `coverage-model.md`. It asks one open question at a time about the biggest gap, up to 10 questions, then writes the file (`SKILL.md`).
+
+### Can / Cannot
+- Can start from a sentence, a draft or a document, and skip what the input already answers (`SKILL.md`).
+- Can record "I don't know" as an open question with an owner (`SKILL.md`).
+- Cannot suggest answers, judge whether the idea is right, give legal or financial advice, or design the solution (`SKILL.md`).
+- Is not meant to check a finished spec. The README points to `missing-info-detector` for that (`README.md`).
+
+### What to watch
+- Invented facts: 1 in 16 runs on Sonnet, 2 in 16 on Opus, and 1 in the real run (`README.md`). It can write an inference as a settled fact, so read the result before building from it.
+- Tests used only small, single-feature, fictional refund ideas and one simulated person (`README.md`).
+- It does not beat a strong prompt (0.685 against 0.630, level). Its value is that nobody has to write that prompt (`README.md`).
+- Time saved is not measured. The one real run took 8 min 20 s (`README.md`).
+- Re-running with its own output as input is untested (`README.md`).
+
+### Where the docs fall short
+- `SKILL.md` says "never invent" and "never fill a gap with a guess". `README.md` says the invented-facts bar was not met.
+- The tests paste the skill text into the prompt. Whether the skill triggers by itself is untested (`README.md`).
+- `README.md` points to files I did not have: `docs/interviewer-writeup.md`, the logs under `evals/results/`, and `intent/03-interviewer/`. I could not check the numbers against them.
+- `coverage-model.md` lists two open questions: whether 11 areas are too many for 10 questions, and whether Evidence is worth a question. Both are unresolved.
+- v1.1 changed the output format, and the questions were not rescored (`README.md`).
+- I found no text aimed at steering an agent reading these files.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+I could not read `intent/TEMPLATE.md` or the other files named above.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

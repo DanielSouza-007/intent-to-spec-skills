@@ -1,0 +1,58 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: one high gap. P3 does not say how the form confirms the requester is the customer who placed the order. The remaining gaps are medium or low, and they cover the success measure, what happens after a decision, duplicate requests, item validation and the 30-day rule.",
+  "checked": [
+    "Step 0: the text is a requirements draft for a form.",
+    "Whether each field, check and handoff step names an actor and a result.",
+    "Whether the validation and submission rules cover the cases an agent would meet.",
+    "Whether the success goal in P1 and the report in P8 can be tested.",
+    "Whether any paragraphs contradict each other."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Whether the 90 percent target or the one-business-day pickup time is realistic.",
+    "How the order, delivery and refund systems behind the form actually work."
+  ],
+  "flags": [
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Must the email address or any other detail match the customer on the order, or may anyone who knows an order number submit a refund request for it?"
+    },
+    {
+      "anchor": "P8",
+      "type": "missing_success_measure",
+      "severity": "medium",
+      "question": "What does 'arrived complete on the first try' mean, given that all four fields are required and the form blocks incomplete or failing submissions, and where is a first try versus a retry recorded?"
+    },
+    {
+      "anchor": "P6",
+      "type": "missing_actor",
+      "severity": "medium",
+      "question": "After an agent sets a record to Approved or Declined, who tells the customer, how, and who issues the refund payment? Should anything happen if a record is not picked up within one business day?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Should the form block or flag a second request for the same item on the same order? If an order line has a quantity above one, can the customer refund some of the units?"
+    },
+    {
+      "anchor": "P2",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "Must the selected item be checked as belonging to the given order, and how does the customer choose the item (free text, or a list drawn from the order)?"
+    },
+    {
+      "anchor": "P3",
+      "type": "ambiguous_term",
+      "severity": "low",
+      "question": "Are the 30 days counted in calendar days from the delivery date, in which time zone, and which date applies if the items in an order were delivered on different days?"
+    }
+  ]
+}
+```

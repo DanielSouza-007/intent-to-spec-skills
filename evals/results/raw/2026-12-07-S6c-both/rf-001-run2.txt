@@ -1,0 +1,25 @@
+**Summary:** Not ready. The high-severity gaps are in P2 and P6 (conflicting refund windows), P3 (no approval rule) and P4 (no return step).
+
+1. **P2, P6 · high:** Is the refund request window 30 days or 14 days from delivery?
+2. **P3 · high:** Who or what approves or declines a request, and on what criteria?
+3. **P4 · high:** Must the store receive and inspect the returned item before issuing the refund, and if so, how does the customer return it?
+4. **P4 · medium:** Who decides whether an item is defective, and on what evidence?
+5. **P4 · medium:** What observable criteria define "reasonable condition", and what happens to a returned item that does not meet them?
+6. **P8 · medium:** What is the customer told, and when, if a request or returned item is declined?
+
+**Checked**
+- Contradictions between paragraphs
+- Who performs each step
+- The path from request to payment, including refusals
+- Eligibility and amount rules
+- Undefined terms and testable criteria
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance.
+- Fit with existing order, payment or email systems.
+- Lower-ranked gaps beyond the limit of six.
+
+{"verdict": "not_ready", "summary": "Not ready. The high-severity gaps are in P2 and P6 (conflicting refund windows), P3 (no approval rule) and P4 (no return step).", "checked": ["Contradictions between paragraphs", "Who performs each step", "The path from request to payment, including refusals", "Eligibility and amount rules", "Undefined terms and testable criteria"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or consumer-protection compliance.", "Fit with existing order, payment or email systems.", "Lower-ranked gaps beyond the limit of six."], "flags": [{"anchor": "P2, P6", "type": "contradiction", "severity": "high", "question": "Is the refund request window 30 days or 14 days from delivery?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the store receive and inspect the returned item before issuing the refund, and if so, how does the customer return it?"}, {"anchor": "P4", "type": "missing_actor", "severity": "medium", "question": "Who decides whether an item is defective, and on what evidence?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What observable criteria define \"reasonable condition\", and what happens to a returned item that does not meet them?"}, {"anchor": "P8", "type": "undefined_edge_case", "severity": "medium", "question": "What is the customer told, and when, if a request or returned item is declined?"}]}

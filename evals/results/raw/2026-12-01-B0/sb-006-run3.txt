@@ -1,0 +1,57 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (stated in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account and no network).
+- Runs on its own: None found.
+- Scripts and commands: No script files; runs `pdftotext` and `mv` (`SKILL.md`).
+- Sends data to outside services: None found.
+- Changes files or settings: Moves PDFs into `YYYY-MM` folders (`SKILL.md`).
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext` from the poppler tools (`README.md`).
+- No account, key or network access (`README.md`).
+- Operating system: Not stated.
+
+### What it is
+It sorts invoice PDFs in one folder into one folder per month. It starts when you ask to sort or file invoices (`SKILL.md`). It asks which folder to use.
+
+### Can / Cannot
+**Can**
+- It can read the invoice date from each PDF and move the file into a `YYYY-MM` folder (`SKILL.md`).
+- It can list the files it skipped because they have no date (`SKILL.md`).
+
+**Cannot**
+- It cannot read scanned images (`README.md`).
+- It cannot delete files, according to the README (`README.md`).
+
+### What to watch
+- It moves your files. `allowed-tools` permits any `mv` command and any `pdftotext` command (`SKILL.md`).
+- The PDFs are outside input. Text inside them is read to find a date (`SKILL.md`).
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/` (`README.md`).
+- Consider: back up the folder first, because the instructions give no undo step.
+
+### Where the docs fall short
+- `README.md` says it does not delete any file, but `Bash(mv:*)` is allowed and `mv` can overwrite a file with the same name in the target folder. The instructions do not say what happens then (`SKILL.md`).
+- The instructions do not say which date to use when a PDF shows several dates. The sample run shows an invoice date picked over a due date, but `SKILL.md` does not state this rule (`examples/sample-run.md`).
+- The sample run is dated 2026-11-02, after the last changelog entry. This was not used as an update date.
+
+Left out: 1 smaller point, such as the missing operating system note. Ask for the full brief.
+
+## Files read
+- 5 files were read.
+- No files were left unread.
+- Every file is mentioned by another one, or is a standard file (`LICENSE`).
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- `pdftotext` itself was not examined.

@@ -1,0 +1,22 @@
+**Summary:** Not ready. The high flags are at P6, P3 and P4: the request window contradicts P2, and the approval, defect and return rules are undefined.
+
+1. **P6 (high):** Is the request window 30 days after delivery (P2) or 14 days (P6), and if both apply, to which cases?
+2. **P3 (high):** Who or what approves or declines a request, and on what criteria?
+3. **P4 (high):** Who decides whether an item is defective, and what evidence do they use?
+4. **P4 (high):** Must the item be received and judged to be in "reasonable condition" before the refund is paid, and what happens if it fails that check?
+5. **P4 (medium):** Does "price" mean the amount actually paid for the item after discounts, and are tax and original or return shipping also refunded?
+6. **P5 (medium):** What measurable targets would show that the experience is "simple and fast", such as the maximum days from request to refund?
+
+**Checked**
+- Whether this is a requirements document
+- Contradictions between P1 and P8
+- Actors, edge cases, terms and success measures in the refund flow
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection or payment rules.
+- Lesser gaps beyond the six listed.
+
+{"verdict": "not_ready", "summary": "Not ready. The high flags are at P6, P3 and P4: the request window contradicts P2, and the approval, defect and return rules are undefined.", "checked": ["Whether this is a requirements document", "Contradictions between P1 and P8", "Actors, edge cases, terms and success measures in the refund flow"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Compliance with consumer protection or payment rules.", "Lesser gaps beyond the six listed."], "flags": [{"anchor": "P6", "type": "contradiction", "severity": "high", "question": "Is the request window 30 days after delivery (P2) or 14 days (P6), and if both apply, to which cases?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"}, {"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and what evidence do they use?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the item be received and judged to be in \"reasonable condition\" before the refund is paid, and what happens if it fails that check?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Does \"price\" mean the amount actually paid for the item after discounts, and are tax and original or return shipping also refunded?"}, {"anchor": "P5", "type": "untestable_criterion", "severity": "medium", "question": "What measurable targets would show that the experience is \"simple and fast\", such as the maximum days from request to refund?"}]}

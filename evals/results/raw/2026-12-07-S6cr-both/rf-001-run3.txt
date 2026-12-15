@@ -1,0 +1,53 @@
+**Verdict: `not_ready`.** The high-severity gaps are in P6 (against P2), P3, P4 and P2. The refund window contradicts itself, and the approval, return and amount rules would have to be guessed.
+
+**Questions, most important first**
+
+1. **P6** (contradiction, high): Is the request window 30 days from delivery, as P2 says, or 14 days, as P6 says?
+2. **P3** (missing_actor, high): Who or what approves or declines a request, and on what criteria?
+3. **P4** (undefined_edge_case, high): How are items returned, and must they be received and pass a "reasonable condition" check (judged by what standard) before the refund is paid?
+4. **P4** (ambiguous_term, high): What counts as "defective", and who decides it, given that this determines whether the 10 percent fee applies?
+5. **P2** (undefined_edge_case, high): Can a customer request a refund for only some items or quantities in an order, and how do they identify them?
+6. **P8** (undefined_edge_case, medium): What is the customer told, and how, when a request is declined?
+
+**Checked**
+- Whether P1–P8 are consistent with each other.
+- Who performs each step.
+- The eligibility, return, amount, payment and notification rules, including edge cases.
+- Whether terms and success criteria can be tested.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance.
+- Existing store systems or policies outside this document.
+- Lower-ranked gaps left out by the six-question limit, such as how "simple and fast" in P5 would be measured.
+
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. High flags are at P6 (against P2), P3, P4 and P2: the refund window contradicts itself, and the approval, return and amount rules would have to be guessed.",
+  "checked": [
+    "Whether P1–P8 are consistent with each other.",
+    "Who performs each step.",
+    "The eligibility, return, amount, payment and notification rules, including edge cases.",
+    "Whether terms and success criteria can be tested."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-protection compliance.",
+    "Existing store systems or policies outside this document.",
+    "Lower-ranked gaps left out by the six-question limit, such as how \"simple and fast\" in P5 would be measured."
+  ],
+  "flags": [
+    {"anchor": "P6", "type": "contradiction", "severity": "high", "question": "Is the request window 30 days from delivery, as P2 says, or 14 days, as P6 says?"},
+    {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"},
+    {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "How are items returned, and must they be received and pass a \"reasonable condition\" check (judged by what standard) before the refund is paid?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "high", "question": "What counts as \"defective\", and who decides it, given that this determines whether the 10 percent fee applies?"},
+    {"anchor": "P2", "type": "undefined_edge_case", "severity": "high", "question": "Can a customer request a refund for only some items or quantities in an order, and how do they identify them?"},
+    {"anchor": "P8", "type": "undefined_edge_case", "severity": "medium", "question": "What is the customer told, and how, when a request is declined?"}
+  ]
+}
+```

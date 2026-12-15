@@ -1,0 +1,18 @@
+**Not ready:** there are high-severity gaps in P1/P8 (what "complete" means), P3/P7 (repeat requests) and P3 (who may request a refund).
+
+1. **P1, P8 · high**: What makes a request "complete on the first try", given that P3 already blocks requests that fail its checks, and should failed attempts be recorded so the share can be calculated?
+2. **P3, P7 · high**: What should happen when someone requests a refund for an item that already has a Received, Approved or Declined record?
+3. **P3 · high**: Must the email address match the one on the order, or may anyone with a valid order number request a refund?
+4. **P6 · medium**: How and when is the customer told that the request was Approved or Declined, and do they see the decline note?
+5. **P2, P7 · medium**: When an order has several units of the same item, does one request cover one unit, all of them, or a quantity the customer chooses?
+6. **P2 · medium**: When the reason is "other" (or "defective"), must the customer give any further detail?
+
+**Checked**
+- P1 to P8, for missing actors, unhandled cases, unclear terms, contradictions, testability of the goal and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- How the form fits with your order, delivery, email or payment systems.
+- Legal or policy requirements for refunds and personal data.

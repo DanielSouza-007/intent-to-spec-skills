@@ -1,0 +1,61 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+It interviews you about an idea and writes an `intent.md` file. It needs a template file in your project. Its own tests show it sometimes invents facts. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes `intent.md` in the project (`SKILL.md`).
+
+## Overview: intent-interviewer
+### Requires
+- `intent/TEMPLATE.md` in the project where it runs (`README.md`). Without it, the skill is "parked".
+- `coverage-model.md`, shipped in the same folder (`SKILL.md`).
+- Tested on Claude Sonnet 5.5, which the README recommends. Opus 5.5 was also tested (`README.md`).
+- Paid plan, software versions and network access: Not stated.
+
+### What it is
+- It is for people who want to turn an idea or rough draft into an intent an AI agent can build from (`README.md`).
+- You start it by asking. It reads your input and asks one open question at a time, up to 10 (`SKILL.md`).
+- It then writes `intent.md`, with unknowns listed as open questions that have an owner (`SKILL.md`).
+
+### Can / Cannot
+**It can:**
+- Start from a sentence, a draft or a document, and ask only about what is missing (`SKILL.md`).
+- Record "I don't know" as an open question instead of guessing (`SKILL.md`).
+
+**It cannot:**
+- Check a finished intent or spec. The README points to `missing-info-detector` for that (`README.md`).
+- Judge whether your idea is right. It writes down what you say (`README.md`).
+- Give legal or financial advice (`SKILL.md`).
+
+### What to watch
+- It can write an inference or an unclear line as a settled fact. The README says to read the facts before you build from them (`README.md`).
+- The tests used small, fictional, single-feature ideas with a simulated person. Larger work was not tested (`README.md`).
+- A vague start gives a thin result (`README.md`).
+- Consider: check the "Not covered" line in the History section of the output.
+
+### Where the docs fall short
+- `SKILL.md` says "Never invent an answer". The README reports invented facts in 1 of 16 runs on Sonnet, 2 of 16 on Opus, and 1 in the real run (`README.md`).
+- The skill description does not mention that the template file is required (`SKILL.md`).
+- The README says re-running on a produced `intent.md` "is not tested" (`README.md`).
+- `coverage-model.md` lists unresolved questions for its owner, such as whether 11 areas are too many for 10 questions (`coverage-model.md`).
+
+Left out: 3 smaller points, such as the effect of effort level on speed. Ask for the full brief.
+
+## Files read
+- 3 files read.
+- No files skipped.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Files the README names but that were not provided: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md` and the logs in `evals/results/`. The test scores could not be checked against them.

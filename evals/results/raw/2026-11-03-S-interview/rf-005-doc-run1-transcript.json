@@ -1,0 +1,74 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer asks Northwind Goods for a refund, and what does it cost?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers write to support asking where their refund is. I have not worked out what that costs us in money or time. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After launch, how will you tell that this has worked?"
+  },
+  {
+    "role": "Person",
+    "text": "\"Where is my refund\" support tickets should drop by 40 percent within 3 months of launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 lists four statuses and P6 adds On hold, so how does On hold relate to those four statuses and to the email in P3?"
+  },
+  {
+    "role": "Person",
+    "text": "On hold is a real fifth status, so the list in P2 is incomplete. I have not decided whether moving a request to On hold sends an email."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who changes the status of a refund request, and how does that change get recorded?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided who changes the status or how it gets recorded. I only know the status page has to show the change within 1 minute."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 says the status page \"must be easy to understand\", so how will someone check that it is?"
+  },
+  {
+    "role": "Person",
+    "text": "We would test it with customers. If 9 out of 10 can tell their refund status within 10 seconds, it is easy enough."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which tools or systems hold the refund requests today, and where would the emails and the status page get their data from?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know. I have not decided which tools hold the requests or where the emails and status page would get their data."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says \"Notification messages are reviewed before launch\", so who reviews them, and what do they check?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, reviews and signs off the message texts before launch. I have not decided what exactly she checks beyond that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a request is On hold because the order number cannot be found, what happens to it next?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what happens to it next. I only know it shows on the status page as On hold."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the status page \"shows real-time updates for every request\", so how does a customer get to their own request on it?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how a customer gets to their own request. I only know the page shows the order number and the date the request was received."
+  }
+]

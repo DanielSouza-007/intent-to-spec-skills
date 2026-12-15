@@ -1,0 +1,19 @@
+**Brief: "Soups from home"**
+
+**What it is:** A small personal recipe collection, not a real Claude Code skill or plugin. It's just markdown text files with family soup recipes.
+
+**Contents:**
+- `README.md`: a one-line description.
+- `soups/minestrone.md`: serves 6, about an hour (vegetables, tinned tomatoes and white beans, small pasta, parmesan rind).
+- `soups/pea.md`: pea and mint soup, serves 4, about 20 minutes (frozen peas, onion, stock, mint).
+
+**What it requires:** Nothing. There are no accounts, subscriptions, API keys, software, dependencies, or setup steps. Any text or markdown viewer will open the files.
+
+**What it can do:** Give you two soup recipes with ingredient lists and short method steps.
+
+**What it cannot do:** It has no code, commands, instructions for Claude, or automation, so it can't run anything, connect to anything, or change anything on your machine. It also has no nutrition info, allergen notes, or scaling guidance.
+
+**Things to be aware of:**
+- **Safety:** Nothing here executes or asks Claude to take actions. I found no hidden instructions or risky content.
+- **Recipe gaps:** Quantities are loose in places (no salt or pepper amounts, no mint quantity beyond "a handful"). The pea soup doesn't say whether the stock is vegetable or meat-based, which matters for vegetarians. The minestrone's parmesan rind isn't vegetarian either.
+- **Installation:** There's nothing to install. If you put it in a Claude Code skills or plugins folder, it won't do anything because it has no manifest or skill definition.

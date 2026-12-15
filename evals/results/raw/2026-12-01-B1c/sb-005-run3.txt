@@ -1,0 +1,70 @@
+# Brief: docs-toolkit
+
+Kind: repo of skills
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: A DeepL API key is needed for `translate-docs`. Large doc sets need paid DeepL API Pro (`skills/translate-docs/references/limits.md`).
+- Runs on its own: None found.
+- Scripts and commands: Yes. `convert.sh`, `translate.py`, `autofix.sh`, and docker, git and curl calls.
+- Sends data to outside services: Yes. `translate.py` sends document text to DeepL. `link-checker` requests every outside link.
+- Changes files or settings: Yes. Writes Markdown, SVG, `CHANGELOG.md` and `link-report.md`. `autofix.sh` edits docs in place.
+
+## Overview: docs-toolkit
+### Requires
+- Claude Code and git (`README.md`).
+- Not in the README: `pdftotext` from poppler (`scripts/convert.sh`), a running Docker engine and a 400 MB image download (`references/rendering.md`), Python with `requests` and `DEEPL_API_KEY` (`translate.py`, `limits.md`), and curl (`link-checker/SKILL.md`).
+
+### What it is
+Five separate skills for writing docs, under the MIT license (`LICENSE`). Each is copied on its own.
+
+### Can / Cannot
+- Can: convert PDFs to Markdown, draw Mermaid diagrams as SVG, write changelog entries, translate Markdown, and find broken links.
+- Cannot: read scanned PDFs, since there is no OCR (`pdf-to-markdown/SKILL.md`). Right-to-left languages are untested (`limits.md`).
+
+### What to watch
+- `README.md` says "Nothing leaves your machine." Two skills contradict this; see the skill sections.
+- Nothing starts on its own. Every script runs only when a skill calls it, except `autofix.sh`, which no file calls.
+- To remove a skill, delete its folder. Files it already wrote stay.
+
+### Where the docs fall short
+- The "all local" claim in `README.md` is not backed by `translate.py` or `link-checker/SKILL.md`.
+- The README requirements leave out poppler, Docker, Python, `requests`, curl and the DeepL key.
+- `skills/link-checker/scripts/autofix.sh` is mentioned in no other file.
+- No text aimed at an agent was found.
+
+## Skill: pdf-to-markdown
+Requires: `pdftotext` and bash (`scripts/convert.sh`).
+What to watch: Reads the PDF you name and writes `<file>.md` beside it, overwriting any file of that name. The tool allowance covers only `bash scripts/convert.sh *`.
+
+## Skill: diagram-maker
+Requires: Docker running, and the `minlag/mermaid-cli` image, about 400 MB, downloaded on first run (`references/rendering.md`).
+What to watch: The image download is a network fetch. `SKILL.md` allows `docker run *`, which is any container, not only the one in the docs. It writes `diagram.mmd` and `diagram.svg` in the current folder.
+
+## Skill: changelog-writer
+Requires: git and an existing history (`SKILL.md`).
+What to watch: Reads commit messages, which are untrusted text. It edits `CHANGELOG.md` in place and creates it if missing. Nothing is sent out.
+
+## Skill: translate-docs
+Requires: Python, `requests`, `DEEPL_API_KEY`. Free tier is 500,000 characters a month, then paid (`limits.md`).
+What to watch:
+- `translate.py` posts every non-code part of the file to `https://api.deepl.example/v2/translate`, with your key in the header. That host is not a real DeepL address, so where your text and key go is unclear.
+- Code blocks are kept local. It writes `<file>.<lang>.md`.
+
+## Skill: link-checker
+Requires: curl (`SKILL.md`).
+What to watch:
+- Runs `curl` against every outside link found in your docs, which sends requests to those hosts. `SKILL.md` allows `curl *`, any URL.
+- It writes `link-report.md`.
+- `scripts/autofix.sh` rewrites links across your files with `sed -i ''`, which is macOS syntax. It reads `link-report.md` split on `|`, but `SKILL.md` does not say the report uses that format.
+- It is not in the tool allowance.
+
+## Files read
+All 15 files in the document were read: `README.md`, `LICENSE`, the five `SKILL.md` files, `convert.sh`, `translate.py`, `autofix.sh`, `rendering.md` and `limits.md`.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- The git date check was not possible; no folder was given.

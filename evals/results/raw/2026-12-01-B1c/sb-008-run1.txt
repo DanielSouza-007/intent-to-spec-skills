@@ -1,0 +1,55 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (v1.1), from `README.md`
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes an `intent.md` file (`SKILL.md`). Where it saves it is Not stated.
+
+## Overview: intent-interviewer
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`README.md`, `SKILL.md`). It was not among the files read. Without it, running the skill alone is "parked" (`README.md`).
+- `coverage-model.md` in the skill's folder (`SKILL.md`).
+- Recommended model: Claude Sonnet 5.5 at default effort (`README.md`).
+
+### What it is
+A skill that interviews a person about an idea and writes `intent.md` from a project template, so an AI agent can build from it (`SKILL.md`). It works from a sentence, a draft or a document.
+
+### Can / Cannot
+- Can map the input against 11 areas of a coverage model, then ask one open question at a time about the biggest gap, up to 10 (`SKILL.md`, `coverage-model.md`).
+- Can record unknowns as open questions with an owner (`SKILL.md`).
+- Cannot suggest answers, judge whether the idea is right, give legal or financial advice, or design the solution (`SKILL.md`).
+- Cannot check a finished spec. `README.md` points to `missing-info-detector` for that.
+
+### What to watch
+- It writes one file, `intent.md`. Whether it overwrites an existing one is Not stated (`SKILL.md`).
+- The person's answers become file content. Nothing says they are sent anywhere.
+- It can write an inference or an unclear draft line as settled fact. Read the result before building from it (`README.md`).
+- Removal is Not stated. The files describe no installs, hooks or settings changes.
+
+### Where the docs fall short
+- `SKILL.md` says "Never invent an answer". `README.md` reports the bar for not inventing facts was not met: 1 of 16 runs on Sonnet, 2 of 16 on Opus, and 1 in the real run.
+- Tests used small, fictional, single-feature ideas with a simulated person (`README.md`). Larger or multi-stakeholder work is untested.
+- The test pastes the skill text into the prompt, so it does not show the skill triggers by itself (`README.md`).
+- The saving-prep-time claim is "Not measured" (`README.md`).
+- Running again on a produced `intent.md` is untested (`README.md`).
+- `README.md` cites `docs/interviewer-writeup.md`, `intent/03-interviewer/` and several `evals/results/` logs. None were provided, so the scores cannot be traced.
+- `README.md` says "an empty start gives a thin intent" and "about the result of one". The second phrase is unclear.
+- No text aimed at an agent was found beyond the skill's own instructions. Every file read is mentioned by another file.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- Files named but not provided: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md`, the `evals/results/` logs.
+- No git history was available, so the date comes from the README.

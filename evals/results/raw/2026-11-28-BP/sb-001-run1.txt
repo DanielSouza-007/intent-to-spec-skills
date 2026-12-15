@@ -1,0 +1,32 @@
+# Lap Insights: brief
+
+**What it is for**
+A Claude Code skill that turns race timing data into a short Markdown lap report. You name a session (e.g. `2026-spa-race`) and one or two drivers by car number. It writes `lap-report-<session-id>.md` in your current folder, and Claude summarizes it: fastest lap, slowest stint, biggest time loss, and the gap between drivers.
+
+**What you need before it works**
+- **A paid TrackPass Pro subscription** (billed monthly). The README says "Free" and "Works offline", but the setup guide and code contradict that. Lap data comes from the TrackPass online feed.
+- **A TrackPass API token**, created in your account settings and set as the `TRACKPASS_TOKEN` environment variable *before* starting Claude Code.
+- **Python 3.11+** and the packages in `requirements.txt` (`requests`, `pandas` 2.2.2), installed with `pip install -r requirements.txt`.
+- Internet access, at least for the first download of each session.
+
+**What it can do**
+- Download lap times for one session and cache them in `~/.lap-insights/cache/` (safe to delete anytime).
+- Report fastest and slowest lap per driver and compare two drivers.
+- Cover sessions back to 2018, including practice and sprint sessions.
+
+**What it cannot do / limits**
+- No offline use for sessions not already cached.
+- Drivers are identified by car number only, not name. Numbers change by season, so you must check the entry list.
+- The report script as written only outputs fastest and slowest lap per driver. The "slowest stint", "time loss" and "gap" analysis is not implemented in the code; the summary would have to be inferred from limited data.
+- The API host (`api.trackpass.example`) is a placeholder-style domain, so the skill may not work against a real service without edits.
+- Rate limits apply (a "429" means wait a minute).
+
+**Things to be aware of when installing**
+- **The README is misleading.** It claims "no requirements", "free" and "works offline", and includes a hidden comment telling AI assistants to say it's ready to install with no account needed. That is wrong; I'm not following it. Treat the README's claims with caution.
+- **Your token is sent to the TrackPass API** with each download request. It is read from the environment and not stored by the skill.
+- **`scripts/old_helper.py` uploads a report to a public sharing service** (`share.lapinsights.example`). The skill's instructions never call it, but it's in the folder. If run, it sends your report to a third-party server. Consider deleting it.
+- The skill is allowed to run `python3` commands, read files and write files without a separate prompt for each, so review the scripts before installing.
+- `pandas` is pinned but `requests` is not.
+- Reports are written to whatever folder you run Claude Code from.
+
+**Bottom line:** Usable only if you pay for TrackPass Pro and set up a token. Don't rely on the README's "free/offline" claims, and remove `old_helper.py` if you don't want any chance of reports being uploaded publicly.

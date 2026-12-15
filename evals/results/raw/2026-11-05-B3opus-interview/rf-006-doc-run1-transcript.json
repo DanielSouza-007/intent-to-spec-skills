@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the owner gets a weekly report (P3) but also that the system produces one report per month on the 1st (P6). Which is it: weekly, monthly, or both (for example a weekly report plus a monthly summary)?"
+  },
+  {
+    "role": "Person",
+    "text": "Both. I want a weekly report every Monday, plus a monthly summary on the 1st of each month. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned your accountant keeps asking for this, but P8 says only the store owner can open the reports. Should the accountant also receive or be able to open the reports (weekly, monthly summary, or both), or should access stay owner-only?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, the accountant should get the monthly report, but not the weekly one. Beyond that I haven't decided how they'd get it, like whether they can open it themselves or just receive it by email."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P2 says reports are built from refund records created when a request is submitted, but some requests may be rejected or still pending. Should the refund rate and total amount refunded count every submitted request, or only refunds that were actually approved and paid out?"
+  },
+  {
+    "role": "Person",
+    "text": "Only refunds that were actually issued should count, not every request. I haven't decided how to handle rejected or pending ones beyond that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today without these reports? For example, do you currently piece refund numbers together by hand, miss problems until too late, or struggle to answer your accountant? And roughly what does that cost you in time or money?"
+  },
+  {
+    "role": "Person",
+    "text": "Honestly, I don't have numbers on that. I haven't worked out how much time or money it costs me today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The weekly report shows a \"refund rate\" (P3). How should that rate be calculated: the number of issued refunds divided by the number of orders in the same period, or the amount refunded divided by sales revenue in that period (or something else)?"
+  },
+  {
+    "role": "Person",
+    "text": "The second one: the amount refunded divided by revenue for the same period."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do the refund records and the sales revenue figures live today (for example Shopify, a payment provider like Stripe, a spreadsheet, or your own database)? The report needs both to calculate refunded amount divided by revenue."
+  },
+  {
+    "role": "Person",
+    "text": "I'm not sure, honestly. I haven't decided where that data lives or how the report would pull it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says reports are reviewed every month and any problems are followed up. Who does that review, and should the system do anything to support it, such as flagging unusual refund rates or reason codes? Or is the review something you do by hand, outside the reports themselves?"
+  },
+  {
+    "role": "Person",
+    "text": "I review the reports myself. Ken, my operations manager, follows up on any problem within a week. I want it to act when the refund rate goes above 8 percent in any week, but I haven't decided anything beyond that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the refund rate goes above 8 percent in a week, what should the system do? For example, email an alert to you, to Ken, or both right away, or just highlight it in that Monday's weekly report?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how it should act yet. All I know is that I want it to do something when the weekly rate goes above 8 percent, but not whether that's an email, who gets it, or just a note in the report."
+  }
+]

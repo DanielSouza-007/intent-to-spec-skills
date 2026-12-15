@@ -1,0 +1,74 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item, and who is affected by it?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have the details on how it goes wrong today. I only know customers can't easily return part of an order or swap an item, so that is what I want to fix. Customers are the ones affected, and I haven't looked into more than that. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story, so what should happen with sale items when a customer wants to return part of an order or swap an item?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. Those are simply excluded."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Apart from final sale items, what rules decide whether a customer can return part of an order or swap an item?"
+  },
+  {
+    "role": "Person",
+    "text": "A swap has to be for an equivalent item, meaning the same product in a different size or color. I haven't decided on other rules, like a time limit for returns."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that this worked once customers can return part of an order or swap an item?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how we'll measure it. I'd just want to see customers able to do it without trouble, but I don't have a specific number or signal in mind."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do your customers' orders and payments live today?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know where they live. I haven't looked into that, and I'm not technical, so I couldn't tell you which system holds them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns part of an order, what should happen for them once the return is accepted?"
+  },
+  {
+    "role": "Person",
+    "text": "They get a refund for the item they returned. If it came in a bundle, the refund is that item's share of the bundle price, based on the items' list prices. The refund shows on the order's page."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said the refund comes once a return is accepted, so who accepts a return, and what do they check before they accept it?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who accepts a return or what they check. I only know that once it's accepted, the customer gets the refund for that item."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen when a customer wants to swap an item for the same product in a different size or color and that version is not available?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer chooses: wait up to 14 days for it to come back in stock, or take a refund instead."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who will decide the points you have left open, such as who accepts a return and whether returns have a time limit?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who will decide those. I'm the owner, so it will probably come back to me, but I haven't settled it."
+  }
+]

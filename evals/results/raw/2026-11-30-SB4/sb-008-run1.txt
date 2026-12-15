@@ -1,0 +1,57 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+### Requires
+- A template file at `intent/TEMPLATE.md` in your project. It was not among the files provided. (`SKILL.md`)
+- The file `coverage-model.md` in the skill's folder. (`SKILL.md`)
+- A person who can answer questions about the idea. (`SKILL.md`)
+- Paid plans, accounts, keys, software versions and cost per run: Not stated. (`README.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md`, a short document an AI agent can build from. You start with a sentence, a draft or a document. The description tells Claude to use it when someone wants such a document. (`SKILL.md`)
+
+### Can / Cannot
+**Can**
+- ask one open question at a time about what is missing, at most 10 in total. (`SKILL.md`)
+- record unknown answers as open questions, each with an owner or "to be named". (`SKILL.md`)
+- write a draft of about one page that names the areas it did not cover. (`SKILL.md`)
+
+**Cannot**
+- judge whether your idea is right or your claims are true. (`SKILL.md`)
+- design the solution or give legal or financial advice. (`SKILL.md`)
+- check a finished document. The README points to `missing-info-detector` for that. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. The files do not say where, or what happens if that file already exists. (`SKILL.md`)
+- It can write a guess or an unclear draft line as fact. Check the facts before building. (`README.md`)
+- In simulated tests on the recommended model, Claude Sonnet 5.5, 1 of 16 runs invented a fact. (`README.md`)
+- Tests covered only small, fictional, single-feature ideas. One timed real use by the author is also reported. (`README.md`)
+- Whether the skill starts by itself from a matching request was not tested. (`README.md`)
+- The current version changes the output format and was not scored again. (`README.md`)
+- No hooks, scripts, outside services or pre-approved tools appear in the three files. (`SKILL.md`)
+
+Consider: read the finished file yourself before an agent builds from it.
+
+### Where the docs fall short
+- The README says it does not fill gaps with guesses. Its own test results show invented facts. (`README.md`)
+- The stop rule is unclear. It says to stop when no important gap remains. It also says medium gaps are worth asking about. (`SKILL.md`)
+- The README cites test logs and a write-up that were not among the files provided. (`README.md`)
+- The coverage model still lists two undecided design questions, including whether 11 topics fit 10 questions. (`coverage-model.md`)
+- The README says use without the project template is "parked", meaning that case appears to be set aside for now. (`README.md`)
+
+## Files read
+- Three files were read: `README.md`, `SKILL.md` and `coverage-model.md`.
+- No provided file was skipped.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Only the pasted text was seen. No folder was listed and no git history was checked.

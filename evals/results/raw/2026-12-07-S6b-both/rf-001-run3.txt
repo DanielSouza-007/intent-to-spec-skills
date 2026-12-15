@@ -1,0 +1,23 @@
+**Summary:** Not ready. The refund window contradicts itself (P2, P6), and the document does not say who approves a request (P3), whether the item must arrive back before payment (P4), or who decides that an item is defective (P4).
+
+1. **P6** (high): Is the refund window 30 days after delivery (P2) or 14 days (P6), and if both apply, to which cases?
+2. **P3** (high): Who or what approves or declines a request, and on what criteria?
+3. **P4** (high): At what point must the item be returned and checked, relative to approval and payment of the refund?
+4. **P4** (high): Who decides whether an item is defective, and on what evidence?
+5. **P4** (medium): What counts as "reasonable condition", and what happens to the request and the item if it does not meet that standard?
+6. **P5** (medium): What measurable targets would show that the experience is "simple and fast", such as a maximum number of days from request to refund?
+
+**Checked**
+- Whether the text is a requirement.
+- Contradictions between P1 and P8.
+- Actors, decision steps and edge cases in the refund flow.
+- Undefined terms and testability of the criteria.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection or refund law.
+- Fit with any existing order, payment or email systems.
+
+{"verdict": "not_ready", "summary": "Not ready. The refund window contradicts itself (P2, P6), and the document does not say who approves a request (P3), whether the item must arrive back before payment (P4), or who decides that an item is defective (P4).", "checked": ["Whether the text is a requirement.", "Contradictions between P1 and P8.", "Actors, decision steps and edge cases in the refund flow.", "Undefined terms and testability of the criteria."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Compliance with consumer protection or refund law.", "Fit with any existing order, payment or email systems."], "flags": [{"anchor": "P6", "type": "contradiction", "severity": "high", "question": "Is the refund window 30 days after delivery (P2) or 14 days (P6), and if both apply, to which cases?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what criteria?"}, {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "At what point must the item be returned and checked, relative to approval and payment of the refund?"}, {"anchor": "P4", "type": "missing_actor", "severity": "high", "question": "Who decides whether an item is defective, and on what evidence?"}, {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What counts as \"reasonable condition\", and what happens to the request and the item if it does not meet that standard?"}, {"anchor": "P5", "type": "untestable_criterion", "severity": "medium", "question": "What measurable targets would show that the experience is \"simple and fast\", such as a maximum number of days from request to refund?"}]}

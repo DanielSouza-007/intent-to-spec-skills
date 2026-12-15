@@ -1,0 +1,4 @@
+# Brief: Soups from home
+Kind: not a skill
+
+A small set of family soup recipes: a README and two recipe files (minestrone, pea and mint). It has no `SKILL.md`, no plugin manifest, no hooks, commands or MCP server (`README.md`).

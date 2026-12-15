@@ -1,0 +1,23 @@
+**Not ready.** High-severity gaps are in P2/P6, P3 and P4: the request deadline contradicts itself, and the approval, return and defect rules are undefined.
+
+1. **P2, P6 (high):** Is the request deadline 30 days or 14 days after delivery, and what should happen to a request made on days 15–30?
+2. **P3 (high):** Who or what approves or declines a request: automatic rules, or a staff member using which criteria?
+3. **P3, P4 (high):** Must the returned item be received and inspected before the money is paid, or can the refund be issued before then?
+4. **P4 (high):** Who decides whether an item is defective, and on what evidence, given that this determines whether the 10 percent fee applies?
+5. **P4 (medium):** What makes a returned item's condition "reasonable" (including for a defective item), and what happens to the refund and the item if it fails that test?
+6. **P4, P7 (medium):** Are original shipping and return shipping costs refunded or charged to the customer, and does this differ for defective items?
+
+**Checked**
+- Contradictions between paragraphs
+- Who performs each action
+- Eligibility, return, amount and payment rules, including edge cases
+- Ambiguous terms and whether criteria can be tested
+- Notifications and success measures
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance.
+- Fit with existing store, payment or email systems.
+- Gaps ranked below these six, such as what "fast" and "simple" in P5 mean in measurable terms.

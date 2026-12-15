@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Consider: the report is written into whatever folder you run it from.",
+      "why": "The 'Consider:' label is unexplained. It is not clear whether this is a warning, a suggestion to change the folder, or a note that is still unverified, and unlike the other items it cites no source."
+    },
+    {
+      "line": "- `SKILL.md` asks for slowest stint, biggest time loss and driver gap. `report.py` only computes each driver's fastest and slowest lap (`scripts/report.py`).",
+      "why": "'Asks for' has two readings: SKILL.md promises these outputs, or it tells Claude to produce them. 'Driver gap' is shorthand that is never defined, for example the gap per lap, in total, or to the leader."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "It is meant for people who follow motorsport.",
+      "why": "None of the files say who the skill is for. They only describe what it does with race timing data."
+    }
+  ]
+}

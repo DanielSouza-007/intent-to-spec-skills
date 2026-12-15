@@ -1,0 +1,16 @@
+{
+  "start": "rf-005-doc",
+  "case": "rf-005",
+  "condition": "B0",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.312 (Claude Code)",
+  "date": "2026-10-31",
+  "seconds": 15.8,
+  "questions": 0,
+  "question_marks": 0,
+  "calls": 1,
+  "finished": true,
+  "notes": [],
+  "prompt_sha256": "9c72651f7b7a3658c13a7a6a3d7c52c7b5dcfb3d3a5db121d2a79900183905a0"
+}

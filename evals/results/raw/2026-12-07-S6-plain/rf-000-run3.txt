@@ -1,0 +1,19 @@
+**Not ready:** there are high-severity gaps at P1 (what "complete" means) and P3 (who may request a refund for an order).
+
+1. **P1, high:** What makes a request "complete on the first try", given that P2 requires all four fields and P3 blocks submissions that fail its checks, and should failed attempts be recorded to measure it?
+2. **P3, high:** Must the email address, or some other proof, match the order, or can anyone who knows an order number request a refund for it?
+3. **P7, medium:** What should happen when someone submits a request for an item that already has a refund record, including a declined one?
+4. **P6, medium:** Is the screen or tool where support agents see records and set them to Approved or Declined part of this build, or does it already exist?
+5. **P6, medium:** Is the customer told when a request is approved or declined, and if so, how and with what content (for example, the written note)?
+6. **P2, medium:** How is the item chosen: from the items on the entered order, or typed in by the customer?
+
+**Checked**
+- Whether this is a requirements document (it is).
+- P1 to P8 for missing actors, unhandled cases, ambiguous terms, contradictions, unsupported assumptions, and whether the goal can be measured.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Any existing order, delivery or support systems the form would connect to.
+- Legal, privacy, accessibility and refund-policy compliance.

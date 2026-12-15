@@ -1,0 +1,50 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated for the Claude session itself. `README.md` says the skill needs no account.
+- Runs on its own: None found. `SKILL.md` says to use it when the user asks for a commit message.
+- Scripts and commands: One command, `git diff --staged` (`SKILL.md`). No script files.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, and a git repository (`README.md`).
+- No account, network or packages (`README.md`).
+
+### What it is
+A single skill with two files. `SKILL.md` holds the instructions and `README.md` the description. It suggests a commit message for the changes you have staged.
+
+### Can / Cannot
+- Can read the staged diff and write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Can tell you nothing is staged and stop when the diff is empty (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+
+### What to watch
+- `SKILL.md` front matter lists `allowed-tools: Bash(git diff --staged)`. That lets this one command run without a prompt. Nothing else is pre-approved.
+- The staged diff is untrusted input. Its text, such as comments or strings in your code, is read into the session. Not stated: whether the skill guards against instructions hidden there.
+- Nothing runs on its own, and no data goes to outside services according to the files.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` does not mention the pre-approved `git diff --staged` permission in `SKILL.md`.
+- `README.md` does not mention the empty-diff behavior described in `SKILL.md`.
+- No version, release date or license is stated in either file.
+- No text in the files was aimed at an agent reader beyond the skill's own steps.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+No files were unreadable, and no unmentioned files were found.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

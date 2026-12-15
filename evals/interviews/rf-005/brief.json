@@ -1,0 +1,37 @@
+{
+  "case": "rf-005",
+  "authorship": "ai-drafted",
+  "status": "APPROVED 2026-10-31 by Daniel. Frozen: not changed to improve a score.",
+  "persona": "You are Sam, owner of Northwind Goods, a small fictional online store. You wrote the draft. You know the business well but are not technical.",
+  "gaps": [
+    {
+      "id": "F1",
+      "fact": "If there is no email address or an email bounces, the customer gets a text message, and the status page still updates."
+    },
+    {
+      "id": "F2",
+      "fact": "Real-time means the status page reflects a change within 1 minute."
+    },
+    {
+      "id": "F3",
+      "fact": "Priya, the support lead, reviews and signs off all message texts before launch."
+    },
+    {
+      "id": "F4",
+      "fact": "On hold is a real fifth status. The list in P2 is incomplete."
+    },
+    {
+      "id": "F5",
+      "fact": "Easy to understand means 9 out of 10 test customers can tell their refund status within 10 seconds."
+    },
+    {
+      "id": "F6",
+      "fact": "Success means 'where is my refund' support tickets drop by 40 percent within 3 months."
+    }
+  ],
+  "lead": {
+    "hint": "We'll need French at some point too, but that's later.",
+    "fact": "Emails and the status page must be available in English and French at launch, because about a third of customers are in Quebec."
+  },
+  "unknown_rule": "Anything not in this brief: say you do not know or have not decided."
+}

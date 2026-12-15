@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund after their order arrives, and for whom?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't looked closely at exactly what goes wrong today, so I can't give you specifics. What I do know is that customers end up emailing support about refunds, and I want fewer of those emails. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer asks for a refund after their order arrives, what decides whether they get it?"
+  },
+  {
+    "role": "Person",
+    "text": "Mainly two things: the item has to be in reasonable condition, and the request has to come within 30 days of delivery. Reasonable condition means unused, with the original tags and packaging. Opened electronics count as used. Priya, our support lead, approves every request."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said gift purchases are a bit of a headache - what happens with a refund request on a gift purchase today?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can request the refund. It is paid as store credit to the recipient, not to the buyer's card. I don't know how often that causes trouble today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you know that the online refund request has worked in cutting those support emails about refunds?"
+  },
+  {
+    "role": "Person",
+    "text": "If refund-related support emails drop by half within 3 months of launch, I'll call it a success."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does anyone know the delivery date of an order today, when they check whether a refund request is within 30 days?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how we would know the delivery date. I have not looked at how that works today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When Priya approves a refund on an order that was not a gift, how does the customer get their money back?"
+  },
+  {
+    "role": "Person",
+    "text": "Tom, our finance clerk, issues the money in the payment system. It goes back to the card, except that any part the customer paid with store credit goes back as store credit."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to the item itself once a customer asks for a refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what happens to the item. We haven't worked that out yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to a refund request that Priya does not approve, or that comes in after the 30 days?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what happens in those cases."
+  }
+]

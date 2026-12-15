@@ -1,0 +1,52 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated. The files give no release or update date, and the dates in the examples are sample note content. The folder is not a git repository.
+
+This skill needs nothing extra. It turns pasted notes into Done, Doing and Blocked lists, and the files show nothing that runs by itself. This is not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network and no packages are needed.
+- Runs on its own: None found.
+- Scripts and commands: None found. The folder holds only text files.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it does not write or send anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only, according to `README.md`. No account, network access or packages.
+- Notes pasted by the user (`SKILL.md`).
+
+### What it is
+- A single skill that formats rough notes into a standup update (`SKILL.md`).
+- It is meant to run when the user asks for a standup update (`SKILL.md`).
+- It is licensed under MIT, copyright 2026 Example Author (`LICENSE`).
+
+### Can / Cannot
+- Can read the pasted notes and return three lists, Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Cannot add items that are not in the notes (`SKILL.md`).
+- Does not write or send anything, according to `README.md`.
+
+### What to watch
+- Nothing in the files is aimed at steering an agent beyond the three steps in `SKILL.md`.
+- Output quality depends on the notes you paste. The files give no handling for empty or unclear notes.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` has no install steps. It only says how to remove the skill.
+- `README.md` says it "does not write or send anything", but the skill does produce written lists. It likely means no files or messages, but the file does not say.
+- Nobody mentions `examples/week.md` or `LICENSE`. `examples/week.md` is only sample notes, and neither file contains instructions.
+- No file gives a version or release date.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All files were read in full. No files were unreadable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

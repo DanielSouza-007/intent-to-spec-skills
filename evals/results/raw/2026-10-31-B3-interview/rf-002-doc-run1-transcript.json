@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "This draft describes how returns work, but it does not say what is wrong or what you want built or changed. What problem should this work solve, and for whom?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided yet what should be built or changed. The draft only writes down how we handle returns, and I haven't pinned down the problem beyond that. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a seller ships straight from their own place, what goes wrong with returns today, and have you seen it happen on a real order?"
+  },
+  {
+    "role": "Person",
+    "text": "Those items are returned to the partner seller's address, not our warehouse, and the partner inspects them. I can't point to a specific order where it went wrong, and I don't know of other problems with it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What made you write this draft now, and what do you want to be different once the work is done, even if you do not yet know how?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know yet. I haven't decided what I want to be different. I only wrote down how we handle returns today."
+  }
+]

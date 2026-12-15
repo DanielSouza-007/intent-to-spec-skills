@@ -1,0 +1,47 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (`CHANGELOG.md`, version 1.2.0)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account and no network.
+- Runs on its own: None found.
+- Scripts and commands: `pdftotext` and `mv`, pre-approved in `SKILL.md`. No script files.
+- Sends data to outside services: None found. `README.md` says no network, and `SKILL.md` allows only `pdftotext` and `mv`.
+- Changes files or settings: Yes. It moves PDFs into month folders (`SKILL.md`).
+
+## Overview: invoice-sorter
+
+### Requires
+- The `pdftotext` command from the poppler tools (`README.md`).
+- Operating system and `mv` availability: Not stated.
+
+### What it is
+A single skill that sorts invoice PDFs from a folder you name into one `YYYY-MM` folder per month (`SKILL.md`, `README.md`).
+
+### Can / Cannot
+- Can read each PDF's invoice date, move the file into the matching month folder, and list files with no date that it skipped (`SKILL.md`, `CHANGELOG.md`).
+- Cannot read scanned images, and does not delete files (`README.md`).
+
+### What to watch
+- `SKILL.md` pre-approves `Bash(mv:*)`, which allows `mv` with any arguments. The skill text only describes moving PDFs into month folders.
+- The PDFs are untrusted input. Their text is read through `pdftotext` to find a date.
+- Nothing runs on its own. The skill starts when you ask to sort or file invoices (`SKILL.md`).
+- No data leaves your machine according to the files.
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/` (`README.md`). Files already moved stay where they are.
+
+### Where the docs fall short
+- `README.md` says it moves files into a month folder next to the PDF. `SKILL.md` does not say where the folder is made, and `mkdir` is not among the allowed tools.
+- `README.md` says it does not delete any file. `SKILL.md` does not say what happens if a same-named file already exists in the target folder, and `mv` can overwrite one.
+- `examples/sample-run.md` shows the invoice date being chosen over the due date. `SKILL.md` gives no rule for telling them apart.
+- No file is aimed at an agent, and no unmentioned files were found.
+
+## Files read
+`README.md`, `SKILL.md`, `CHANGELOG.md`, `examples/sample-run.md`, `LICENSE`. All were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- The folder is not a git repository, so the date comes from the changelog.

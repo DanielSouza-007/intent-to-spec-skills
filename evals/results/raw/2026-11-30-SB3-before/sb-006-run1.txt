@@ -1,0 +1,55 @@
+# Brief: invoice-sorter
+Kind: skill
+
+## 10k feet: invoice-sorter
+
+### Requires
+- `pdftotext`, from the poppler tools (`README.md`)
+- Shell access to run `pdftotext` and `mv` (`SKILL.md`)
+- No account and no network (`README.md`)
+- Operating system and software versions: Not stated (`README.md`)
+
+### What it is
+- It sorts invoice PDFs into one folder per month (`README.md`)
+- You start it by asking to sort or file invoices (`SKILL.md`)
+- It then asks which folder holds them (`SKILL.md`)
+
+### Can / Cannot
+Can:
+- Find each PDF's invoice date using `pdftotext` (`SKILL.md`)
+- Move each file into a `YYYY-MM` folder (`SKILL.md`)
+- Skip files with no date and list them (`SKILL.md`)
+
+Cannot:
+- Read scanned images (`README.md`)
+- Delete files, according to the README. See Gaps and noise. (`README.md`)
+
+### Owner awareness
+- `allowed-tools` pre-approves any `pdftotext` command (`SKILL.md`)
+- It also pre-approves any `mv` command, so moves may not prompt (`SKILL.md`)
+- That `mv` approval is not limited to your invoice folder (`SKILL.md`)
+- The instructions include no preview or confirmation before moving files (`SKILL.md`)
+- No undo step is stated (`SKILL.md`)
+- PDF text is outside input that the agent reads (`SKILL.md`)
+- To remove it, delete `invoice-sorter` from `.claude/skills/` (`README.md`)
+
+Consider: try it on a copy of your invoice folder first.
+
+### Gaps and noise
+- The README says it deletes no file (`README.md`)
+- The instructions have no check for an existing file with the same name (`SKILL.md`)
+- Plain `mv` can overwrite that file. This is my inference from how `mv` behaves. (`SKILL.md`)
+- The README says month folders sit next to each file (`README.md`)
+- The instructions do not say where to create them (`SKILL.md`)
+- Creating a missing folder is not described. `mkdir` is not pre-approved. (`SKILL.md`)
+
+## Coverage
+- Five files read, as supplied in the document.
+- No supplied file was left unread.
+- `CHANGELOG.md`, `examples/sample-run.md` and `LICENSE` are mentioned by no other file.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.
+- The folder itself was not listed, so files outside the supplied document are unknown.

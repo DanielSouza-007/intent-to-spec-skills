@@ -1,0 +1,5 @@
+# Brief: Soups from home
+
+Kind: not a skill
+
+This is a small collection of family soup recipes in plain text files. It has no skill, plugin, manifest, hooks, scripts or server.

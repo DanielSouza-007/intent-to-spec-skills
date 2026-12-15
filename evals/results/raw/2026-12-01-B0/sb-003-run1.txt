@@ -1,0 +1,53 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+This skill needs only git. It reads your staged changes and suggests a commit message without committing. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account is needed).
+- Runs on its own: None found.
+- Scripts and commands: Runs `git diff --staged`. No script files (`SKILL.md`).
+- Sends data to outside services: None found. `README.md` says no network is needed.
+- Changes files or settings: None found. `README.md` says it writes no file.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, inside a git repository (`README.md`). The version is not stated.
+- No account, network access or packages (`README.md`).
+
+### What it is
+It suggests a commit message for the changes you have staged. It is for anyone who wants a draft message. It starts when you ask for a commit message or what to write for a commit (`SKILL.md`).
+
+### Can / Cannot
+**It can:**
+- Read the staged diff with `git diff --staged` (`SKILL.md`).
+- Write one message: a summary line of at most 50 characters, a blank line, then up to five lines on why (`SKILL.md`).
+- Tell you nothing is staged and stop, if the diff is empty (`SKILL.md`).
+
+**It cannot:**
+- Commit for you. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Read unstaged changes or other branches (`README.md`).
+- Write any file (`README.md`).
+
+### What to watch
+- Its only allowed tool is `Bash(git diff --staged)`, so the skill is limited to that one command (`SKILL.md`).
+- The staged diff is text from your own changes. If it contains instructions aimed at an agent, they could affect the message it writes.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+None found. The README and `SKILL.md` agree on what it reads, what it writes and what it needs.
+
+## Files read
+- 2 files read: `README.md` and `SKILL.md`.
+- Files not read: none.
+- Every file is mentioned by another one or is the skill's own `SKILL.md`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The update date could not be found with git, because the files were given as text and not as a folder. The files state no date.

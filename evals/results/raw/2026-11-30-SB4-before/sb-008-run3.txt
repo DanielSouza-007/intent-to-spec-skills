@@ -1,0 +1,65 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in your project. (`README.md`)
+- `coverage-model.md` in the skill folder. (`SKILL.md`)
+- A person to answer questions. (`SKILL.md`)
+- Subscriptions, keys, software and operating system: Not stated. (`README.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md`. (`SKILL.md`)
+It is for ideas an AI agent will later build. (`SKILL.md`)
+Start by asking, with a sentence, draft or document. (`SKILL.md`)
+
+### Can / Cannot
+Can:
+- Ask one open question at a time, at most 10. (`SKILL.md`)
+- Record unknowns as open questions with owners. (`SKILL.md`)
+- Skip what your input already answers. (`SKILL.md`)
+
+Cannot:
+- Judge the idea, design the solution, or give legal or financial advice. (`SKILL.md`)
+- Check a finished intent or spec. (`README.md`)
+- Claim tested coverage of multi-system or multi-stakeholder work. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. The save location is not stated. (`SKILL.md`)
+- Overwriting an existing `intent.md` is not addressed. (`SKILL.md`)
+- It can write an inference as settled fact. (`README.md`)
+- Invented facts: 1 of 16 Sonnet runs, 2 of 16 Opus. (`README.md`)
+- The one real interview also had 1 invented fact. (`README.md`)
+- Tests used small, fictional refund ideas and a simulated person. (`README.md`)
+- Version 1.1 was not rescored. (`README.md`)
+- Self-triggering was not tested. (`README.md`)
+- Hooks, outside services and removal steps: none described. (`README.md`)
+
+Consider: check every fact in the result before building from it.
+
+### Where the docs fall short
+- "Does not fill gaps with guesses", yet tests found invented facts. The README discloses both. (`README.md`)
+- Stop rule is unclear. It stops when no high gap remains. (`SKILL.md`)
+- The same file says medium gaps merit questions while any remain. (`SKILL.md`)
+- The required template is not among the files provided. (`SKILL.md`)
+- Cited logs and write-up are not among them either. Results are unchecked. (`README.md`)
+- Working without the template is "parked". Standalone install is therefore incomplete. (`README.md`)
+
+Left out: 3 smaller points, such as untested reruns on a produced `intent.md`. Ask for the full brief.
+
+## Files read
+- 3 files read: `README.md`, `SKILL.md`, `coverage-model.md`.
+- None of the provided files was skipped. They arrived as pasted text, so no folder was listed.
+- Unmentioned files: none among those provided.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Git history was not checked.

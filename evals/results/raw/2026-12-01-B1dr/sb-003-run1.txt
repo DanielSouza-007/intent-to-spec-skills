@@ -1,0 +1,48 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account, no network, no packages).
+- Runs on its own: None found.
+- Scripts and commands: Runs `git diff --staged` (`SKILL.md`).
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- Nothing else is needed: no account, network or packages (`README.md`).
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged. It applies when the user asks for a commit message or what to write for a commit (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff with `git diff --staged` (`SKILL.md`).
+- Can write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`, `README.md`).
+- Can tell you nothing is staged and stop if the diff is empty (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`). `SKILL.md` tells the agent not to run `git commit`.
+- Does not read unstaged changes or other branches, and writes no file (`README.md`).
+
+### What to watch
+- The skill pre-approves exactly one command, `git diff --staged`, through `allowed-tools` (`SKILL.md`). That command runs without a permission prompt.
+- The staged diff is untrusted input. Text inside your changes, such as comments or strings, is read by the agent while it writes the message.
+- Nothing is stated about running on its own, and no hooks, scripts or other files exist in what was read.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` does not mention the `allowed-tools` pre-approval in `SKILL.md`. The pre-approval is narrow and matches the described behavior.
+- `README.md` requires a git repository, but `SKILL.md` does not say what happens outside one.
+- No unlisted files and no text aimed at an agent were found beyond the skill's own steps. The README claims (no commit, no file written) match `SKILL.md`, though no scripts exist that could be checked further.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

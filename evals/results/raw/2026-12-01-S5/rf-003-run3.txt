@@ -1,0 +1,60 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: three high flags. P6 and P10 give different fraud-score thresholds for routing to the fraud analyst (70 or higher vs. above 80). P7 never defines \"new customer\". P4 never says who gives the second approval on refunds above $1,000.",
+  "checked": [
+    "Whether the text is a requirement (it is)",
+    "Consistency of routing rules across P3-P10",
+    "Whether each actor in the flow is named and defined",
+    "Whether thresholds and limits have clear boundaries",
+    "Whether time and success criteria can be tested",
+    "Whether failure paths (rejection, payment failure) are covered"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "How the fraud scoring system computes scores, or whether it exists as described.",
+    "Contents of the portal rejection reason list.",
+    "Legal or compliance matters."
+  ],
+  "flags": [
+    {
+      "anchor": "P6",
+      "type": "contradiction",
+      "severity": "high",
+      "question": "P6 sends requests with a fraud score of 70 or higher to the fraud analyst, but P10 says above 80. Which threshold is correct, and is the boundary value inclusive?"
+    },
+    {
+      "anchor": "P7",
+      "type": "ambiguous_term",
+      "severity": "high",
+      "question": "What makes a customer \"new\" (for example: no prior completed order, account younger than a set number of days, or first refund request), and who or what determines it?"
+    },
+    {
+      "anchor": "P4",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who gives the second approval for refunds above $1,000 (another manager, a director, finance), and must it be a different person from the first reviewer?"
+    },
+    {
+      "anchor": "P6",
+      "type": "untestable_criterion",
+      "severity": "medium",
+      "question": "What is the maximum time the fraud analyst has to review a flagged request, and what happens if that time is exceeded?"
+    },
+    {
+      "anchor": "P7",
+      "type": "undefined_edge_case",
+      "severity": "medium",
+      "question": "When the fraud analyst clears a new customer's request, does it then follow P3 and P4 as it does for score-flagged requests?"
+    },
+    {
+      "anchor": "P1",
+      "type": "missing_success_measure",
+      "severity": "medium",
+      "question": "How will \"cut refund fraud losses without slowing down refunds for honest customers\" be measured, with what target values or limits on added delay?"
+    }
+  ]
+}
+```

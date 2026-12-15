@@ -1,0 +1,5 @@
+Goal: find the few gaps in this returns document that would make an agent build the wrong thing.
+
+Assumption: you are present, so Step 0 applies and I am not running automated.
+
+Before I show any findings: in a sentence or two, what do you expect is missing or risky in this document?

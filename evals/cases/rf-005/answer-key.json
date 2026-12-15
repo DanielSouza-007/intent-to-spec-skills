@@ -1,0 +1,21 @@
+{
+  "case": "rf-005",
+  "role": "dev",
+  "authorship": "ai-drafted",
+  "note": "Flaw list approved by Daniel 2026-10-28. Document text drafted by Claude.",
+  "flaws": [
+    {"id": "F1", "anchors": ["P3", "DOC"], "types": ["undefined_edge_case", "hidden_assumption"], "severity": "medium",
+     "description": "No rule for a customer with no email address, or an email that bounces."},
+    {"id": "F2", "anchors": ["P4"], "types": ["ambiguous_term"], "severity": "low",
+     "description": "'Real-time' is not defined."},
+    {"id": "F3", "anchors": ["P5", "DOC"], "types": ["missing_actor"], "severity": "low",
+     "description": "Messages 'are reviewed' but nobody is named who reviews them."},
+    {"id": "F4", "anchors": ["P2", "P6", "DOC"], "types": ["contradiction"], "severity": "high",
+     "description": "P2 lists four statuses. P6 adds a fifth, On hold."},
+    {"id": "F5", "anchors": ["P7"], "types": ["untestable_criterion", "ambiguous_term"], "severity": "medium",
+     "description": "'Easy to understand' cannot be checked as pass or fail."},
+    {"id": "F6", "anchors": ["DOC", "P1"], "types": ["missing_success_measure"], "severity": "medium",
+     "description": "No measure of whether the page reduces customer questions to support."}
+  ],
+  "clean_traps": ["P8"]
+}

@@ -1,0 +1,19 @@
+**Not ready:** there are high-severity gaps at P1/P8, P3 and P7. They cover what "complete" means, who may request a refund for an order, and repeat requests for the same item.
+
+1. **P1, P8 (high):** What makes a request "complete on the first try", given that the form already requires all four fields and rejects failed checks before a record exists?
+2. **P3 (high):** Who may submit a request for an order, and must the email address match the one on that order?
+3. **P7 (high):** What should happen when a request is submitted for an item that already has a refund record, including a Declined one?
+4. **P2, P3 (medium):** Must the item be one from the entered order, and does the customer pick it from a list or type it?
+5. **P6 (medium):** How and when is the customer told that the request was Approved or Declined, and do they see the decline note?
+6. **P2 (medium):** Must a customer who chooses "other" (or "defective") give any further detail, such as a description or photo?
+
+**Checked**
+- That the text is a requirements document.
+- P1–P8 for missing actors, undefined edge cases, ambiguous terms and contradictions.
+- Whether the goal in P1 and the measure in P8 can be tested.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Any existing order system, refund policy or legal requirements, such as consumer or privacy rules, that aren't in the document.

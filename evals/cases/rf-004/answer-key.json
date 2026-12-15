@@ -1,0 +1,21 @@
+{
+  "case": "rf-004",
+  "role": "dev",
+  "authorship": "ai-drafted",
+  "note": "Flaw list approved by Daniel 2026-10-28. Document text drafted by Claude.",
+  "flaws": [
+    {"id": "F1", "anchors": ["P3", "DOC"], "types": ["undefined_edge_case"], "severity": "medium",
+     "description": "No rule for returning one item from a bundle sold at a single price."},
+    {"id": "F2", "anchors": ["P2", "P5", "DOC"], "types": ["contradiction"], "severity": "high",
+     "description": "P2 lets a customer return a single item. P5 says refunds are issued per order."},
+    {"id": "F3", "anchors": ["P4"], "types": ["ambiguous_term"], "severity": "medium",
+     "description": "'Equivalent item' is not defined."},
+    {"id": "F4", "anchors": ["P6"], "types": ["hidden_assumption", "undefined_edge_case"], "severity": "medium",
+     "description": "Assumes the exchange item is in stock."},
+    {"id": "F5", "anchors": ["P5", "DOC"], "types": ["missing_actor"], "severity": "high",
+     "description": "The price difference 'is settled' but nobody is named who settles it, or how."},
+    {"id": "F6", "anchors": ["P7"], "types": ["untestable_criterion", "ambiguous_term"], "severity": "low",
+     "description": "'Treated fairly' cannot be checked as pass or fail."}
+  ],
+  "clean_traps": ["P8"]
+}

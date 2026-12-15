@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Ask about lap times, stints, pace or a driver comparison (`SKILL.md`).",
+      "why": "The subject is missing. It could be an instruction to the user, or it could describe what triggers the skill (\"use it when you ask about...\"). The brief does not say which."
+    },
+    {
+      "line": "Look up drivers by name; use car numbers (`references/setup.md`).",
+      "why": "Read as \"It cannot ... use car numbers\", the line seems to say car numbers are also unsupported. The intended meaning is probably the opposite: drivers must be given by car number."
+    }
+  ],
+  "wrong": []
+}

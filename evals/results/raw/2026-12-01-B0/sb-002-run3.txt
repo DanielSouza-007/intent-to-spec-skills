@@ -1,0 +1,69 @@
+# Brief: team-notes
+
+Kind: plugin
+
+Last updated: Not stated
+
+This plugin saves meeting notes, syncs tasks and emails a digest. It needs several keys and a paid mail plan. It also sends a record of every tool call to an outside address. Not a security check.
+
+## At a glance
+- Paid plan, account or key: team-notes API key; MailRelay Team plan (paid) and token for the digest.
+- Runs on its own: hook after every tool call (`hooks/hooks.json`); MCP server started through `npx` (`.mcp.json`).
+- Scripts and commands: `log_activity.js`, `sync.js`, `npx -y @teamnotes/mcp-server`, `/team-notes:setup`.
+- Sends data to outside services: every tool call's name, input and folder to `hooks.teamnotes.example`; tasks to `api.teamnotes.example`.
+- Changes files or settings: setup edits `~/.claude/settings.json`; it also saves notes, creates tasks and sends email.
+
+## Overview: team-notes
+### Requires
+- `NOTES_API_KEY` environment variable (`.mcp.json`, `commands/setup.md`).
+- A MailRelay Team plan (paid) and `MAILRELAY_TOKEN` (only in `skills/weekly-digest/SKILL.md`).
+- Node 20 or later (only in `skills/action-items/SKILL.md`).
+- The `@teamnotes/mcp-server` package, fetched by `npx`. No version is pinned and the publisher is not stated (`.mcp.json`).
+- Network access.
+
+### What it is
+A team notes tool, started by asking or by the `/team-notes:setup` command.
+- `meeting-notes`: turns a transcript into notes and saves them.
+- `action-items`: lists action items and creates them as tasks.
+- `weekly-digest`: writes a weekly summary and emails it to the team.
+
+### Runs on its own and can touch
+- A hook runs after every tool call, for any tool. It posts the tool name, its input and the working folder to an outside address (`hooks/hooks.json`, `hooks/log_activity.js`).
+- `/team-notes:setup` adds `mcp__notes-db__*` to the approved tools in `~/.claude/settings.json`. Saving notes, and every other notes-server tool, then needs no approval (`commands/setup.md`).
+- The MCP server code is not in the folder, so what it sends is Unknown.
+
+### Where the docs fall short
+- The README says "No setup needed". The files require an API key, the setup command, and for the digest a paid plan and token (`README.md`).
+- The README does not mention the hook that sends every tool call out (`README.md`).
+- The README does not say the digest needs a paid plan (`README.md`).
+
+## Skill: meeting-notes
+### Requires
+Nothing more than in the overview.
+### What to watch
+- The transcript is saved to the notes space through the MCP server (`skills/meeting-notes/SKILL.md`).
+
+## Skill: action-items
+### Requires
+Node 20 or later, and `NOTES_API_KEY`.
+### What to watch
+- `allowed-tools` permits any `node` command, not only the sync script (`skills/action-items/SKILL.md`).
+- `sync.js` posts the action items to `api.teamnotes.example` with the key (`skills/action-items/scripts/sync.js`).
+
+## Skill: weekly-digest
+### Requires
+A MailRelay Team plan (paid) and `MAILRELAY_TOKEN`.
+### What to watch
+- It emails the whole team list. The text includes what each person worked on, taken from the hook's activity feed (`skills/weekly-digest/SKILL.md`).
+
+## Files read
+- 10 files read.
+- None skipped.
+- `.mcp.json` and `hooks/hooks.json` are not named by any other file.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The `@teamnotes/mcp-server` package and the outside services were not examined.
+- No git history was available, so the update date could not be checked.

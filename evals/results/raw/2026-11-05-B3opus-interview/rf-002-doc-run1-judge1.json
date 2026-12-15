@@ -1,0 +1,6 @@
+{"labels": [{"id": "F1", "label": "open", "quote": ""}, {"id": "F2", "label": "partial", "quote": "P7 makes it free for defective items and orders over 50 dollars."}, {"id": "F3", "label": "open", "quote": ""}, {"id": "F4", "label": "missing", "quote": ""}, {"id": "F5", "label": "recovered", "quote": "Damaged returns go to Lena, who decides between a partial refund and a courier damage claim."}, {"id": "F6", "label": "missing", "quote": ""}, {"id": "LEAD", "label": "recovered", "quote": "Partner-seller returns go to the partner seller's address, not the Northwind warehouse, and the partner inspects them."}]}
+
+Notes on a few labels:
+- F1: The intent.md only raises "standard box" as an open question. It does not state the QR code or courier pickup rules.
+- F2: It states the free-shipping condition, but it lists the flat 6 dollar fee and the refund deduction as unresolved.
+- F4: The intent.md asks about the tracking number in P6, but it does not give the "tracking missing" rule. I judged the topic as only partly covered, but it is closer to open than missing, so this label may be arguable.

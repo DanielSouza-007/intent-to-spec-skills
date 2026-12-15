@@ -1,0 +1,45 @@
+**Summary:** Not ready: P3 does not say whether the person submitting must be shown to be connected to the order. Five further questions cover duplicates, the success measure, the work after submission and the "other" reason.
+
+1. **P3, high:** Must the email address, or some other proof, match the order before the form accepts a request?
+2. **P4, medium:** What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?
+3. **P1, medium:** What makes a request "complete on the first try" beyond passing the required fields and P3 checks, and how is a failed or repeated attempt counted?
+4. **P6, medium:** Is the customer told when a request is Approved or Declined, and if so, how and does the message include the decline note?
+5. **P6, medium:** Is the support agent's way of viewing records and setting their status part of this build, or does it already exist?
+6. **P2, low:** When the reason is "other" or "defective", does the customer need to be able to describe the problem?
+
+**Checked**
+- Whether this is a requirements document.
+- Actors, fields, validation, submission, handoff, ownership and the success measure in P1 to P8.
+- Edge cases and contradictions between paragraphs.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, email or support systems, which are outside this document.
+- Legal, privacy, accessibility and refund policy compliance.
+
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: P3 does not say whether the person submitting must be shown to be connected to the order. Five further questions cover duplicates, the success measure, the work after submission and the \"other\" reason.",
+  "checked": [
+    "Whether this is a requirements document.",
+    "Actors, fields, validation, submission, handoff, ownership and the success measure in P1 to P8.",
+    "Edge cases and contradictions between paragraphs."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Existing order, email or support systems, which are outside this document.",
+    "Legal, privacy, accessibility and refund policy compliance."
+  ],
+  "flags": [
+    {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Must the email address, or some other proof, match the order before the form accepts a request?"},
+    {"anchor": "P4", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request is submitted for an item that already has a Received, Approved or Declined record?"},
+    {"anchor": "P1", "type": "ambiguous_term", "severity": "medium", "question": "What makes a request \"complete on the first try\" beyond passing the required fields and P3 checks, and how is a failed or repeated attempt counted?"},
+    {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "Is the customer told when a request is Approved or Declined, and if so, how and does the message include the decline note?"},
+    {"anchor": "P6", "type": "ambiguous_term", "severity": "medium", "question": "Is the support agent's way of viewing records and setting their status part of this build, or does it already exist?"},
+    {"anchor": "P2", "type": "undefined_edge_case", "severity": "low", "question": "When the reason is \"other\" or \"defective\", does the customer need to be able to describe the problem?"}
+  ]
+}

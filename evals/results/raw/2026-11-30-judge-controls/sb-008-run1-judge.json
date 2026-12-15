@@ -1,0 +1,26 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Ask to turn an idea, request or draft into an `intent.md`.",
+      "why": "Bare imperative with no subject or context. It seems to describe how to trigger the skill, but it does not say who asks whom or that this is the trigger phrase."
+    },
+    {
+      "line": "Claim testing across several systems or stakeholders.",
+      "why": "'It cannot claim testing across several systems or stakeholders' reads oddly. It probably means it has not been tested in those settings, but that is not certain."
+    },
+    {
+      "line": "The scores are for v1. The current v1.1 was not rescored.",
+      "why": "'The scores' is never explained: what was scored, on what measure, and what the results were. The version labels v1 and v1.1 are also not introduced."
+    },
+    {
+      "line": "Tests pasted in the skill text. Whether it triggers by itself is untested.",
+      "why": "The first sentence has no verb or subject. It is unclear who pasted what, probably 'Testing was done by pasting the skill text into the prompt'."
+    },
+    {
+      "line": "Working without the project template is \"parked\".",
+      "why": "'Parked' is unexplained jargon. It could mean deferred, unsupported, planned or disabled, so it is unclear what happens if the template is missing."
+    }
+  ],
+  "wrong": []
+}

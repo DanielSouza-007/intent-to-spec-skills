@@ -1,0 +1,49 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network, no packages.
+- Runs on its own: None found. `SKILL.md` runs only when the user asks for a commit message.
+- Scripts and commands: `git diff --staged`, the only command allowed (`SKILL.md`).
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` forbids `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- Nothing else (`README.md`).
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged (`README.md`, `SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff and suggest one message. The message has a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Can stop and say nothing is staged if the diff is empty (`SKILL.md`).
+- Cannot commit; you copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write any file (`README.md`).
+
+### What to watch
+- It reads your whole staged diff, so anything staged, including secrets, enters the session (`SKILL.md`).
+- The staged diff is untrusted text. Comments or strings inside it could be aimed at the agent. The files give no guard against this.
+- `SKILL.md` pre-approves `Bash(git diff --staged)` through `allowed-tools`, so that command runs without a prompt.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- The README and `SKILL.md` agree on every point I compared: staged diff only, no commit, no file written.
+- `README.md` does not mention the pre-approved command in `SKILL.md`, but the command matches what the README describes.
+- No unmentioned files and no text aimed at an agent were found.
+- No release or update date appears in either file.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

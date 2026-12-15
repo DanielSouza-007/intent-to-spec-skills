@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong with returns today, and for whom? For example, are refunds slow, are shipping costs charged wrongly, or are returns getting lost between the courier counter and the warehouse? Your draft describes how returns should work, but the intent needs to start from the problem it fixes."
+  },
+  {
+    "role": "Person",
+    "text": "I don't have a specific problem list to give you. I wrote this down to get the steps clear, and I haven't pinned down which of those problems is the worst or how often each one happens. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned some sellers ship straight from their own place. When an item from one of those orders is returned, where should it go: to the Northwind warehouse, back to that seller, or are you not sure yet? And should this intent cover those returns or leave them for later?"
+  },
+  {
+    "role": "Person",
+    "text": "Those returns should go back to the partner seller's address, not our warehouse, and the partner inspects them. As for whether this document should cover them or leave them for later, I haven't decided."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When an item is inspected and recorded as damaged, should the refund still go out automatically once inspection is complete (P8), or should it wait until the escalation from P6 is resolved? And who handles that escalation?"
+  },
+  {
+    "role": "Person",
+    "text": "Damaged returns go to Lena, our warehouse supervisor. She decides between a partial refund and a courier damage claim. I haven't decided whether the refund waits for that decision."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Since there's no single problem to fix yet, what do you want to exist when this work is done? For example, a written returns process that staff and partner sellers follow, software changes such as return records, refund rules or label generation, or both? And if software, which system does it change today: your order or e-commerce platform, a warehouse tool, or something not yet chosen?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I'd mainly like a clear written process people can follow, but I don't know yet whether it needs software changes or which system we'd change."
+  }
+]

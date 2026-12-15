@@ -1,0 +1,55 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (stated in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext`, from the poppler tools. Version: Not stated. (`README.md`)
+- The `mv` command (only in `SKILL.md`). (`SKILL.md`)
+- No account and no network. (`README.md`)
+- Operating system: Not stated. (`README.md`)
+
+### What it is
+- Sorts invoice PDFs into one folder per month. (`README.md`)
+- Start it by asking to sort or file invoices. (`SKILL.md`)
+
+### Can / Cannot
+Can:
+- Read each PDF's invoice date from a folder you choose. (`SKILL.md`)
+- Move each file into a `YYYY-MM` folder. (`SKILL.md`)
+- Skip files with no date and list them. (`SKILL.md`)
+
+Cannot:
+- Read scanned images. (`README.md`)
+- The README says it does not delete any file. (`README.md`)
+
+### What to watch
+- `pdftotext` and `mv` are pre-approved in `allowed-tools`. (`SKILL.md`)
+- The `mv` approval covers any arguments, not only invoice folders. (`SKILL.md`)
+- It moves your files. The steps ask for the folder, but no final confirmation. (`SKILL.md`)
+- Handling of two files with the same name: Not stated. (`SKILL.md`)
+- Undoing a sort: Not stated. (`README.md`)
+- PDF text is outside input that the agent reads. (`SKILL.md`)
+- Remove it by deleting `invoice-sorter` from `.claude/skills/`. (`README.md`)
+
+Consider: `mv` can overwrite a file with the same name. Try it on a copy first.
+
+### Where the docs fall short
+- The README says no file is deleted. The steps include no guard against `mv` overwriting one. (`README.md`, `SKILL.md`)
+- Creating the month folder is not described. `allowed-tools` does not pre-approve `mkdir`. (`SKILL.md`)
+
+## Files read
+- Five files read: `README.md`, `SKILL.md`, `CHANGELOG.md`, `examples/sample-run.md`, `LICENSE`.
+- None of the supplied files were skipped.
+- `CHANGELOG.md`, `examples/sample-run.md` and `LICENSE` are not mentioned by `SKILL.md` or `README.md`. They hold version history, a sample run and the MIT licence.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The files came as pasted text. No folder or git history was checked.

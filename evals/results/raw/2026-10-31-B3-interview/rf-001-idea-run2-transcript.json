@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund, and how do you know it is a real problem (for example, support ticket counts, refund request volume, or complaints)?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not have exact numbers on that. We get a lot of refund-related support emails, and that is what made me want to fix it. I have not pulled the ticket counts. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Today, how does a customer ask for a refund after their order arrives, and what goes wrong in that process?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers email support, as far as I know. I have not mapped out the exact steps, and I do not know where it breaks down beyond the volume of emails."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. How do they affect refunds - for example, who can ask for the refund (the buyer or the recipient), and who receives the money?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can ask for the refund. It is paid to them as store credit, not back to the buyer's card."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What rules decide whether a refund is allowed today (for example, a time limit after delivery, item condition, or reasons that are not accepted), and is there a written policy?"
+  },
+  {
+    "role": "Person",
+    "text": "The window is 30 days from delivery. The item has to be in reasonable condition, meaning unused with original tags and packaging, and opened electronics count as used. I am not sure how much of that is written down in one place."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who gets the refund decision and processes it today (for example, a support agent decides by hand), and should the online request be approved automatically by the rules you described or still be reviewed by a person?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every refund request. Tom, our finance clerk, then issues the money in the payment system. I have not decided whether online requests should still go through Priya."
+  }
+]

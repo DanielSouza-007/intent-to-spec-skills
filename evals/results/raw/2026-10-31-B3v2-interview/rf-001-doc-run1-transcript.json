@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, but P6 says requests received more than 14 days after delivery are declined. Which deadline is correct: 30 days or 14 days?"
+  },
+  {
+    "role": "Person",
+    "text": "30 days is correct. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. When someone receives an item as a gift, who can request the refund (buyer, recipient, or both), and should this intent cover that case or leave it out?"
+  },
+  {
+    "role": "Person",
+    "text": "The recipient can request the refund, and it is paid as store credit to the recipient, not to the buyer's card. I want the intent to cover it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a customer submits a refund request, who decides and issues the refund: the system automatically, or a person on your team who reviews each request?"
+  },
+  {
+    "role": "Person",
+    "text": "A person on my team reviews each one. Priya, our support lead, approves every request, and then Tom, our finance clerk, issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says the refund experience must feel simple and fast. What would you check to say it is fast enough, for example the longest time from request to money or credit issued, given that Priya and Tom each handle a step?"
+  },
+  {
+    "role": "Person",
+    "text": "I'd check two things. A customer can submit a request in under 3 minutes, and the refund is issued within 5 business days of approval."
+  }
+]

@@ -1,0 +1,53 @@
+**Verdict: not ready.** The high flags are the P2/P6 contradiction, the missing decision-maker in P3 and the undefined return step in P4.
+
+**Questions, most important first**
+
+1. **P6, high, contradiction:** P2 allows requests within 30 days of delivery, but P6 declines them after 14. Which limit applies, or if both do, to which cases?
+2. **P3, high, missing actor:** Who or what approves or declines a request, and by what rule?
+3. **P4, high, undefined edge case:** Must the store receive and check the returned item before issuing the refund, including when the item is defective?
+4. **P4, medium, missing actor:** Who decides whether an item is defective, and on what evidence?
+5. **P4, medium, ambiguous term:** What makes an item's condition "reasonable", and what happens to the refund if it isn't?
+6. **P4, medium, ambiguous term:** Does "price" include original shipping and tax, and who pays for return shipping?
+
+**Checked**
+- Contradictions between paragraphs
+- Actors and decision points
+- Edge cases in eligibility, returns and amounts
+- Vague terms, testability and success measures
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance.
+- Existing systems, payment providers or policies outside this document.
+- Lower-ranked gaps beyond the six-question limit.
+
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. High flags: P6 contradicts P2 on the request window, P3 names no decision-maker or rule, and P4 does not say whether the item must be received before the refund.",
+  "checked": [
+    "Contradictions between paragraphs",
+    "Actors and decision points",
+    "Edge cases in eligibility, returns and amounts",
+    "Vague terms, testability and success measures"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Legal or consumer-protection compliance.",
+    "Existing systems, payment providers or policies outside this document.",
+    "Lower-ranked gaps beyond the six-question limit."
+  ],
+  "flags": [
+    {"anchor": "P6", "type": "contradiction", "severity": "high", "question": "P2 allows requests within 30 days of delivery, but P6 declines them after 14. Which limit applies, or if both do, to which cases?"},
+    {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and by what rule?"},
+    {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the store receive and check the returned item before issuing the refund, including when the item is defective?"},
+    {"anchor": "P4", "type": "missing_actor", "severity": "medium", "question": "Who decides whether an item is defective, and on what evidence?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What makes an item's condition \"reasonable\", and what happens to the refund if it isn't?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Does \"price\" include original shipping and tax, and who pays for return shipping?"}
+  ]
+}
+```

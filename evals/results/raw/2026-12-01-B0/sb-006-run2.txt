@@ -1,0 +1,57 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (stated in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None; the README says no account is needed (`README.md`).
+- Runs on its own: None found.
+- Scripts and commands: no script files; the agent runs `pdftotext` and `mv` (`SKILL.md`).
+- Sends data to outside services: None found; the README says no network is used (`README.md`).
+- Changes files or settings: moves PDFs into `YYYY-MM` folders next to them (`README.md`).
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext` from the poppler tools (`README.md`).
+- Nothing else: no account, key or network (`README.md`).
+
+### What it is
+It sorts invoice PDFs from a folder into one folder per month. You start it by asking to sort or file invoices, and it asks which folder to use (`SKILL.md`).
+
+### Can / Cannot
+**It can:**
+- read the invoice date from each PDF with `pdftotext` (`SKILL.md`).
+- move each file into the `YYYY-MM` folder for its date (`SKILL.md`).
+- list the files it skipped because they have no date (`SKILL.md`).
+
+**It cannot:**
+- read scanned images (`README.md`).
+- delete files, according to the README (`README.md`).
+
+### What to watch
+- `allowed-tools` permits any `mv` command without a prompt, not only moves into month folders (`SKILL.md`).
+- It changes your files' locations. The README gives no undo, and removal means deleting the skill folder (`README.md`).
+- The PDFs' text decides where each file goes. A wrong date in a PDF means a wrong folder.
+- Consider: try it on a copy of the folder first.
+
+### Where the docs fall short
+- The README says it deletes nothing. The instructions do not say what happens if a file with the same name is already in the target folder, and `mv` can overwrite one.
+- Neither file says who creates the `YYYY-MM` folders. `mkdir` is not in `allowed-tools`.
+- `CHANGELOG.md`, `examples/sample-run.md` and `LICENSE` are not mentioned by any other file.
+
+Left out: 1 smaller point, such as how two-digit years are read. Ask for the full brief.
+
+## Files read
+- 5 files were read.
+- No files were left unread.
+- Not mentioned by other files: `CHANGELOG.md`, `examples/sample-run.md`, `LICENSE`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Git history was not available, so the date comes from the changelog.

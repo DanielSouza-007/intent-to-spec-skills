@@ -1,0 +1,42 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants a refund after their order arrives, and how do you know it is a real problem (for example, volume of requests, cost of handling them, or complaints)?"
+  },
+  {
+    "role": "Person",
+    "text": "Right now customers have to email support to ask for a refund. I don't have exact numbers on volume, cost or complaints. I haven't pulled them together yet. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. Is that part of this work, and if so, what goes wrong when a refund is for a gift (for example, who is allowed to ask for it, and who gets the money)?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient can request the refund. It's paid as store credit to the recipient, not to the buyer's card. I haven't decided yet whether gifts are part of this first version."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What time window do customers have to request a refund after their order arrives, and are there any items or order types that are not refundable (for example, final sale or digital goods)?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers have 30 days from delivery. I haven't decided yet on non-refundable items like final sale or digital goods."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who approves a refund request today, and should the online version approve it automatically or send it to a person for review?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, approves every refund request. I haven't decided whether the online version should approve any of them automatically."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For a normal order that is not a gift, how should the refund be paid: back to the original payment method, or as store credit?"
+  },
+  {
+    "role": "Person",
+    "text": "Back to the card they paid with. If part of the order was paid with store credit, that part goes back as store credit."
+  }
+]

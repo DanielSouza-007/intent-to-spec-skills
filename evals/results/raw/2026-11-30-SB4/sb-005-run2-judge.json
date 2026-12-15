@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Headings should be found by type size, but the script outputs only plain text (`SKILL.md`, `convert.sh`).",
+      "why": "It is unclear who says headings 'should' be found by type size. It could be a claim made in SKILL.md, a recommendation by the brief's author, or an expected behaviour. 'Type size' is also loose shorthand, probably meaning font size in the PDF."
+    },
+    {
+      "line": "Five documentation skills, each copied into `.claude/skills/` (`README.md`). Their descriptions match them to your requests.",
+      "why": "'Their descriptions match them to your requests' is compressed. It most likely means Claude picks a skill when your request matches its description, but it could also be read as saying the descriptions are accurate."
+    }
+  ],
+  "wrong": []
+}

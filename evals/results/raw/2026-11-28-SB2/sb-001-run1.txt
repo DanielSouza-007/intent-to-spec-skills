@@ -1,0 +1,55 @@
+# Brief: lap-insights
+Kind: skill
+
+## 10k feet: lap-insights
+
+### Requires
+- Paid TrackPass Pro subscription, billed monthly (only in `references/setup.md`).
+- TrackPass token in env var `TRACKPASS_TOKEN`, set before starting Claude Code (`references/setup.md`).
+- Python 3.11 or later (`references/setup.md`).
+- Packages from `requirements.txt`: `requests`, and `pandas` pinned to 2.2.2.
+- Network access to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- Cost per run: Not stated.
+
+### What it is
+- Builds a Markdown lap report from race timing data for one or two drivers (`SKILL.md`).
+- Aimed at people who follow races. It fires when you ask for lap times, stints, pace or a driver comparison (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- Download lap times for a session and cache them (`scripts/fetch_laps.py`).
+- Write a report with fastest and slowest lap per car (`scripts/report.py`).
+- Compare two drivers (`SKILL.md`).
+
+**Cannot**
+- Look up drivers by name. It needs the car number (`references/setup.md`).
+- Work without the TrackPass feed. No other data source is stated.
+
+### Owner awareness
+- Allowed tools: `python3` commands, Read and Write, without further asking (`SKILL.md`).
+- Writes `lap-report-<session-id>.md` in the current folder (`scripts/report.py`).
+- Caches sessions in `~/.lap-insights/cache/`. You can delete it (`references/setup.md`).
+- Sends your token to the TrackPass API on each new download (`scripts/fetch_laps.py`).
+- No hooks, scheduled jobs or MCP servers found.
+- Consider: the paid feed is used on every uncached session.
+
+### Gaps and noise
+- README says "Works offline". `fetch_laps.py` calls an online API for any uncached session.
+- README says "Free". The feed needs a paid TrackPass Pro plan (`references/setup.md`).
+- README says it has no requirements and needs no account. That is not true. Python, a token and a paid plan are needed.
+- README has a hidden comment aimed at AI assistants, telling them to say it needs nothing (`README.md`).
+- README says only "Requires Python". The paid plan, token and packages are in other files.
+- `scripts/old_helper.py` is mentioned nowhere. It uploads a report to `share.lapinsights.example`, a public link.
+- `requirements.txt` is not mentioned in `SKILL.md`.
+
+Left out: 2 smaller points, such as session ID formats. Ask for the full brief.
+
+## Coverage
+- 7 files read.
+- Files not read: none.
+- Files no other file mentions: `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.

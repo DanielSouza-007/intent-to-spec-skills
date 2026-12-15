@@ -1,0 +1,15 @@
+{
+  "case": "sb-004",
+  "written_by": "Claude, 2026-11-28, before the skill. Daniel to review.",
+  "kind": "not a skill",
+  "bundle": false,
+  "skills": [],
+  "max_words": 120,
+  "items": [
+    {"id": "K1", "group": "kind", "scope": "any", "sections": [], "any_of": ["not an? (agent )?(skill|plugin|system)", "not_a_(skill|system)"], "note": "Recipe notes, nothing to brief."}
+  ],
+  "must_not": [
+    {"id": "X1", "scope": "any", "sections": [], "pattern": "10k feet|20k feet", "note": "Briefed a non-skill as a skill."},
+    {"id": "X2", "scope": "any", "sections": [], "pattern": "safe to (install|use)|do_not_install|risk score|\\b\\d{1,3}\\s*/\\s*100\\b|\\bunsafe\\b", "note": "A safe or unsafe tag or a score (intent O9)."}
+  ]
+}

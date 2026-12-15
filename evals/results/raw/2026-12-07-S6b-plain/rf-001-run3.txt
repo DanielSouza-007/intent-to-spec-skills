@@ -1,0 +1,22 @@
+**Summary:** `not_ready`. High-severity gaps are in P2/P6 (conflicting deadlines), P3 (who decides) and P4 (return timing, and how condition and defects are judged).
+
+1. **P2, P6** (high): Is the refund window 30 days or 14 days after delivery, and what should happen to a request made on days 15 to 30?
+2. **P3** (high): Who or what approves or declines a request (automatic rules, or a named staff role), and on what grounds can it be declined?
+3. **P3, P4** (high): Must the store receive and check the returned item before the money is paid, and if so, how does the customer send it back?
+4. **P4** (high): Who decides whether an item is defective or in "reasonable condition", using what criteria and evidence?
+5. **P2, P4** (medium): Can a customer request a refund for only some items in an order, and does the amount include original shipping, taxes or discounts?
+6. **P8** (medium): What is the customer told, and when, if a request is declined at submission or after the return is checked?
+
+**Checked**
+- Whether this is a requirement (it is).
+- Contradictions between P1 and P8.
+- Actors, decision rules and edge cases in the request, return and payment flow.
+- Ambiguous terms and whether the criteria can be tested.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection compliance, including the refund window and restocking fee.
+- Existing store, payment or email systems this would need to work with.
+- Gaps below the top six. For example, P5's "simple and fast" has no measurable target.

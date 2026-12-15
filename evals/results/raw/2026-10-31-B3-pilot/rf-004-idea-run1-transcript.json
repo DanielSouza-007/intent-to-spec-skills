@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What problem happens today when a customer wants to return part of an order or swap an item - for example, do they have to contact support, cancel the whole order, or is it not possible at all?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know the full picture of how it works today. I only know that I want customers to be able to return one item or swap it, without having to deal with the whole order. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story - what should happen with sale items: are they not returnable, not swappable, or handled by different rules?"
+  },
+  {
+    "role": "Person",
+    "text": "Sale items can't be swapped or refunded at all. Once it's a final sale, it's final."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Is there a time limit on returns and swaps, for example a number of days after delivery, and what is it?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided on a time limit yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who will use this: do customers start the return or swap themselves in the app or website, or does support staff do it for them?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers are the ones who should be able to do it, that's what I wrote. I have not decided exactly where they start it, or whether support can start it for them too."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does it cost you today when customers cannot return or swap one item, for example lost sales, support tickets, or whole-order cancellations, and do you have any numbers or examples that show it?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not have numbers on that. I have not tracked lost sales or support tickets from this, so I can't give you a cost."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer swaps an item, what can they swap it for - the same product in another size or color only, or any other item, and what happens if the new item costs a different amount?"
+  },
+  {
+    "role": "Person",
+    "text": "Only the same product in a different size or color. If the new item costs a different amount, support settles it: we email a payment link if the customer owes money, or send a partial refund if we owe them."
+  }
+]

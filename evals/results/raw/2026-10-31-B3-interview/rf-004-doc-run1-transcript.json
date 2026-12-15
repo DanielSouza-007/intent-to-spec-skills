@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P3 says bundles exist but gives no rule, so when a customer returns one item from a bundle sold at a single price, how should the refund amount be worked out (for example, split the bundle price by each item's separate list price, split it equally, or not allow partial returns of a bundle)?"
+  },
+  {
+    "role": "Person",
+    "text": "Partial returns of a bundle are allowed. The refund is the returned item's share of the bundle price, based on the items' list prices. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are different. When a customer returns a sale item, or an item from a bundle that was bought on sale, how should the refund be worked out?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale cannot be refunded or exchanged at all, so there is no refund amount to work out. I have not decided anything else about other kinds of sale pricing."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today for orders with more than one item, and who is affected (for example customers must return the whole order, or staff refund by hand), and do you have any evidence of how often it happens?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have numbers on that, and I haven't written down what goes wrong today. I can't tell you how often it happens or who it affects most."
+  }
+]

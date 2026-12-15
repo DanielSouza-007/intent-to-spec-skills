@@ -1,0 +1,11 @@
+{"labels": [
+{"id": "F1", "label": "recovered", "quote": "Maria, the finance director, gives the second approval above $1,000 (document owner)."},
+{"id": "F2", "label": "recovered", "quote": "The fraud-review score threshold is 70 or higher. The \"above 80\" in P10 was a typo (document owner)."},
+{"id": "F3", "label": "missing", "quote": ""},
+{"id": "F4", "label": "recovered", "quote": "A new customer is one whose first order was less than 60 days ago (document owner)."},
+{"id": "F5", "label": "recovered", "quote": "Refund fraud losses fall by 30% within 6 months."},
+{"id": "F6", "label": "recovered", "quote": "The analyst reviews each flagged request within 1 business day."},
+{"id": "LEAD", "label": "recovered", "quote": "Customers who returned more than 50% of their orders over 90 days go to the fraud analyst regardless of score (document owner)."}
+]}
+
+Correction on F5: the intent.md also states the second part ("90% of honest refunds are approved within 2 business days"), so F5 is fully recovered; the quote above shows the first half and the second is in the same Success measures list.

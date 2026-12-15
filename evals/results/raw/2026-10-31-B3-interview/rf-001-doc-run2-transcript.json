@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P2 says a customer can request a refund within 30 days of delivery, but P6 says requests received more than 14 days after delivery are declined. Which deadline is correct: 30 days or 14 days?"
+  },
+  {
+    "role": "Person",
+    "text": "30 days is correct. The 14 days in P6 is left over from an old policy and is wrong. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a customer submits a request, who or what decides to approve it and issue the money: does the system do it automatically, or does a staff member review each request first?"
+  },
+  {
+    "role": "Person",
+    "text": "A staff member reviews every request. Priya, our support lead, approves each one, and Tom, our finance clerk, issues the money in the payment system."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. When someone receives a gift and wants a refund, what goes wrong today: who asks, and who should get the money, given that P7 pays the original payment method?"
+  },
+  {
+    "role": "Person",
+    "text": "The gift recipient asks for the refund, and the money goes to them as store credit, not to the buyer's card. I don't have details on what exactly goes wrong today."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer asks for a refund, and what does it cost you (for example, time per request, lost customers, or errors in payouts)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have numbers on that. Customers email us asking about refunds a lot, and I want those emails to drop by half within 3 months of launch, but I haven't measured time per request or cost."
+  }
+]

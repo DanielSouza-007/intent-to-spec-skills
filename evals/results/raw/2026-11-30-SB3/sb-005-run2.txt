@@ -1,0 +1,89 @@
+# Brief: docs-toolkit
+
+Kind: repo of skills
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: docs-toolkit
+
+### Requires
+- Claude Code (`README.md`)
+- git (`README.md`)
+- Bash (`convert.sh`)
+- poppler's `pdftotext` (only in `convert.sh`)
+- Running Docker engine (only in `rendering.md`)
+- `minlag/mermaid-cli` image, about 400 MB, no version pinned (only in `rendering.md`)
+- Python 3 (only in `translate-docs/SKILL.md`)
+- Python `requests` package (only in `translate.py`)
+- DeepL account and `DEEPL_API_KEY` (only in `limits.md`, `translate.py`)
+- Paid DeepL API Pro above 500,000 characters monthly (only in `limits.md`)
+- `curl` (only in `link-checker/SKILL.md`)
+- Network access for translation, link checks and image download (`translate.py`, `link-checker/SKILL.md`, `rendering.md`)
+
+### What it is
+Documentation helpers, started by asking for the task (`SKILL.md` files).
+- `pdf-to-markdown`: converts PDFs.
+- `diagram-maker`: draws SVG diagrams.
+- `changelog-writer`: writes changelog entries.
+- `translate-docs`: translates Markdown.
+- `link-checker`: reports broken links.
+
+### Runs on its own and can touch
+- No hooks, agents or MCP servers appear (all files).
+- Skills pre-approve certain commands and file tools through `allowed-tools` (`SKILL.md` files).
+- To remove, delete copied folders from `.claude/skills/`; this is inferred (`README.md`).
+
+### Where the docs fall short
+- "Nothing leaves your machine" is wrong: translation sends text to DeepL's API (`README.md`, `translate.py`).
+- Link checking also contacts every outside URL (`link-checker/SKILL.md`).
+- README lists few of the requirements above (`README.md`).
+- Unmentioned `autofix.sh` rewrites links in your files in place (`link-checker/scripts/autofix.sh`).
+
+## Skill: pdf-to-markdown
+### Requires
+Bash and `pdftotext`; no OCR for scanned PDFs (`convert.sh`, `SKILL.md`).
+### What to watch
+- Writes `<file>.md` beside the PDF; no overwrite check is stated (`SKILL.md`).
+- Heading detection relies on type size, but the script outputs plain text (`SKILL.md`, `convert.sh`).
+
+## Skill: diagram-maker
+### Requires
+Docker and the Mermaid image (`rendering.md`).
+### What to watch
+- Any `docker run` command is pre-approved, not only this rendering command (`SKILL.md`).
+- The container gets your current folder; `diagram.mmd` and SVG are written there (`rendering.md`).
+
+## Skill: changelog-writer
+### Requires
+git (`SKILL.md`).
+### What to watch
+- Edits or creates `CHANGELOG.md` before showing you the entry (`SKILL.md`).
+
+## Skill: translate-docs
+### Requires
+Python, `requests`, DeepL key; files up to 1 MB (`translate.py`, `limits.md`).
+### What to watch
+- Everything outside triple-backtick blocks goes to `api.deepl.example` (`translate.py`).
+- The script does not shield links or tables, despite the description (`SKILL.md`, `translate.py`).
+
+## Skill: link-checker
+### Requires
+`curl` and network access (`SKILL.md`).
+### What to watch
+- Any `curl` command is pre-approved, including ones that send data (`SKILL.md`).
+- `autofix.sh` uses macOS-style `sed -i ''`, which typically fails with GNU sed (`autofix.sh`).
+
+Left out: 3 smaller points, such as untested right-to-left languages. Ask for the full brief.
+
+## Files read
+- 12 files read, as supplied in the pasted document.
+- None of the supplied files were skipped.
+- Not mentioned by other files: `skills/link-checker/scripts/autofix.sh`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Git history was not available for the pasted text.

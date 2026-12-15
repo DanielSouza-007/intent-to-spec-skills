@@ -1,0 +1,50 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None (`README.md` says no account, no network, no packages).
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, pre-approved in `SKILL.md` through `allowed-tools`. No script files.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, used inside a git repository (`README.md`).
+- Nothing else (`README.md`).
+
+### What it is
+A single skill that reads your staged changes and suggests a commit message (`SKILL.md`). The `SKILL.md` description says to use it when the user asks for a commit message or what to write for a commit.
+
+### Can / Cannot
+- Can run `git diff --staged` and read the result (`SKILL.md`).
+- Can write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`, `README.md`).
+- Can tell you nothing is staged and stop, if the diff is empty (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write files (`README.md`).
+
+### What to watch
+- The only tool access it grants is `Bash(git diff --staged)` (`SKILL.md`).
+- The staged diff is untrusted input. Text inside your changed files, such as comments or strings, becomes part of what the agent reads. `SKILL.md` has no instruction for handling that. Not stated.
+- Nothing runs on its own. The skill only acts when asked for a commit message (`SKILL.md`).
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`). Removal from other install locations is Not stated.
+
+### Where the docs fall short
+- `README.md` and `SKILL.md` agree on every point I could compare. I found no claim the files fail to back.
+- `README.md` says "no network", but `SKILL.md` does not say this. The claim holds only because `allowed-tools` lists just one git command. A different session setting could still permit other tools. Not stated.
+- No text aimed at an agent was found.
+- No unmentioned files were found. Only two files were provided.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

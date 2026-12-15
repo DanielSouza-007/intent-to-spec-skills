@@ -1,0 +1,51 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network and no packages are needed.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it does not write or send anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only, according to `README.md`. No account, network or packages.
+- Nothing is stated about versions or operating systems.
+
+### What it is
+- A single skill that turns rough pasted notes into a short standup update (`SKILL.md`).
+- It is licensed under MIT, with "Example Author" as copyright holder (`LICENSE`).
+
+### Can / Cannot
+- Can: read the notes the user pastes and return three lists, Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Cannot or will not: add items that are not in the notes (`SKILL.md`). It does not write or send anything (`README.md`).
+
+### What to watch
+- The only input is the text the user pastes. `SKILL.md` gives no steps that read other files, run commands or call outside services.
+- `SKILL.md` has no tool restrictions field. The no-network and no-write claims in `README.md` come from the instructions and are not enforced by any setting.
+- Nothing runs on its own. No hooks, scripts or scheduled tasks appear in the files.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`). Nothing is stated about a user-level install or leftover settings.
+
+### Where the docs fall short
+- `README.md` says it does not write anything, but the skill does produce a written update in the chat. The README seems to mean it does not write files or send messages. This is a loose wording, not a conflict in behavior.
+- `examples/week.md` and `LICENSE` are not mentioned by any other file. `examples/week.md` is plain example notes with no instructions, and `SKILL.md` does not point to it.
+- No text in the files is aimed at an agent beyond the skill's own steps.
+- No release date, version or changelog is given.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All files were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

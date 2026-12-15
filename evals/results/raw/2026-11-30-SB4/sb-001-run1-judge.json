@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Its report script cannot calculate stints, time lost or the gap between drivers (`scripts/report.py`).",
+      "why": "\"Time lost\" is not defined. It could mean time lost in pit stops, in traffic, against a reference lap, or against the other driver, so it is not clear what the script fails to calculate. The same undefined term appears in the README line about the slowest stint."
+    }
+  ],
+  "wrong": []
+}

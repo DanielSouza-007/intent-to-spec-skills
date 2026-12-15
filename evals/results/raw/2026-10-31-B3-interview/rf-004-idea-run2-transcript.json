@@ -1,0 +1,34 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item, and who handles it now (for example support staff by hand, or not at all)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have that written down, so I can't say exactly what goes wrong today or who handles it. I'd have to check how support deals with these requests now. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. What is different about them, for example are they not returnable, not swappable, or handled under other rules?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do customers see and manage their orders today (for example a website account page, an app, or only by email with support), and is that where they should start a return or swap?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know how customers manage their orders today, and I haven't decided where returns or swaps should start. I'd have to check that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What is the main reason you want this, for example customers complain, support is overloaded, or you are losing sales, and how do you know?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have that written down, so I can't say what the main reason is or how I know. I haven't decided how to rank it. I'd have to check what customers and support are actually saying."
+  }
+]

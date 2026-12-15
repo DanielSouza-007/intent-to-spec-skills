@@ -1,0 +1,25 @@
+**Summary:** Ready with questions. No high-severity gaps were found, but six medium ones would leave an agent guessing about the success measure, request checks and customer follow-up.
+
+1. **P1** (medium): What makes a request "complete on the first try", given that the form already blocks submissions that fail its checks, and what data must be recorded to measure it?
+2. **P7** (medium): What should happen when a customer submits a request for an order item that already has a refund record, including a Declined one?
+3. **P3** (medium): Must the email address match the one on the order before the request is accepted?
+4. **P3** (medium): How is the item entered, and must the form check that it belongs to the given order?
+5. **P6** (medium): How and when is the customer told that the request was Approved or Declined, and do they see the decline note?
+6. **P2** (medium): When the reason is "other" (or "defective" or "wrong item"), must or may the customer give further details?
+
+**Checked**
+- Actors and ownership
+- Form fields and validation rules
+- Submission, handoff and statuses
+- Edge cases for repeat and multi-item requests
+- Success measure
+- Contradictions between P1 and P8
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Existing order, email and support systems.
+- Legal or policy rules on refunds, privacy and accessibility.
+
+{"verdict": "ready_with_questions", "summary": "Ready with questions. No high-severity gaps were found, but six medium ones would leave an agent guessing about the success measure, request checks and customer follow-up.", "checked": ["Actors and ownership", "Form fields and validation rules", "Submission, handoff and statuses", "Edge cases for repeat and multi-item requests", "Success measure", "Contradictions between P1 and P8"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Existing order, email and support systems.", "Legal or policy rules on refunds, privacy and accessibility."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "medium", "question": "What makes a request \"complete on the first try\", given that the form already blocks submissions that fail its checks, and what data must be recorded to measure it?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a customer submits a request for an order item that already has a refund record, including a Declined one?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "Must the email address match the one on the order before the request is accepted?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "How is the item entered, and must the form check that it belongs to the given order?"}, {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "How and when is the customer told that the request was Approved or Declined, and do they see the decline note?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "When the reason is \"other\" (or \"defective\" or \"wrong item\"), must or may the customer give further details?"}]}

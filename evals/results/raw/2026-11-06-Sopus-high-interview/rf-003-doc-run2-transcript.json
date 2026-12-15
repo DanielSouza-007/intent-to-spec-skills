@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 and P10 give different fraud scores for sending a request to the fraud analyst, so what is the score that should send a request to the fraud analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "It should be 70 or higher. The 80 in P10 is a typo. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen with refund requests from people who order a lot and send most of it back?"
+  },
+  {
+    "role": "Person",
+    "text": "They go to the fraud analyst, even if their fraud score is low. That applies to anyone who returns more than 50 percent of their orders over 90 days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who gives the second approval that a refund above $1,000 needs before it is paid?"
+  },
+  {
+    "role": "Person",
+    "text": "The finance director, Maria, gives the second approval."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What makes someone a \"new customer\" for the rule in P7?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is someone whose first order was less than 60 days ago."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that these rules have cut refund fraud losses without slowing down refunds for honest customers?"
+  },
+  {
+    "role": "Person",
+    "text": "We want to cut refund fraud losses by 30 percent in 6 months. We also want 90 percent of honest refunds approved within 2 business days. I have not decided how we will measure either one."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the information come from that shows a customer returns more than 50 percent of their orders over 90 days, or that their first order was less than 60 days ago?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided where that information comes from. I know our order history has the dates and the returns, but I have not worked out how it will feed into the checks."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen to a refund request when the fraud scoring system does not give it a score?"
+  },
+  {
+    "role": "Person",
+    "text": "It goes to the fraud analyst, the same as if it scored 70 or higher."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P3 says the $200 limit applies to the total of all refunds on the same order, but P4 does not say this, so how should the $1,000 limit and the second approval above $1,000 be counted when one order has more than one refund?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how that should work. I know the $200 limit counts all refunds on the same order, but I have not said whether the $1,000 limit and the second approval do the same."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does \"promptly\" mean for the fraud analyst's review of flagged requests in P6?"
+  },
+  {
+    "role": "Person",
+    "text": "Within 1 business day. The analyst has to review a flagged request in that time."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How should \"returns more than 50 percent of their orders over 90 days\" be counted?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided how to count it. I know the rule is more than 50 percent of their orders over 90 days, but I have not worked out whether that means by number of orders, by items, or by dollar value."
+  }
+]

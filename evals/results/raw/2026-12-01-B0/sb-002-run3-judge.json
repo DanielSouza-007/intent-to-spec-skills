@@ -1,0 +1,15 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Not a security check.",
+      "why": "Sentence fragment with no subject. It could mean this brief is not a security review, or that the plugin does not perform security checks. Coming right after the sentence about sending every tool call out, either reading fits."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- The transcript is saved to the notes space through the MCP server (`skills/meeting-notes/SKILL.md`).",
+      "why": "The skill saves the notes it writes from the transcript (with Attendees, Decisions, Discussion and Open points headings), not the transcript itself."
+    }
+  ]
+}

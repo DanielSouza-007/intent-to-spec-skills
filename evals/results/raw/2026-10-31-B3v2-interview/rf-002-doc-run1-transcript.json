@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with returns that made you write this document, and who is affected by it?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have specifics to give you on that. I wrote the draft to get the return steps written down in one place, but I haven't pinned down what exactly goes wrong today or who it hits hardest. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The draft says some sellers ship from their own place, so which sellers and which of these steps (label, packing, inspection, refund release) differ for them, or is that exactly what you do not know yet?"
+  },
+  {
+    "role": "Person",
+    "text": "These are the partner sellers. Their items go back to the partner's own address instead of our warehouse, and the partner inspects them. I haven't worked out how the label, packing or refund release change for them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says the customer pays return shipping and it is deducted from the refund, but P7 says return shipping is free for defective items and for orders over 50 dollars. Which rule wins when both apply, and is the P4 deduction meant only for orders of 50 dollars or less that are not defective?"
+  },
+  {
+    "role": "Person",
+    "text": "Free shipping wins. Defective items and orders over 50 dollars ship free. Everyone else pays a flat 6 dollars, taken from the refund."
+  }
+]

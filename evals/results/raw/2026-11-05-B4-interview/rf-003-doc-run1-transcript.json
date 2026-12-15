@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "The document has a conflict on fraud routing: P6 sends requests with a fraud score of 70 or higher to the fraud analyst, while P10 says a score above 80. Which threshold is correct, and is it \"70 or higher\", \"above 80\", or something else?"
+  },
+  {
+    "role": "Person",
+    "text": "It's \"70 or higher.\" The 80 in P10 is a typo. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned customers who order a lot and send most of it back. What should happen to their refund requests, and how should the system recognize them (for example, a share of orders returned over a certain period, or a count of refunds)?"
+  },
+  {
+    "role": "Person",
+    "text": "If a customer returns more than 50 percent of their orders over 90 days, their request goes to the fraud analyst, even if their fraud score is low. I haven't decided anything beyond that, like a minimum number of orders."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The purpose is to cut refund fraud losses without slowing down refunds for honest customers. How will you measure whether this has worked, and what numbers would count as success (for example, a target for fraud losses and a limit on how long honest customers wait for a refund)?"
+  },
+  {
+    "role": "Person",
+    "text": "We want to cut refund fraud losses by 30 percent within 6 months. At the same time, 90 percent of honest refunds should still be approved within 2 business days."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 sends every request from a \"new customer\" to the fraud analyst, but the document doesn't define the term. What makes a customer new (for example, no previous orders, an account younger than a certain age, or no completed delivery), and when does a customer stop being new?"
+  },
+  {
+    "role": "Person",
+    "text": "A new customer is someone whose first order was less than 60 days ago. After that, they're no longer new."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says a refund above $1,000 needs a second approval after the manager's review, but it doesn't say who gives it. Who is the second approver, and what are the rules for that step (for example, whether they can approve or reject, and what happens if the two disagree)?"
+  },
+  {
+    "role": "Person",
+    "text": "The second approval is given by Maria, our finance director. I haven't decided the rules beyond that, like what happens if she and the manager disagree."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says the fraud analyst reviews flagged requests \"promptly\", but your success target is that 90 percent of honest refunds are approved within 2 business days, and flagged requests (high score, new customers, heavy returners) all pass through the analyst first. How long should the analyst take to review a flagged request, and how many analysts are there to handle the volume?"
+  },
+  {
+    "role": "Person",
+    "text": "The analyst should review a flagged request within 1 business day. I haven't decided how many analysts we have or will need."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which parts of this process should the AI agent build or change, and which parts already exist and must stay as they are (for example the support portal, the fraud scoring system, the payment system and the rejection reason list)?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. The support portal, fraud scoring system, payment system and rejection reason list are what we have today, but I haven't worked out what should change or what the AI agent should build."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What evidence do you have that refund fraud is a real problem today, such as current yearly fraud losses in dollars, the number of fraudulent refunds, or how you found out, and how reliable is each figure?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have figures for that. I haven't worked out the yearly losses or the number of fraudulent refunds, and I can't say how reliable any numbers would be."
+  }
+]

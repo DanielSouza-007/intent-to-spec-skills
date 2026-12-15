@@ -1,0 +1,50 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What happens today when a customer wants a refund after their order arrives (for example, they email or call support), and what problem does that cause for customers or for your team?"
+  },
+  {
+    "role": "Person",
+    "text": "Today customers email or call support, and Priya on the support team handles each request. I don't have numbers on how long it takes or how many requests we get, but it's a lot of back-and-forth for a small team. Oh, and gift purchases are a bit of a headache, but anyway."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned gift purchases are a headache. What goes wrong with them today (for example, the recipient asks for the refund but the buyer paid), and should the online refund handle gifts, or leave them to support for now?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have the details on what goes wrong today. For the online refund, the gift recipient should be able to request it, and it's paid as store credit to them, not back to the buyer's card."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer submits a refund request online, should it be approved and paid automatically, or should Priya (or someone on support) still review and approve each one before money or store credit goes out?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya should still review and approve every request. Once she approves, Tom in finance issues the money."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which orders should be eligible for an online refund request: is there a time limit after delivery (for example, 30 days), and are any products or situations excluded, or can customers request a refund for only some items in an order?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, there's a 30-day limit, counted from the delivery date. As for excluded products or partial-order refunds, I haven't decided that yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Does the customer have to send the item back before the refund is paid (and if so, who arranges and pays for return shipping), or can Priya approve some refunds without a return, for example for damaged or missing items?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. The only thing I know is that items should be in reasonable condition, meaning unused with the original tags and packaging, but I haven't worked out returns shipping or refunds without a return."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which tools does this touch today, such as the online store platform customers order from, where Priya tracks support requests, and how Tom issues refunds and store credit, and should non-gift refunds always go back to the original payment method?"
+  },
+  {
+    "role": "Person",
+    "text": "Tom issues the money in our payment system, but I don't know the details of the other tools. For refunds, if an order was paid partly with store credit, that part goes back as store credit and the rest goes to the card."
+  }
+]

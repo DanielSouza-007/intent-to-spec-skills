@@ -1,0 +1,19 @@
+**Not ready.** The refund window contradicts itself (P2, P6), and the document does not say who approves a request, when money is released, or how an item is judged defective or in acceptable condition (P3, P4).
+
+1. **P2 / P6, high (contradiction):** Is the refund window 30 days or 14 days after delivery? If both apply, what happens to a request made on days 15–30?
+2. **P3, high (missing actor):** Who or what approves or declines a request: staff, automatic rules, or both?
+3. **P3 / P4, high (undefined edge case):** Must the item be received and inspected before the refund is issued, and how and by when must the customer send it back?
+4. **P4, high (ambiguous term):** Who decides whether an item is defective, and on what evidence? This decides whether the 10 percent fee applies.
+5. **P4, medium (ambiguous term):** What counts as "reasonable condition", and what happens to the request and the item if it fails that test?
+6. **P4, medium (undefined edge case):** Does "the price" include original shipping, tax and discounts, and who pays for return shipping?
+
+**Checked**
+- All of `refunds.md`, P1–P8.
+- Contradictions, missing actors, undefined edge cases, ambiguous terms, testability and success measures.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- Any existing store, payment or email systems, or other documents.

@@ -1,0 +1,18 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "These are five documentation skills that you start by asking (`SKILL.md` files):",
+      "why": "'that you start by asking' has two readings: the skills run when you ask Claude for them, or using them begins with you asking something. It is unclear what is asked or of whom."
+    },
+    {
+      "line": "- If run, `autofix.sh` replaces listed links with wherever outside servers redirect. Its `sed` form suits macOS and likely fails on Linux (`autofix.sh`).",
+      "why": "'listed links' does not say which list. It could be the links in link-report.md, a list inside the script, or links given as arguments."
+    },
+    {
+      "line": "- \"Nothing is installed\" omits that the downloaded image is needed on your machine (`rendering.md`).",
+      "why": "'needed on your machine' is vague. It probably means the roughly 400 MB image is downloaded and stored locally, which counts as installing something, but the line does not say that."
+    }
+  ],
+  "wrong": []
+}

@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "A skill that builds a Markdown lap report from race timing data for one or two drivers (`SKILL.md`).",
+      "why": "It is unclear whether 'one or two drivers' is a hard limit. Elsewhere the brief says the report covers 'each car' and takes car numbers rather than driver names, so the reader cannot tell how many cars or drivers one report covers."
+    },
+    {
+      "line": "- Car numbers, not driver names, and session IDs like `2026-spa-race` (`references/setup.md`).",
+      "why": "The line has no verb, so it does not say how these are required. It reads as a requirement but probably means the inputs the user must give, and it never says what form a car number takes."
+    }
+  ],
+  "wrong": []
+}

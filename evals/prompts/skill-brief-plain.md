@@ -1,0 +1,1 @@
+Below are the files of a Claude Code skill, plugin or repo, each after a `=== FILE: <path> ===` line. Give me a short, plain-language brief I can read in two minutes: what it is for, everything it requires before it works (accounts, subscriptions, keys, software), what it can and cannot do, and anything I should be aware of as the person who installs it.

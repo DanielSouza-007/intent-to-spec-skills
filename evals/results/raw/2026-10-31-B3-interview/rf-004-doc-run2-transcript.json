@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns one item from a bundle that is sold at a single price, should the refund be allowed, and if so, how is the refund amount for that one item worked out (for example, by its own list price share of the bundle price)?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, one item from a bundle can be returned. The refund is that item's share of the bundle price, based on the list prices of the items in the bundle. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. When an item was bought on sale, or is part of a bundle bought on sale, how should the refund be worked out, and can it be returned at all?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale cannot be exchanged or refunded at all. If you mean sale items that are not final sale, I have not decided how those refunds work."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today for customers or for Northwind when an order with more than one item has only some of its items returned or exchanged, and how do you know (for example complaints, support tickets, or refund errors)?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have numbers on that. I can't point to specific complaints, support tickets, or refund errors, so I can't say what goes wrong today."
+  }
+]

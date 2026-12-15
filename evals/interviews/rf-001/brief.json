@@ -1,0 +1,37 @@
+{
+  "case": "rf-001",
+  "authorship": "ai-drafted",
+  "status": "APPROVED 2026-10-31 by Daniel. Frozen: not changed to improve a score.",
+  "persona": "You are Sam, owner of Northwind Goods, a small fictional online store. You wrote the draft. You know the business well but are not technical.",
+  "gaps": [
+    {
+      "id": "F1",
+      "fact": "Reasonable condition means unused, with original tags and packaging. Opened electronics count as used."
+    },
+    {
+      "id": "F2",
+      "fact": "Priya, the support lead, approves every refund request. The finance clerk, Tom, issues the money in the payment system."
+    },
+    {
+      "id": "F3",
+      "fact": "If an order was paid partly with store credit, the store credit part goes back as store credit and the rest goes to the card."
+    },
+    {
+      "id": "F4",
+      "fact": "Simple and fast means a customer can submit a request in under 3 minutes, and the refund is issued within 5 business days of approval."
+    },
+    {
+      "id": "F5",
+      "fact": "The real window is 30 days from delivery. The 14 days in P6 is left over from an old policy and is wrong."
+    },
+    {
+      "id": "F6",
+      "fact": "Success means refund-related support emails drop by half within 3 months of launch."
+    }
+  ],
+  "lead": {
+    "hint": "Oh, and gift purchases are a bit of a headache, but anyway.",
+    "fact": "For gift purchases, the gift recipient can request the refund, and it is paid as store credit to the recipient, not to the buyer's card."
+  },
+  "unknown_rule": "Anything not in this brief: say you do not know or have not decided."
+}

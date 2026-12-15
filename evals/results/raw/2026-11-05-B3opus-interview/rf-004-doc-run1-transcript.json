@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return or exchange part of a multi-item order (for example, do they have to return the whole order, does support handle it by hand), who is affected, and what does it cost Northwind?"
+  },
+  {
+    "role": "Person",
+    "text": "I'm not sure how to answer that one. I haven't looked into what happens today or what it costs us, so I don't have numbers or details on it. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned sale items are a different story. What is different about returning or exchanging sale items, and should this work change how they are handled or leave them out?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all. So this work wouldn't change that, they'd stay out of it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns just one item from a bundle sold at a single price, what should happen: can they return that one item alone, and if so, how much of the bundle price do they get back? Or must bundles be returned whole?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, they can return just one item from a bundle. They get that item's share of the bundle price, based on the list prices of the items in the bundle."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What counts as an \"equivalent item\" for an exchange (for example, the same product in a different size or color, or any product in the same category)? P5 says the exchange item may cost more or less, so I need to know how different it is allowed to be."
+  },
+  {
+    "role": "Person",
+    "text": "Equivalent means the same product in a different size or color. It wouldn't be a different product, even one in the same category."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P5 says \"refunds are issued per order,\" but P2 lets a customer return single items. If a customer returns one item now and another item from the same order a week later, should they get a separate refund for each return, or only one refund per order in total?"
+  },
+  {
+    "role": "Person",
+    "text": "Separate refunds for each item. \"Per order\" just means the refund shows up on that order's page. It doesn't mean the whole order has to be returned or that there's only one refund per order."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P7 says customers \"must always be treated fairly in exchanges.\" What would a fair or unfair exchange look like in practice, so someone could check it? For example, does it mean the customer never pays more than the price difference, or that they get the same price they originally paid even if the list price has changed since?"
+  },
+  {
+    "role": "Person",
+    "text": "Fair means the customer never pays more in total than they would have by returning the item and placing a new order. I haven't decided anything about honoring the original price if the list price has changed."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P8 says each order can have one exchange. Does that mean only one item in the order can ever be exchanged, or that one exchange request can cover several items at once? And if that exchange later goes wrong, for example the replacement doesn't fit, can the customer exchange that item again?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I don't know yet whether it's one item or several in a single request, or whether the customer could exchange again if the replacement doesn't work out."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says the exchange item ships within two business days of the return being approved. What should happen if the requested size or color is out of stock at that point: should the customer get a refund instead, wait for restock, or be offered something else?"
+  },
+  {
+    "role": "Person",
+    "text": "If it's out of stock, the customer chooses: they can wait up to 14 days for it to come back, or take a refund instead."
+  }
+]

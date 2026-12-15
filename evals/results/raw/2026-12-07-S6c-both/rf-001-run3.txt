@@ -1,0 +1,47 @@
+**Summary:** Not ready. The high-severity gaps are the conflicting request windows (P2, P6), the undefined approval step (P3) and the unstated link between returning the item and paying the refund (P4).
+
+1. **P6** (high): Is the request window 30 days from delivery (P2) or 14 days (P6), and if both apply, what happens to a request made on days 15 to 30?
+2. **P3** (high): Who or what approves or declines a request, and on what grounds can an eligible request be declined?
+3. **P4** (high): Must the item be received and inspected before the refund is issued, and are there cases where no return is needed?
+4. **P4** (medium): Who decides whether an item is defective, and on what evidence, given that this determines whether the 10 percent fee applies?
+5. **P4** (medium): What counts as "reasonable condition", and what happens to the refund and the item if it fails that test?
+6. **P4** (medium): Does "the price" include original shipping, tax and discounts, and who pays for return shipping?
+
+**Checked**
+- Whether this is a requirements document.
+- P1 to P8 for contradictions, missing actors, undefined edge cases, ambiguous terms, untestable criteria, missing success measures and unsupported assumptions.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Compliance with consumer protection, payment or privacy rules.
+- Existing store systems, policies or documents not included here.
+- Lower-ranked gaps are not listed, because the list is limited to six.
+
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready. The high-severity gaps are the conflicting request windows (P2, P6), the undefined approval step (P3) and the unstated link between returning the item and paying the refund (P4).",
+  "checked": [
+    "Whether this is a requirements document.",
+    "P1 to P8 for contradictions, missing actors, undefined edge cases, ambiguous terms, untestable criteria, missing success measures and unsupported assumptions."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Compliance with consumer protection, payment or privacy rules.",
+    "Existing store systems, policies or documents not included here.",
+    "Lower-ranked gaps are not listed, because the list is limited to six."
+  ],
+  "flags": [
+    {"anchor": "P6", "type": "contradiction", "severity": "high", "question": "Is the request window 30 days from delivery (P2) or 14 days (P6), and if both apply, what happens to a request made on days 15 to 30?"},
+    {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Who or what approves or declines a request, and on what grounds can an eligible request be declined?"},
+    {"anchor": "P4", "type": "undefined_edge_case", "severity": "high", "question": "Must the item be received and inspected before the refund is issued, and are there cases where no return is needed?"},
+    {"anchor": "P4", "type": "missing_actor", "severity": "medium", "question": "Who decides whether an item is defective, and on what evidence, given that this determines whether the 10 percent fee applies?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "What counts as \"reasonable condition\", and what happens to the refund and the item if it fails that test?"},
+    {"anchor": "P4", "type": "ambiguous_term", "severity": "medium", "question": "Does \"the price\" include original shipping, tax and discounts, and who pays for return shipping?"}
+  ]
+}
+```

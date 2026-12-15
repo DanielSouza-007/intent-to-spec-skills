@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "P6 sends requests with a fraud score of 70 or higher to the fraud analyst, but P10 says a score above 80. Which threshold is correct, and does a score of exactly 70 or 80 go to the analyst?"
+  },
+  {
+    "role": "Person",
+    "text": "The correct threshold is 70. The 80 in P10 is a typo. A score of exactly 70 goes to the analyst, and so does 80, since both are 70 or higher. There's also the thing with people who order a lot and send most of it back."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned people who order a lot and send most of it back. What should happen to their refund requests, and is that rule part of this work or a separate one?"
+  },
+  {
+    "role": "Person",
+    "text": "Their requests go to the fraud analyst, even if the fraud score is low. That applies to customers who return more than 50 percent of their orders over 90 days. I have not decided whether it belongs in this document or is a separate piece of work."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should be built or changed from this document: a new automated routing and approval flow in the support portal, an update to an existing one, or a written policy only?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided that. I know what the rules should be, but I do not know whether it means a new system, a change to the existing portal, or just a written policy."
+  }
+]

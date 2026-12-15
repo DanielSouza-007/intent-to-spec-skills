@@ -1,0 +1,52 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed beyond Claude Code.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it does not write anything.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only. `README.md` says no account, network or packages.
+- `README.md` does not say whether Claude Code itself needs a paid plan. Not stated.
+
+### What it is
+- A single skill that turns pasted rough notes into a standup update (`SKILL.md`).
+- It has no scripts, no tool settings and no hooks in the files read.
+
+### Can / Cannot
+- Can read the notes the user pastes and return three lists: Done, Doing, Blocked, with one short line per item (`SKILL.md`).
+- Cannot add items that are not in the notes (`SKILL.md`).
+- Per `README.md`, it does not write or send anything.
+
+### What to watch
+- The only input is the text you paste (`SKILL.md`). Pasted notes are untrusted text, but the skill only asks for them to be sorted into lists.
+- `SKILL.md` has no tool restrictions. Which tools Claude may use while the skill is active is Not stated.
+- Nothing runs on its own and no data goes out, according to the files read.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `examples/week.md` is not mentioned by `README.md` or `SKILL.md`. It holds plain example notes with no instructions, so it appears to be sample data.
+- The dates in `SKILL.md` and `examples/week.md` are example content, not release dates, so no update date is given.
+- The README and the skill agree on what it does. No text aimed at an agent was found.
+- `README.md` says "no network", but the files cannot confirm this beyond the lack of scripts.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE` (MIT, copyright 2026 Example Author)
+
+All files were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

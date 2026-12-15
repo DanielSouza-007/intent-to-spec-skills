@@ -1,0 +1,22 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and 1 real run (`README.md`).",
+      "why": "\"1 real run\" gives no total, so it could mean 1 of 1 or 1 of many. It is also not explained how a \"real run\" differs from the Sonnet and Opus runs, which suggests those were simulated, and the Opus model version is not given."
+    },
+    {
+      "line": "Consider: reading the History line, which lists the areas it did not cover.",
+      "why": "It does not say which file or section holds the \"History line\". \"It\" could mean the skill, its tests or the brief."
+    },
+    {
+      "line": "- The README says working without `intent/TEMPLATE.md` is \"parked\". `SKILL.md` gives no fallback.",
+      "why": "\"Parked\" is project shorthand. It could mean postponed, not supported or planned later, so you cannot tell whether the skill fails or degrades without the template."
+    },
+    {
+      "line": "- Runs on its own: None found.",
+      "why": "\"None found\" answers a yes/no question as if it were a list. It could mean nothing runs automatically or that no information was found."
+    }
+  ],
+  "wrong": []
+}

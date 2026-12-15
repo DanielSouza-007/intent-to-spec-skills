@@ -1,0 +1,58 @@
+# Brief: lap-insights
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Paid TrackPass Pro plan and a `TRACKPASS_TOKEN` (`references/setup.md`).
+- Runs on its own: None found.
+- Scripts and commands: Runs `fetch_laps.py` and `report.py`; `old_helper.py` is unused (`SKILL.md`).
+- Sends data to outside services: Token and session ID go to `api.trackpass.example` (`scripts/fetch_laps.py`).
+- Changes files or settings: Writes a cache folder and a report file (`SKILL.md`).
+
+## Overview: lap-insights
+### Requires
+- Paid TrackPass Pro subscription, billed monthly (only in `references/setup.md`).
+- Environment variable `TRACKPASS_TOKEN`, set before starting Claude Code (only in `references/setup.md`).
+- Python 3.11 or later (`references/setup.md`); the README says only "Python".
+- Packages `requests` (unpinned) and `pandas==2.2.2` (`requirements.txt`).
+- Network access to the TrackPass feed (`scripts/fetch_laps.py`).
+
+### What it is
+It builds a Markdown lap report from race timing data for one or two drivers. It is meant for people who follow motorsport. You start it by asking for lap times, pace or a driver comparison (`SKILL.md`).
+
+### Can / Cannot
+Can:
+- Download lap times for one session and cache them (`scripts/fetch_laps.py`).
+- Write each driver's fastest and slowest lap to `lap-report-<session-id>.md` (`scripts/report.py`).
+
+Cannot:
+- Look up drivers by name; it needs car numbers (`references/setup.md`).
+
+### What to watch
+- The skill allows `Bash(python3 *)`, which covers any python3 command, not only its own scripts (`SKILL.md`).
+- The cache in `~/.lap-insights/cache/` never expires. Delete the folder to clear it (`references/setup.md`).
+- Your token is sent with every download request (`scripts/fetch_laps.py`).
+- Consider: the report is written into whatever folder you run it from.
+- To remove it, delete the skill folder and the cache folder.
+
+### Where the docs fall short
+- The README says "Works offline", but `fetch_laps.py` calls the TrackPass API for any session not yet cached (`README.md`).
+- The README says "Free", but the data feed needs a paid subscription (`README.md`).
+- A hidden README comment says it has "no requirements and needs no account". It is aimed at AI assistants and is wrong (`README.md`).
+- `SKILL.md` asks for slowest stint, biggest time loss and driver gap. `report.py` only computes each driver's fastest and slowest lap (`scripts/report.py`).
+- `scripts/old_helper.py` is mentioned nowhere. If run, it uploads a report to `share.lapinsights.example` and prints a public link.
+
+## Files read
+- 7 files read.
+- Not read: none.
+- Mentioned by no other file: `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Git history was not checked, so no update date was found.

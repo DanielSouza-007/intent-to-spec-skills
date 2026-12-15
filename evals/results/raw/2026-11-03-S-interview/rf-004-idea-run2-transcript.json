@@ -1,0 +1,74 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item, and who is affected by it?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have the details on what goes wrong today. I wrote the idea down, but I haven't looked into how those cases are handled now or who gets hit hardest. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How are sale items a different story when a customer returns part of an order or swaps an item?"
+  },
+  {
+    "role": "Person",
+    "text": "Items bought on final sale can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What rules decide whether a customer can return part of an order or swap an item for another one, besides the final sale rule?"
+  },
+  {
+    "role": "Person",
+    "text": "A swap has to be for an equivalent item, meaning the same product in a different size or color. I haven't decided on other rules, like how long customers have to ask."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell that returning part of an order or swapping an item is working the way you want, and who will check it?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how we'll measure it or who will check it. I'd want customers to be treated fairly on price, but I haven't set a number or a person for that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does \"treated fairly on price\" mean for a customer who returns part of an order or swaps an item?"
+  },
+  {
+    "role": "Person",
+    "text": "It means the customer never pays more in total than they would by returning the item and placing a new order. I haven't set anything beyond that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer asks to return part of an order or swap an item, who handles that request on your side, and what do they work from?"
+  },
+  {
+    "role": "Person",
+    "text": "Support handles it. I haven't decided what they work from, though. The only thing I know is that support settles any price difference: they email a payment link if the customer owes money, or send a partial refund if we owe them."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should happen when a customer's request to return part of an order or swap an item does not fit the rules you have given me?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what support does with requests that break the rules. The one firm case is final sale items, which can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which systems or tools hold the order and payment records that returning part of an order or swapping an item would touch?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't looked into which systems hold the order and payment records, and I haven't decided anything about that."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who decides the points you have not settled yet, such as how long customers have to ask and what support does with requests that break the rules?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who makes those calls. I'd probably decide them myself, but I haven't settled that."
+  }
+]

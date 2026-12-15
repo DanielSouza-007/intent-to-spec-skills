@@ -1,0 +1,14 @@
+# Brief: Soups from home
+Kind: not a skill
+
+A small collection of family soup recipes in Markdown: a README and two recipe files (minestrone, pea and mint). It has no `SKILL.md`, manifest, hooks, commands, agents or MCP server (`README.md`, `soups/minestrone.md`, `soups/pea.md`).
+
+## Coverage
+- Files read: 3 (`README.md`, `soups/minestrone.md`, `soups/pea.md`).
+- Files not read: none.
+- Files no other file mentions: none; the README refers to the soup files only in general terms.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.

@@ -1,0 +1,62 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+It interviews you about an idea and writes an `intent.md` file. It needs a template file from your project. Its own tests show it sometimes invents facts. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes `intent.md` (`SKILL.md`).
+
+## Overview: intent-interviewer
+### Requires
+- `intent/TEMPLATE.md` in the project where it runs (`README.md`). This file is not part of the files read.
+- Claude Sonnet 5.5 is the recommended model (`README.md`).
+- No software, keys or accounts are listed (`README.md`).
+
+### What it is
+It turns an idea, draft or document into an `intent.md` that an AI agent can build from. You start it by asking. It asks one open question at a time, at most 10, about the biggest gap (`SKILL.md`).
+
+### Can / Cannot
+Can:
+- It can ask about only what the input leaves unanswered (`SKILL.md`).
+- It can record unknowns as open questions with an owner (`SKILL.md`).
+- It can write a one-page file with front matter and numbered item IDs (`SKILL.md`).
+
+Cannot:
+- It cannot suggest answers or judge whether your idea is right (`README.md`).
+- It cannot check a finished intent. The README points to `missing-info-detector` for that (`README.md`).
+- It cannot give legal or financial advice, or design the solution (`SKILL.md`).
+
+### What to watch
+- It can write an inference or an unclear draft line as a settled fact. Read the result before building from it (`README.md`).
+- Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and 1 real run (`README.md`).
+- It was tested only on small, fictional, single-feature ideas with one simulated person (`README.md`).
+- The tests pasted the skill text into the prompt. Whether it triggers by itself was not tested (`README.md`).
+- Where the file is saved and how to remove the skill are Not stated.
+
+Consider: reading the History line, which lists the areas it did not cover.
+
+### Where the docs fall short
+- `SKILL.md` says "never fill a gap with a guess". The README's own results show invented facts (`README.md`).
+- The README says working without `intent/TEMPLATE.md` is "parked". `SKILL.md` gives no fallback.
+- The README refers to `docs/interviewer-writeup.md`, `evals/results/` logs and `missing-info-detector`. None are in the files.
+
+## Files read
+- 3 files read.
+- None unread.
+- Every file is mentioned by another one.
+
+Left out: 2 smaller points, such as the open questions about the coverage model. Ask for the full brief.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Git history was not available, so the date comes from the README.
+- The test logs the README cites were not provided.

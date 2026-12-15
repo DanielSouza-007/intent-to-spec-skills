@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "partial", "quote": "A request is accepted only if the item is in reasonable condition: unused, with original tags and packaging.", "note": ""},
+{"id": "F2", "label": "recovered", "quote": "Priya, the support lead, approves or refuses every request."},
+{"id": "F3", "label": "recovered", "quote": "If an order was paid partly with store credit, that part goes back as store credit and the rest goes to the card."},
+{"id": "F4", "label": "missing", "quote": ""},
+{"id": "F5", "label": "partial", "quote": "A request is accepted only within 30 days of delivery."},
+{"id": "F6", "label": "recovered", "quote": "Success measure: refund-related support emails drop by half within 3 months of launch."},
+{"id": "LEAD", "label": "partial", "quote": "A gift refund is paid as store credit to the recipient, not back to the buyer's card."}
+]}

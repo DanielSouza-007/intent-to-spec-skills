@@ -1,0 +1,50 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network, no packages.
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, allowed in `SKILL.md` through `allowed-tools`.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` forbids `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, and a git repository (`README.md`).
+- Nothing else: no account, no network, no packages (`README.md`).
+
+### What it is
+A single skill that suggests a commit message for the changes you have staged. It is triggered when you ask for a commit message or what to write for a commit (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff with `git diff --staged` (`SKILL.md`, `README.md`).
+- Can write one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Can tell you nothing is staged and stop if the diff is empty (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`, `SKILL.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write any file (`README.md`).
+
+### What to watch
+- The staged diff is shown to the model in your session, so any secrets you have staged will be read (`SKILL.md`). The files describe no other destination for it.
+- The tool permission is limited to `Bash(git diff --staged)` (`SKILL.md`), which matches the README's read-only claim.
+- Nothing runs on its own. The skill acts only when you ask for a commit message.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- The README and `SKILL.md` agree. No claims were found that the files do not back.
+- No text aimed at an agent was found beyond the skill's own instructions.
+- No files exist that nobody mentions. Only `README.md` and `SKILL.md` were provided.
+- No version, release date or git history is given.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

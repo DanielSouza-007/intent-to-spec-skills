@@ -1,0 +1,5 @@
+Goal: find up to 6 gaps in this refund notifications draft that would make an agent guess wrong.
+
+Before I show findings: in a sentence or two, what do you expect is missing or risky in this document?
+
+I will continue once you answer.

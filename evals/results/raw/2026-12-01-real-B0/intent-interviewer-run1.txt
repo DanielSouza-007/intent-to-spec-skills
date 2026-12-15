@@ -1,0 +1,61 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (git history)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes one `intent.md` file (`SKILL.md`).
+
+## Overview: intent-interviewer
+
+### Requires
+- A file `intent/TEMPLATE.md` in the project it runs in (`README.md`).
+- `coverage-model.md` in the skill folder (`SKILL.md`).
+- Claude Sonnet 5.5 is the recommended model. Opus 5.5 was also tested (`README.md`).
+- Nothing else is stated: no keys, packages or accounts.
+
+### What it is
+- It interviews a person about an idea, then writes `intent.md` for an AI agent to build from.
+- It starts from anything they have: a sentence, a draft or a document.
+- It starts when you ask to turn an idea or draft into an `intent.md` (`SKILL.md`).
+
+### Can / Cannot
+**Can**
+- It can ask one open question at a time, up to 10, about the biggest gap (`SKILL.md`).
+- It can record "I don't know" answers as open questions with an owner (`SKILL.md`).
+
+**Cannot**
+- It cannot suggest answers or fill gaps with guesses (`SKILL.md`).
+- It cannot judge whether the idea is right (`README.md`).
+- It cannot check a finished intent or spec. The README points to `missing-info-detector` for that (`README.md`).
+
+### What to watch
+- It writes `intent.md`, but the files do not say where. Not stated.
+- It can write an inference as a settled fact. In tests it invented a fact in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the one real run (`README.md`).
+- The README says the invented-facts bar was not met. Check the facts before you build from the result.
+- It was tested only on small, made-up, single-feature ideas with a simulated person (`README.md`).
+- Consider: the tests pasted the skill text into the prompt, so whether it starts by itself was not tested.
+
+### Where the docs fall short
+- The README says it needs `intent/TEMPLATE.md`. Working without it is "parked", with no fallback stated (`README.md`).
+- The README links to logs and `docs/interviewer-writeup.md`. These are outside the folder and were not read.
+
+## Files read
+- 3 files read.
+- No files left unread.
+- Every file is mentioned by another one.
+
+Left out: 2 smaller points, such as the open questions about the coverage model for its owner. Ask for the full brief.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The test logs and the template file were not read.

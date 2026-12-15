@@ -1,0 +1,66 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "Your draft says the owner receives a weekly report in P3 and one report per month, sent on the first day of the month, in P6, so how often does the owner receive a report?"
+  },
+  {
+    "role": "Person",
+    "text": "Both. I want a weekly report every Monday, and a monthly summary on the 1st of each month. The draft only made that clear for the monthly one. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with refunds that these reports are meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't thought that through in detail, so I can't give you a clear answer. I just know I want to see the refund numbers regularly."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How is the \"refund rate\" in your weekly report worked out?"
+  },
+  {
+    "role": "Person",
+    "text": "It's the refunded amount divided by revenue for the same period. So for the weekly report, that's the week's refunds over the week's revenue."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the revenue figure for the refund rate come from?"
+  },
+  {
+    "role": "Person",
+    "text": "I do not know. I have not decided where the revenue figure comes from."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says only the store owner can open the reports, and you said your accountant keeps asking you for this, so what should happen when your accountant needs the refund numbers?"
+  },
+  {
+    "role": "Person",
+    "text": "The accountant should get the monthly report, but not the weekly one. I have not decided how that should be done, such as whether it is sent to them directly or I forward it."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says each report is built from the refund records created when a request is submitted, so which of those requests count as \"refunded\" in the total amount and the refund rate?"
+  },
+  {
+    "role": "Person",
+    "text": "A refund counts in the period when it was issued, not when it was requested. So the request date in my draft is wrong. I haven't decided anything beyond that, such as how to treat requests that were denied or are still pending."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Your draft says \"Reports are reviewed every month and any problems are followed up\", so who does the reviewing and who follows up on the problems?"
+  },
+  {
+    "role": "Person",
+    "text": "I review the reports myself. Ken, our operations manager, follows up on any problem within a week."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you tell, after a few months, that these refund reports are working for you?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how to measure that. I just want to look at the numbers and see whether refunds are under control. The only firm thing I have is that I act if the weekly refund rate goes above 8 percent."
+  }
+]

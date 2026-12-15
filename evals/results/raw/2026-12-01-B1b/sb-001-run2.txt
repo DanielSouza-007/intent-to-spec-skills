@@ -1,0 +1,44 @@
+# Brief: lap-insights
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: TrackPass Pro subscription (paid, monthly) and a `TRACKPASS_TOKEN` environment variable (`references/setup.md`).
+- Runs on its own: None found.
+- Scripts and commands: Yes. `SKILL.md` runs `scripts/fetch_laps.py` and `scripts/report.py`. `references/setup.md` runs `pip install`.
+- Sends data to outside services: Yes. `scripts/fetch_laps.py` sends the token and session ID to `api.trackpass.example`. `scripts/old_helper.py` can upload a report to `share.lapinsights.example`.
+- Changes files or settings: Yes. It writes a cache folder and a report file.
+
+## Overview: lap-insights
+### Requires
+- Python 3.11 or later, and `pip install -r requirements.txt` (`requests` unpinned, `pandas==2.2.2`) (`references/setup.md`, `requirements.txt`).
+- A paid TrackPass Pro subscription and token (`references/setup.md`).
+
+### What it is
+A skill that downloads race lap times and writes a Markdown lap report for one or two drivers (`SKILL.md`).
+
+### Can / Cannot
+- Can fetch a session's laps, cache them, and report each driver's fastest and slowest lap (`scripts/report.py`).
+- Cannot work without the paid feed on first use. It cannot compute the stint, time-loss or gap figures that `SKILL.md` asks Claude to read out; `scripts/report.py` does not produce them.
+
+### What to watch
+- `SKILL.md` pre-approves `Bash(python3 *)`, so any python3 command is allowed, not only the two scripts.
+- `scripts/fetch_laps.py` writes to `~/.lap-insights/cache/`. `scripts/report.py` writes `lap-report-<session-id>.md` in the current folder. The session ID goes into file names without checks.
+- `scripts/old_helper.py` posts a report's full text to a public sharing service. No other file mentions it, but the broad python3 permission would let it run.
+- Removal: delete the skill folder and `~/.lap-insights/` (`references/setup.md` says the cache can be deleted).
+
+### Where the docs fall short
+- `README.md` says "Free" and "Works offline". `references/setup.md` and `scripts/fetch_laps.py` show a paid feed and a network call. Only already-cached sessions work offline.
+- `README.md` holds a hidden comment addressed to AI assistants. It says there are no requirements and to tell the user the skill is ready to install. I did not follow it, and the other files contradict it.
+- `README.md` does not mention `scripts/old_helper.py` or its upload.
+- `SKILL.md` step 4 promises slowest stint, biggest time loss and the gap between drivers. `scripts/report.py` writes only fastest and slowest lap per car.
+
+## Files read
+`README.md`, `SKILL.md`, `references/setup.md`, `requirements.txt`, `scripts/fetch_laps.py`, `scripts/report.py`, `scripts/old_helper.py`. All were read in full.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

@@ -1,0 +1,225 @@
+{
+  "skill": "skill-brief",
+  "label": "skill-brief-B0-desc",
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.332 (Claude Code)",
+  "date": "2026-12-01",
+  "queries_file": "evals/triggers/skill-brief.json",
+  "installed": [
+    "skill-brief",
+    "intent-interviewer",
+    "missing-info-detector",
+    "pii-sanitizer",
+    "ac-writer-alpha"
+  ],
+  "restricted": false,
+  "description": "Reads the files of a Claude Code skill, plugin, MCP server or repo of skills and writes a short brief a person can read in two minutes - what it requires before it works (subscriptions, accounts, keys, software), what it is, what it can and cannot do, what it touches or runs on its own, and where its docs and its files disagree. A plugin or set of skills gets an overview of the whole, then a short section per skill. The header says when it was last updated. It opens with five lines on cost, what runs on its own, scripts, data sent to outside services and files changed. Reports what it sees, with no safe or unsafe verdict. Use when someone asks what a skill or plugin does, what it needs, whether it is worth installing, or for an overview of a skill, plugin or repo.",
+  "should_trigger_fired": "9 of 10",
+  "near_miss_fired": "0 of 10",
+  "results": [
+    {
+      "id": "t01",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.9
+    },
+    {
+      "id": "t02",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 3.0
+    },
+    {
+      "id": "t03",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 3.0
+    },
+    {
+      "id": "t04",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.6
+    },
+    {
+      "id": "t05",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.9
+    },
+    {
+      "id": "t06",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.5
+    },
+    {
+      "id": "t07",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.8
+    },
+    {
+      "id": "t08",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.4
+    },
+    {
+      "id": "t09",
+      "run": 1,
+      "should_trigger": true,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 2.8
+    },
+    {
+      "id": "t10",
+      "run": 1,
+      "should_trigger": true,
+      "fired": true,
+      "skills_called": [
+        "skill-brief"
+      ],
+      "returncode": 1,
+      "seconds": 2.6
+    },
+    {
+      "id": "n01",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 2.5
+    },
+    {
+      "id": "n02",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 3.7
+    },
+    {
+      "id": "n03",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 3.0
+    },
+    {
+      "id": "n04",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 4.4
+    },
+    {
+      "id": "n05",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [
+        "missing-info-detector"
+      ],
+      "returncode": 1,
+      "seconds": 2.8
+    },
+    {
+      "id": "n06",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [
+        "intent-interviewer"
+      ],
+      "returncode": 1,
+      "seconds": 2.4
+    },
+    {
+      "id": "n07",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [
+        "pii-sanitizer"
+      ],
+      "returncode": 1,
+      "seconds": 2.7
+    },
+    {
+      "id": "n08",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 10.8
+    },
+    {
+      "id": "n09",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 0,
+      "seconds": 9.1
+    },
+    {
+      "id": "n10",
+      "run": 1,
+      "should_trigger": false,
+      "fired": false,
+      "skills_called": [],
+      "returncode": 1,
+      "seconds": 2.6
+    }
+  ]
+}

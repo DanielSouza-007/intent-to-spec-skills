@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today for a customer after they ask for a refund, and what does that cost Northwind Goods, that the emails and the status page are meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "Customers don't know where their refund is, so they contact support to ask. That's the cost I care about: we want \"where is my refund\" tickets to drop by 40 percent within 3 months. I haven't worked out a dollar figure. We'll need French at some point too, but that's later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How does On hold, from P6, fit with the four statuses in P2 and with the rule in P3 that the customer receives an email each time the status changes?"
+  },
+  {
+    "role": "Person",
+    "text": "On hold is a real fifth status, so the list in P2 is incomplete. I haven't decided whether a move to On hold sends an email."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the status of a refund request come from, so that the emails and the status page know when it has changed?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I'm not technical, and I haven't decided how that part works. Priya's team sets the statuses today, but I can't say how the system picks up a change.\n\nWait, that last claim isn't something I know. Correcting: I don't know where the status comes from, and I haven't decided how the emails and the status page find out about a change."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens next to a request that is On hold?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what happens next to an On hold request. I only know it gets that status when we can't find the order number."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P4, the status page \"shows real-time updates\". How soon after a status changes must the customer see the change on the status page for that to be true?"
+  },
+  {
+    "role": "Person",
+    "text": "Within 1 minute. A status change should show on the page within a minute."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P5, who reviews the notification messages before launch?"
+  },
+  {
+    "role": "Person",
+    "text": "Priya, our support lead, reviews and signs off all the message texts before launch."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P6 says a request goes On hold when the order number cannot be found, and P8 says the status page shows the order number; what does the status page show for a request that is On hold because its order number cannot be found?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. If the order number can't be found, I don't know what the page would show in its place."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P4, the status page shows updates \"for every request\"; which requests does one customer see when they open the status page?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that. I only know the page should show a customer's refund requests, but not how it decides which ones."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Who owns this intent and decides the points you have not decided yet, such as whether a move to On hold sends an email?"
+  },
+  {
+    "role": "Person",
+    "text": "I wrote the draft and I own the business, so it's me. I haven't set up any other process for deciding those points."
+  },
+  {
+    "role": "Interviewer",
+    "text": "How will you count the \"where is my refund\" tickets, so that you can tell whether they dropped by 40 percent within 3 months?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided how we'll count them. I only know the goal is a 40 percent drop within 3 months."
+  }
+]

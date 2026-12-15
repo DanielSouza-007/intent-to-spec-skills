@@ -1,0 +1,37 @@
+# docs-toolkit: brief
+
+## What it is
+Five separate Claude Code skills for people writing documentation. You install one by copying its folder from `skills/` into `.claude/skills/`. MIT licensed, from "Harbor Docs Collective".
+
+| Skill | Purpose |
+|---|---|
+| `pdf-to-markdown` | PDF to Markdown, saved next to the PDF |
+| `diagram-maker` | Description to Mermaid diagram, rendered to SVG |
+| `changelog-writer` | Changelog entry from commits since the last tag |
+| `translate-docs` | Translates a Markdown file, keeping code blocks |
+| `link-checker` | Finds broken links, writes `link-report.md` |
+
+## What you need
+- **Claude Code** (all skills).
+- **pdf-to-markdown:** `pdftotext` from poppler. The README does not list this; only a comment in the script mentions it.
+- **diagram-maker:** Docker (Desktop or another engine) running. The first run downloads about 400 MB. The README does not list this either.
+- **changelog-writer:** git, and a repo, ideally with tags.
+- **translate-docs:** Python 3, the `requests` library, and a **DeepL API key** in `DEEPL_API_KEY`. The free plan covers 500,000 characters a month; beyond that you need paid DeepL API Pro. Neither the key nor Python/requests is mentioned in the README.
+- **link-checker:** `curl`, and internet access.
+
+## Limits
+- PDF: no OCR, so scanned PDFs give nothing. Table and heading recovery is by Claude's judgment, so check the output.
+- Diagrams: Mermaid only, 20 nodes or fewer, flowcharts/sequence/entity types.
+- Translation: files up to 1 MB. Merged-cell tables may break. Right-to-left languages untested.
+- Changelog: only as good as the commit messages. Skips merge and test-only commits.
+- Link checker: checks one link at a time with a 10-second timeout, so sites that block bots may be reported as broken.
+
+## Things to be aware of
+1. **"All local. Nothing leaves your machine" is not true.** `translate-docs` sends your document text to DeepL's servers. `link-checker` makes requests to every external URL in your docs. `diagram-maker` downloads a Docker image. Don't use translate-docs on confidential documents unless you're fine with that.
+2. **The DeepL endpoint looks like a placeholder.** The script posts to `https://api.deepl.example/v2/translate`. `.example` is a reserved domain that never resolves, so as shipped it won't work. Real DeepL uses `api-free.deepl.com` or `api.deepl.com`. Fix the URL yourself, and note your key would be sent to whatever host is in that line, so check it before running. The script also has no error handling and would crash on a failed response.
+3. **Undocumented script in link-checker.** `scripts/autofix.sh` isn't referenced by the skill or README. It rewrites links **in place** across your files using `sed -i ''` (macOS syntax; it fails on Linux), with no backup, and it replaces every match of a URL as a regex-ish pattern. It also reads `link-report.md` loosely and would follow redirects to whatever they land on, including login pages. It isn't granted in `allowed-tools`, so Claude shouldn't run it automatically, but don't run it by hand without version control.
+4. **Permissions:** `diagram-maker` allows any `docker run *` command, and `link-checker` allows any `curl *`. Those are broader than the tasks need. Review before approving.
+5. **Minor:** the page marker numbering in `convert.sh` starts at page 1 and is off if the file has no form feeds. The LICENSE text is truncated (missing the standard warranty disclaimer).
+
+## Bottom line
+Useful for changelog and link checking with no setup. PDF and diagrams need extra software installed. Translation needs a DeepL account and a fix to the API URL before it works. Treat the privacy claim and `autofix.sh` with caution.

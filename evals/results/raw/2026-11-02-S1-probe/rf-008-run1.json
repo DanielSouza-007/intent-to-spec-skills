@@ -1,0 +1,14 @@
+{
+  "case": "rf-008",
+  "condition": "S1",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.312 (Claude Code)",
+  "date": "2026-11-02",
+  "seconds": 11.9,
+  "returncode": 0,
+  "stderr": "",
+  "prompt_sha256": "a98ea48d5e44734484d27de1534ba04d1a054a13d3c1d8064b871dd72ad7039d",
+  "output_chars": 2620,
+  "preamble": "AUTOMATED EVALUATION RUN. No person is present and nobody can answer questions, so skip Step 0 and go straight to the method and the JSON output."
+}

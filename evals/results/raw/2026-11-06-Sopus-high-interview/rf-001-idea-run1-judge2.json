@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "partial", "quote": "The item is in \"reasonable condition\", which means unused, with original tags and packaging.", "note": ""},
+{"id": "F2", "label": "partial", "quote": "Priya, the support lead, approves every request.", "note": ""},
+{"id": "F3", "label": "partial", "quote": "Any part of the order paid with store credit goes back as store credit.", "note": ""},
+{"id": "F4", "label": "missing", "quote": "", "note": ""},
+{"id": "F5", "label": "partial", "quote": "The request comes within 30 days of delivery.", "note": ""},
+{"id": "F6", "label": "recovered", "quote": "Success measure: refund-related support emails drop by half within 3 months of launch.", "note": ""},
+{"id": "LEAD", "label": "recovered", "quote": "The refund is paid to them as store credit, not to the buyer's card.", "note": ""}
+]}

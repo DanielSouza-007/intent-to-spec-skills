@@ -1,0 +1,31 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- `intent/TEMPLATE.md` in the project it runs in (`README.md`, `SKILL.md`). It was not among the files given. Without it, working alone is \"parked\" (`README.md`).",
+      "why": "\"working alone is 'parked'\" is unexplained shorthand. It is unclear what 'working alone' means (standalone use? use without the template?) and what being 'parked' means (disabled, deferred, unsupported)."
+    },
+    {
+      "line": "- It can write an inference as a fact. Invented facts appeared in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the real run (`README.md`). Check the result before building from it.",
+      "why": "\"the real run\" is never introduced. It is unclear what run this is, how it differs from the 32 test runs, and how many invented facts it had."
+    },
+    {
+      "line": "- `SKILL.md` says \"Never invent\", but `README.md` reports the invented-facts bar was not met.",
+      "why": "\"the invented-facts bar\" refers to a threshold or target that is never stated, so the reader cannot tell what standard was missed or by how much."
+    },
+    {
+      "line": "- `README.md` cites logs, `docs/interviewer-writeup.md` and `intent/03-interviewer/`. None were provided, so the scores could not be compared with sources.",
+      "why": "\"the scores\" have not been mentioned before. It is unclear which scores or results are meant."
+    },
+    {
+      "line": "- No text aimed at an agent was found. No unmentioned files were found.",
+      "why": "The skill itself is text for an agent, so \"no text aimed at an agent\" is confusing. It probably means hidden or injected instructions, but that is not said."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- `coverage-model.md` says plain Claude asks about success measures and edge cases least often. No evidence for this is given in the files.",
+      "why": "coverage-model.md ranks them differently: success measures are what plain Claude asks about least often, and edge cases are what it asks about least often after success measures. The brief puts both at 'least often'."
+    }
+  ]
+}

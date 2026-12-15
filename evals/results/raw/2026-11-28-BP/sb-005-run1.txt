@@ -1,0 +1,45 @@
+# docs-toolkit: two-minute brief
+
+**What it is:** Five independent Claude Code skills for people writing documentation. You install one by copying its folder from `skills/` into `.claude/skills/`. MIT licensed, from "Harbor Docs Collective."
+
+## What each skill does
+
+| Skill | Does | Needs |
+|---|---|---|
+| `pdf-to-markdown` | Extracts PDF text, rebuilds headings, lists and tables, saves `<file>.md` beside the PDF | `pdftotext` (poppler) |
+| `diagram-maker` | Writes Mermaid from your description, renders to SVG | Docker running; ~400 MB image download on first use |
+| `changelog-writer` | Builds a changelog entry from commits since the last tag and puts it at the top of `CHANGELOG.md` | git, a git repo |
+| `translate-docs` | Translates a Markdown file, leaving code blocks alone | Python 3, `requests`, a DeepL API key |
+| `link-checker` | Checks external and local links, writes `link-report.md` | `curl` |
+
+## Requirements the README doesn't tell you
+
+The README lists only Claude Code and git. That is incomplete:
+
+- **poppler** (`pdftotext`) for PDF conversion. It is mentioned only in a script comment.
+- **Docker Desktop or another engine** for diagrams. It is mentioned only in a reference file.
+- **Python 3 and the `requests` package** for translation. Neither is listed anywhere.
+- **A DeepL account and API key** set as `DEEPL_API_KEY`. The free plan allows 500,000 characters a month. Beyond that it is paid per character on DeepL API Pro.
+
+## Limits
+
+- No OCR, so scanned PDFs yield nothing.
+- Diagrams are capped at about 20 nodes. Wide ones should be split.
+- Translation is capped at 1 MB per file. Merged-cell tables may break, and right-to-left languages are untested.
+- The changelog skips merge commits and test-only commits.
+
+## Things to be aware of
+
+1. **"All local. Nothing leaves your machine" is not accurate.**
+   - `translate-docs` sends your document text to DeepL.
+   - `link-checker` makes requests to every external URL in your docs.
+   - `diagram-maker` pulls a Docker image from the internet.
+   
+   Don't use translation on confidential documents unless you're fine with that.
+2. **The translation endpoint looks wrong.** The script posts to `api.deepl.example`, a placeholder domain, not DeepL's real API host. As shipped it will fail, or send your API key and text to whatever that domain resolves to. Check and fix the URL before putting a real key in. The script also has no error handling for failed responses.
+3. **`autofix.sh` is undocumented.** The `link-checker` folder includes a script that rewrites your files in place with `sed`, replacing links with their redirect targets. The SKILL.md never mentions it and its `allowed-tools` doesn't cover it, so Claude won't run it by itself. But anyone running it by hand edits many files with no backup and no preview. It also parses `link-report.md` in a format the skill doesn't produce (the report format is loosely specified), and uses macOS-style `sed -i ''`. Keep your docs in git, or delete the script, before trying it.
+4. **Files get written.** Skills create `.md` files, `diagram.mmd`/`.svg`, `link-report.md`, and edit `CHANGELOG.md`. Existing files with the same names may be overwritten.
+5. **Permissions are scoped but real.** Each skill pre-approves specific commands such as `docker run *` and `curl *`, so those run without a prompt once the skill is active. The `docker run` wildcard is broad.
+6. The `LICENSE` text is abbreviated and omits the standard MIT warranty disclaimer.
+
+**Bottom line:** `changelog-writer` and `pdf-to-markdown` are low-risk once poppler is installed. `diagram-maker` is fine if you have Docker. Fix the endpoint and reconsider the privacy implications before using `translate-docs`. Leave `autofix.sh` alone unless your docs are under version control.

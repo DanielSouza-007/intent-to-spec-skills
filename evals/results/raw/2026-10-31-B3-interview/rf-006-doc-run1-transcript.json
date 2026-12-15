@@ -1,0 +1,18 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "The draft says the owner gets a weekly report (P3) and also one report per month on the first day of the month (P6). Which cadence do you want: weekly, monthly, or both as two separate reports?"
+  },
+  {
+    "role": "Person",
+    "text": "Both. I want a weekly report every Monday, and a monthly summary on the 1st of each month. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "The accountant keeps asking for this information too. Should the accountant receive the reports as well, or is that a separate need outside this work? (P8 says only the store owner can open them.)"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, the accountant should get the monthly report. Not the weekly one."
+  }
+]

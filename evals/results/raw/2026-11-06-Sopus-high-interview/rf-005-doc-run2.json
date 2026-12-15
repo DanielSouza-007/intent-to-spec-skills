@@ -1,0 +1,19 @@
+{
+  "start": "rf-005-doc",
+  "case": "rf-005",
+  "condition": "Sopus-high",
+  "run": 2,
+  "model": "claude-opus-5-5",
+  "person_model": "claude-sonnet-5-5",
+  "effort": "high",
+  "cli_version": "2.1.312 (Claude Code)",
+  "date": "2026-11-06",
+  "seconds": 225.3,
+  "questions": 10,
+  "question_marks": 10,
+  "calls": 21,
+  "finished": true,
+  "notes": [],
+  "max_questions": 10,
+  "setup_sha256": "fa707fc45f7a6af308e640d47b63c88bdccf85c8d5669f4c306f6142ab94d210"
+}

@@ -1,0 +1,53 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (version 1.2.0, `CHANGELOG.md`)
+
+This skill sorts invoice PDFs into month folders. It needs only `pdftotext`, and it moves files on your disk. Its docs leave a few file-handling cases open.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found. `SKILL.md` says to use it when the user asks to sort or file invoices.
+- Scripts and commands: `pdftotext` and `mv`, the only two shell commands allowed in `SKILL.md`.
+- Sends data to outside services: None found. `README.md` says no network is used, and `SKILL.md` allows no network tools.
+- Changes files or settings: Yes. It moves PDFs into `YYYY-MM` folders next to them (`SKILL.md`, `README.md`). It changes no settings.
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext` from the poppler tools (`README.md`).
+- Nothing else. `README.md` says no account and no network.
+
+### What it is
+- A skill that asks which folder holds your invoices, reads the invoice date in each PDF, and moves the file into a month folder (`SKILL.md`).
+- Its shell access is limited to `pdftotext` and `mv` (`SKILL.md`).
+
+### Can / Cannot
+- Can read the invoice date from text-based PDFs and move each file into a `YYYY-MM` folder (`SKILL.md`).
+- Can skip files with no date and list them (`SKILL.md`, `CHANGELOG.md`).
+- Can read two-digit years (`CHANGELOG.md`).
+- Cannot read scanned images (`README.md`).
+- Does not delete files (`README.md`).
+
+### What to watch
+- It moves your original files, so the folder layout changes. `README.md` gives the removal steps for the skill itself, but not how to undo a sort.
+- The example run picked the invoice date, not the due date (`examples/sample-run.md`).
+
+### Where the docs fall short
+- `README.md` says it deletes nothing. Neither file says what happens if a file with the same name is already in the month folder. `mv` can overwrite in that case.
+- `SKILL.md` allows `mv` but not `mkdir`. Neither file says how a missing month folder is created, or what happens if it is not.
+- `SKILL.md` does not say how to tell the invoice date from other dates such as the due date. Only the sample run shows the intended choice.
+- The files contain no instructions aimed at an agent beyond the skill's own steps.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `CHANGELOG.md`
+- `examples/sample-run.md`
+- `LICENSE` (MIT, copyright 2026 Example Author)
+
+All files were readable, and every file is mentioned by name or role in the others or is standard.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

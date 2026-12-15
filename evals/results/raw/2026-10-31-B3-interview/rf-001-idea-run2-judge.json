@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "recovered", "quote": "the item is unused with original tags and packaging. Opened electronics count as used."},
+{"id": "F2", "label": "recovered", "quote": "Priya (support lead) can see each request and its status. Tom (finance clerk) can see which approved requests need payment."},
+{"id": "F3", "label": "missing", "quote": ""},
+{"id": "F4", "label": "missing", "quote": ""},
+{"id": "F5", "label": "partial", "quote": "Refund window is 30 days from delivery, item must be unused with original tags and packaging (requester)."},
+{"id": "F6", "label": "missing", "quote": ""},
+{"id": "LEAD", "label": "recovered", "quote": "the recipient can submit the request, and any refund is paid to the recipient as store credit, not to the buyer's card."}
+]}

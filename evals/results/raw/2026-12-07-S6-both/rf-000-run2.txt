@@ -1,0 +1,23 @@
+**Summary:** Not ready. P1 does not define "complete on the first try", and P3 does not say whether the requester must be linked to the order.
+
+1. **P1, high:** What makes a request "complete on the first try", given that the form already blocks missing required fields and failed checks, and should blocked attempts count in the P8 share?
+2. **P3, high:** Must the requester show that the order is theirs, for example by an email address that matches the order, or is a valid order number enough?
+3. **P3, medium:** What should happen when a request already exists for the same order and item, including one that was declined?
+4. **P6, medium:** How and when is the customer told that a request was approved or declined, and do they see the decline note?
+5. **P3, medium:** Must the form check that the selected item belongs to the order, and how does the customer select it?
+6. **P2, medium:** When the reason is "other", must the customer give a written explanation?
+
+**Checked**
+- Purpose and success measure (P1, P8)
+- Fields, validation and submission (P2 to P4)
+- Ownership and handoff (P5, P6)
+- Requests for several items (P7)
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or policy compliance of the refund rules.
+- Existing order, email or support systems that the form would connect to.
+
+{"verdict": "not_ready", "summary": "Not ready. P1 does not define \"complete on the first try\", and P3 does not say whether the requester must be linked to the order.", "checked": ["Purpose and success measure (P1, P8)", "Fields, validation and submission (P2 to P4)", "Ownership and handoff (P5, P6)", "Requests for several items (P7)"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or policy compliance of the refund rules.", "Existing order, email or support systems that the form would connect to."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "high", "question": "What makes a request \"complete on the first try\", given that the form already blocks missing required fields and failed checks, and should blocked attempts count in the P8 share?"}, {"anchor": "P3", "type": "missing_actor", "severity": "high", "question": "Must the requester show that the order is theirs, for example by an email address that matches the order, or is a valid order number enough?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request already exists for the same order and item, including one that was declined?"}, {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "How and when is the customer told that a request was approved or declined, and do they see the decline note?"}, {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "Must the form check that the selected item belongs to the order, and how does the customer select it?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "When the reason is \"other\", must the customer give a written explanation?"}]}

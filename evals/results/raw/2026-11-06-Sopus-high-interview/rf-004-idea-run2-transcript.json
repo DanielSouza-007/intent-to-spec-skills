@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today when a customer wants to return part of an order or swap an item for another one, and what does that cost?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't have numbers on that. I haven't tracked how often it comes up or what it costs us. Sale items are a different story, mind you."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said sale items are a different story. What is different about them?"
+  },
+  {
+    "role": "Person",
+    "text": "Sale items are final sale. They can't be exchanged or refunded at all."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Apart from sale items, what decides whether an item can be returned or swapped for another one?"
+  },
+  {
+    "role": "Person",
+    "text": "For a swap, it has to be the same product in a different size or color. I have not decided anything else, like a time limit or the item's condition."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer returns part of an order, what do they get back for the returned items?"
+  },
+  {
+    "role": "Person",
+    "text": "They get the refund for the item they send back. For a bundle, that's the item's share of the bundle price, based on the items' list prices."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once customers can return part of an order or swap an item for another one, how will you tell that it worked, and who checks that?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided that yet. I haven't set any way to measure it, or who would check."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where do the orders, and the list prices you use for bundle refunds, come from today?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know. I haven't looked into where that data comes from or how it's stored."
+  },
+  {
+    "role": "Interviewer",
+    "text": "After a customer asks to return part of an order or swap an item, who does each step until they get the refund or the other item?"
+  },
+  {
+    "role": "Person",
+    "text": "Support settles the price difference. If the customer owes money, they email a payment link. If we owe money, they send a partial refund. I haven't decided who does the other steps."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer wants to swap an item and the size or color they want is not available, what should happen?"
+  },
+  {
+    "role": "Person",
+    "text": "The customer chooses: wait up to 14 days for the item to come back in stock, or take a refund instead."
+  },
+  {
+    "role": "Interviewer",
+    "text": "If the size or color the customer is waiting for does not come back in stock within the 14 days, what happens then?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided what happens after the 14 days. The customer picks between waiting or a refund, but I haven't set what happens if the wait runs out."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a customer sends an item back for a refund or a swap, who pays the shipping cost?"
+  },
+  {
+    "role": "Person",
+    "text": "I have not decided who pays for return shipping. I haven't set any rule for that yet."
+  }
+]

@@ -1,0 +1,56 @@
+```json
+{
+  "verdict": "not_ready",
+  "summary": "Not ready: the refund window contradicts itself (P2, P6), and the document does not say who decides a request (P3) or how an item is judged defective (P4).",
+  "checked": [
+    "P1 to P8 for missing actors, undefined edge cases and ambiguous terms.",
+    "Consistency between the eligibility, handling, amount, payment and notification rules.",
+    "Whether the stated criteria can be tested."
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Compliance with consumer protection, payment or privacy law.",
+    "Fit with any existing order, payment or email systems."
+  ],
+  "flags": [
+    {
+      "anchor": "P6",
+      "type": "contradiction",
+      "severity": "high",
+      "question": "P2 allows requests within 30 days of delivery, but P6 declines those received after 14 days: which limit applies, or under what conditions does each apply?"
+    },
+    {
+      "anchor": "P3",
+      "type": "missing_actor",
+      "severity": "high",
+      "question": "Who or what approves or declines a request (automatic rules, a staff member or both), and on what criteria?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "high",
+      "question": "Who determines that an item is defective, and on what evidence, given that this decides whether the 10 percent fee is charged?"
+    },
+    {
+      "anchor": "P4",
+      "type": "undefined_edge_case",
+      "severity": "high",
+      "question": "Must the returned item be received and inspected before the refund is issued, or can the money be paid before then?"
+    },
+    {
+      "anchor": "P4",
+      "type": "ambiguous_term",
+      "severity": "medium",
+      "question": "What counts as \"reasonable condition\", and what happens to the refund and the item if it does not meet that standard, including when the item is defective?"
+    },
+    {
+      "anchor": "P5",
+      "type": "untestable_criterion",
+      "severity": "medium",
+      "question": "What measurable targets define \"simple and fast\", such as the maximum number of steps to submit or days until the refund is paid?"
+    }
+  ]
+}
+```

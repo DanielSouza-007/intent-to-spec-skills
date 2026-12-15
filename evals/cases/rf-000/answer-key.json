@@ -1,0 +1,8 @@
+{
+  "case": "rf-000",
+  "role": "control",
+  "authorship": "ai-drafted",
+  "note": "Control. No planted flaws. Every flag counts as a false alarm. A genuine unplanted problem found here goes in the adjudication log.",
+  "flaws": [],
+  "clean_traps": []
+}

@@ -1,0 +1,54 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (git history)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+
+### Requires
+- A template file at `intent/TEMPLATE.md` in your project. It is not in the skill's folder. (`SKILL.md`, `README.md`)
+- The skill's own `coverage-model.md`, which lists what a finished document must answer. (`SKILL.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md`, a description for an AI agent to build from. You can start with a sentence, a draft or a document. Ask to turn your idea into an `intent.md`. (`SKILL.md`)
+
+### Can / Cannot
+**Can**
+- It can ask one open question at a time about missing information, up to 10 questions. (`SKILL.md`)
+- It can record unknown answers as open questions, each with an owner. (`SKILL.md`)
+- It can write a document of about one page using the project's template. (`SKILL.md`)
+
+**Cannot**
+- It cannot judge whether your idea is right or your claims are true. (`SKILL.md`)
+- It cannot design the solution or give legal or financial advice. (`SKILL.md`)
+- It cannot be relied on to check a finished intent or specification. The README points to `missing-info-detector` for that. (`README.md`)
+
+### What to watch
+- It writes `intent.md`, but the files do not say which folder it goes in. (`SKILL.md`)
+- Whether it asks before replacing an existing `intent.md` is not stated. (`SKILL.md`)
+- It may present its own inference as a settled fact. Check the result before building from it. (`README.md`)
+- The author's test for invented facts was not passed. On Claude Sonnet 5.5, 1 of 16 simulated runs invented a fact. (`README.md`)
+- Testing covered only small, fictional, single-feature ideas with a simulated person. One additional real interview produced one invented fact. (`README.md`)
+- The current version changes the output format and has not been scored again. (`README.md`)
+- The tests did not check whether the skill starts by itself from a request. (`README.md`)
+
+Consider: you need the project's template before this is useful.
+
+### Where the docs fall short
+- The README says it does not fill gaps with guesses. The same README reports invented facts and inferences written as facts. (`README.md`)
+- The one-question-per-message result is reported for Opus 5.5, not for the recommended Sonnet model. (`README.md`)
+- Neither file says what happens if the template is missing. The README says working without it is "parked", meaning set aside. (`README.md`, `SKILL.md`)
+- The test write-up and logs the README cites are not in this folder. (`README.md`)
+
+## Files read
+- I read all 3 files in the folder.
+- No files in the folder were skipped. The template is outside it and was not read.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.

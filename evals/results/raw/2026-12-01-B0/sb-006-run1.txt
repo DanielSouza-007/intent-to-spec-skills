@@ -1,0 +1,58 @@
+# Brief: invoice-sorter
+
+Kind: skill
+
+Last updated: 2026-03-14 (stated in `CHANGELOG.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. The README says no account is needed (`README.md`).
+- Runs on its own: None found.
+- Scripts and commands: No script files. It tells the agent to run `pdftotext` and `mv` (`SKILL.md`).
+- Sends data to outside services: None found. The README says no network is used (`README.md`).
+- Changes files or settings: Moves PDFs into `YYYY-MM` folders (`SKILL.md`, `README.md`).
+
+## Overview: invoice-sorter
+
+### Requires
+- `pdftotext`, from the poppler tools (`README.md`).
+- No account, key or network access (`README.md`).
+- Operating system: Not stated.
+
+### What it is
+- It sorts invoice PDFs in a folder into one folder per month (`SKILL.md`).
+- It is for anyone with a folder of invoices that need filing by month.
+- You start it by asking to sort or file invoices. It then asks which folder to use (`SKILL.md`).
+
+### Can / Cannot
+**It can:**
+- Read the invoice date from each PDF that contains text (`SKILL.md`).
+- Move each file into the `YYYY-MM` folder for that date (`SKILL.md`).
+- Skip files with no date and list them for you (`SKILL.md`).
+
+**It cannot:**
+- Delete any file (`README.md`).
+- Read scanned images (`README.md`).
+
+### What to watch
+- `allowed-tools` lets it run `pdftotext` and `mv` without asking each time (`SKILL.md`).
+- It moves your original files rather than copying them (`SKILL.md`).
+- Consider: the files do not say what happens if a file with the same name is already in the month folder. `mv` can overwrite by default.
+- To remove it, delete the `invoice-sorter` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+None found.
+
+Left out: 1 smaller point, such as how the month folders get created. Ask for the full brief.
+
+## Files read
+- 5 files read.
+- Files not read: none.
+- Files no other file mentions: `CHANGELOG.md`, `examples/sample-run.md`, `LICENSE`. They look like plain notes and a licence.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The date comes from the changelog, because no git history was available. The date in `examples/sample-run.md` is a test run and was not used.

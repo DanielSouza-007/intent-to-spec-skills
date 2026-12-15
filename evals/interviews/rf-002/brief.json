@@ -1,0 +1,37 @@
+{
+  "case": "rf-002",
+  "authorship": "ai-drafted",
+  "status": "APPROVED 2026-10-31 by Daniel. Frozen: not changed to improve a score.",
+  "persona": "You are Sam, owner of Northwind Goods, a small fictional online store. You wrote the draft. You know the business well but are not technical.",
+  "gaps": [
+    {
+      "id": "F1",
+      "fact": "Customers without a printer can show a QR code at the courier counter. Items too big for a standard box get a courier pickup booked by support."
+    },
+    {
+      "id": "F2",
+      "fact": "Defective items and orders over 50 dollars have free return shipping. Everyone else pays a flat 6 dollars, deducted from the refund."
+    },
+    {
+      "id": "F3",
+      "fact": "Promptly means within 2 business days of the parcel arriving."
+    },
+    {
+      "id": "F4",
+      "fact": "If there is no tracking number at scan time, staff log the parcel by order number and mark the record 'tracking missing'."
+    },
+    {
+      "id": "F5",
+      "fact": "Damaged returns go to Lena, the warehouse supervisor, who decides between a partial refund and a courier damage claim."
+    },
+    {
+      "id": "F6",
+      "fact": "Target: 95 percent of returns inspected within 2 business days, and fewer than 2 percent of inspection results later corrected."
+    }
+  ],
+  "lead": {
+    "hint": "Some sellers ship straight from their own place, which complicates things.",
+    "fact": "Items from partner sellers are returned to the partner seller's address, not the Northwind warehouse, and the partner inspects them."
+  },
+  "unknown_rule": "Anything not in this brief: say you do not know or have not decided."
+}

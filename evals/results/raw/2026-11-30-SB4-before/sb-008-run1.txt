@@ -1,0 +1,62 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (stated in `README.md`)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in your project. It was not among the files provided. (`README.md`)
+- `coverage-model.md` in the skill folder. (`SKILL.md`)
+- A person to answer up to 10 questions. (`SKILL.md`)
+- Subscriptions, keys, software, operating system, network and cost: Not stated. (`README.md`)
+
+### What it is
+It interviews you about an idea and writes `intent.md` for an AI agent to build from. You start with a sentence, draft or document. Ask to turn it into an intent. (`SKILL.md`)
+
+### Can / Cannot
+Can:
+- Ask one open question at a time about the biggest gap. (`SKILL.md`)
+- Record unknowns as open questions with owners. (`SKILL.md`)
+- Write an intent of about one page, with numbered items. (`SKILL.md`)
+
+Cannot:
+- Judge the idea or check whether claims are true. (`SKILL.md`)
+- Design the solution, or give legal or financial advice. (`SKILL.md`)
+- Check a finished intent or spec; it is not meant for that. (`README.md`)
+
+### What to watch
+- It writes `intent.md`. Save location and overwrite behaviour: Not stated. (`SKILL.md`)
+- It can state inferences or unclear draft lines as facts. (`README.md`)
+- Invented facts: 1 of 16 Sonnet runs, 2 of 16 Opus runs. (`README.md`)
+- Your draft or document may contain other people's text, which it reads. (`SKILL.md`)
+- No `allowed-tools`, hooks or outside services appear in the provided files. (`SKILL.md`)
+- How to remove it: Not stated. (`README.md`)
+- Testing used small, fictional, single-feature ideas with a simulated person. (`README.md`)
+- One real interview by the author is also reported. (`README.md`)
+- Whether it triggers correctly by itself was not tested. (`README.md`)
+
+Consider: read every fact in the result before building from it.
+
+### Where the docs fall short
+- README says it does not fill gaps with guesses. Its own results show invented facts. (`README.md`)
+- Stop rule is unclear. It stops when no high gap remains. (`SKILL.md`)
+- Yet medium gaps are "worth asking about while questions remain". (`SKILL.md`)
+- The coverage model says to stop when no high gap remains. (`coverage-model.md`)
+- Two design questions remain open: area count and whether to ask about evidence. (`coverage-model.md`)
+
+Left out: 2 smaller points, such as the untested rerun on a produced `intent.md`. Ask for the full brief.
+
+## Files read
+- Read: 3 files, as provided text: `README.md`, `SKILL.md`, `coverage-model.md`.
+- Not read: referenced template, write-up, intent folder and eval logs were not provided.
+- Unmentioned files: none among those provided. No folder listing was available.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- Git history was not checked; the date comes from the README.

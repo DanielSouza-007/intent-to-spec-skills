@@ -1,0 +1,44 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: standup-notes
+
+### Requires
+- Nothing beyond Claude Code. The README says no account, network or packages are needed. (`README.md`)
+
+### What it is
+It turns your rough notes into a short standup update. It is for anyone who needs to report what is done, in progress and blocked. You start it by asking for a standup update. (`SKILL.md`)
+
+### Can / Cannot
+**Can**
+- It can read the notes you paste. (`SKILL.md`)
+- It can return Done, Doing and Blocked lists, with one short line per item. (`SKILL.md`)
+
+**Cannot**
+- It cannot write or send anything, according to the README. (`README.md`)
+- It cannot add items that are not in your notes, under its instructions. (`SKILL.md`)
+
+### What to watch
+- Its input is the text you paste, which may include other people's words. (`SKILL.md`)
+- The files set up no hooks, scheduled jobs or MCP servers. (`SKILL.md`)
+- The skill's header has no `allowed-tools` list. (`SKILL.md`)
+- To remove it, delete the `standup-notes` folder from `.claude/skills/`. (`README.md`)
+
+### Where the docs fall short
+- No other file mentions the example week of notes. It contains sample notes and no instructions. (`examples/week.md`)
+
+## Files read
+- Four files were read: `README.md`, `SKILL.md`, `examples/week.md` and `LICENSE`.
+- No supplied file was skipped.
+- No other file mentions `examples/week.md` or `LICENSE`.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The files were supplied as pasted text, so the folder and its git history were not checked.

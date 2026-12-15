@@ -1,0 +1,19 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "- Consider: the session ID you give is passed straight to the scripts as a command argument.",
+      "why": "\"Consider:\" is a bare label that doesn't say what the risk is or what the reader should do. It might hint at command injection through a crafted session ID, or it might only be a note about how input flows, so the reader has to guess the concern."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "- Scripts and commands: `scripts/fetch_laps.py` and `scripts/report.py` via `python3`; `pip install` (`SKILL.md`).",
+      "why": "SKILL.md only runs the two python3 scripts and points to references/setup.md for setup. The `pip install -r requirements.txt` command is in references/setup.md, not SKILL.md."
+    },
+    {
+      "line": "- It cannot cover seasons before 2018 (`references/setup.md`).",
+      "why": "setup.md only says older seasons use the same session ID format back to 2018. It says nothing about whether earlier seasons are supported, so this claim is not in the files."
+    }
+  ]
+}

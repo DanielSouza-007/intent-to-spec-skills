@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today with returns and warehouse intake at Northwind Goods that this document is meant to fix?"
+  },
+  {
+    "role": "Person",
+    "text": "I can't give you a specific list of what goes wrong today. I haven't pinned that down yet, so I'd rather not guess. Some sellers ship straight from their own place, which complicates things."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When an order came from a seller who ships straight from their own place, what happens to the return of that item?"
+  },
+  {
+    "role": "Person",
+    "text": "Those items go back to the seller's own address, not to our warehouse. The seller inspects them themselves."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When the seller inspects a returned item themselves, how does Northwind Goods learn the inspection result so the refund can be released?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know yet. We haven't decided how the seller tells us the result."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When warehouse staff record a returned item as damaged and it is escalated, what happens to that customer's refund?"
+  },
+  {
+    "role": "Person",
+    "text": "Lena, our warehouse supervisor, looks at it and decides between a partial refund and a courier damage claim. I haven't decided what happens to the customer's refund while she decides."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Once this is built, how will you tell that returns and warehouse intake are working the way you want?"
+  },
+  {
+    "role": "Person",
+    "text": "Two things: 95 percent of returns inspected within 2 business days of arriving, and fewer than 2 percent of inspection results corrected later."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which of the rules in P2 to P8 also apply to returns that go back to the seller's own address?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't worked through which rules apply to those returns. P5 doesn't fit as written, because the seller inspects the item, not our warehouse staff. For the rest, I haven't decided."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P5, what is the difference between an item your staff record as \"defective\" and one they record as \"damaged\"?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't written down a clear definition of the difference. Damaged ones go to Lena for a decision, but I haven't spelled out what makes an item \"damaged\" instead of \"defective.\""
+  },
+  {
+    "role": "Interviewer",
+    "text": "Which tools or systems hold the return record and issue the refund today?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided or written down which tools or systems we use for that. I don't have an answer for you yet."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What happens to the return and the refund when the customer has not dropped the parcel at a courier counter within the 14 days the return label is valid?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what happens in that case. We haven't worked out what happens to the return or the refund once the label expires."
+  },
+  {
+    "role": "Interviewer",
+    "text": "In P2, who accepts a refund request before the customer receives the return label?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided who accepts the refund request. I haven't worked out that step yet."
+  }
+]

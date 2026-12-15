@@ -1,0 +1,20 @@
+**Not ready:** there are high-severity gaps at P1 (what counts as "complete") and P3 (who may request a refund, and for which item).
+
+1. **P1, P8 (high):** What makes a request "complete on the first try", given that P2 and P3 appear to stop incomplete or invalid requests from being submitted, and should failed attempts be recorded and counted?
+2. **P3 (high):** Must the email address and selected item match the order, or can anyone with a valid order number request a refund?
+3. **P4, P7 (medium):** What should happen when a request is submitted for an item that already has a refund record, including a declined one, or when the order holds several units of that item?
+4. **P6 (medium):** How and when is the customer told that the request was approved or declined, and do they see the decline note?
+5. **P3 (medium):** Which system holds the order and delivery data, and what should the form do if it is unavailable or has no delivery date?
+6. **P2 (medium):** When the reason is "other", must the customer explain it in a text field?
+
+**Checked**
+- Whether this is a requirements document (it is).
+- Actors and ownership, form fields, validation, submission, handoff, handling of several items and the success measure.
+- Gaps and contradictions between P1 and P8.
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Any existing order, support or payment systems, and any policy outside this document.
+- Legal, privacy or accessibility requirements that may apply.

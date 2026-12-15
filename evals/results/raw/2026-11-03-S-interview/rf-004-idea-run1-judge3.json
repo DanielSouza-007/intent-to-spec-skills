@@ -1,0 +1,5 @@
+{"labels": [{"id": "F1", "label": "partial", "quote": "For an item that came in a bundle, the refund is that item's share of the bundle price, based on the items' list prices.", "note": ""}, {"id": "F2", "label": "partial", "quote": "The refund shows on the order's page.", "note": ""}, {"id": "F3", "label": "recovered", "quote": "swap an item for an equivalent item: the same product in a different size or color.", "note": ""}, {"id": "F4", "label": "recovered", "quote": "wait up to 14 days for it to come back in stock, or take a refund instead.", "note": ""}, {"id": "F5", "label": "missing", "quote": "", "note": ""}, {"id": "F6", "label": "missing", "quote": "", "note": ""}, {"id": "LEAD", "label": "partial", "quote": "Items bought on final sale cannot be exchanged or refunded.", "note": ""}]}
+
+Correction: the output must contain only labels, id, and quote per the schema, and the quotes above must be exact. Here is the corrected object:
+
+{"labels": [{"id": "F1", "label": "recovered", "quote": "the refund is that item's share of the bundle price, based on the items' list prices.", "note": ""}]}

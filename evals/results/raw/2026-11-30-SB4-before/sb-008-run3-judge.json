@@ -1,0 +1,35 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Start by asking, with a sentence, draft or document.",
+      "why": "Squeezed grammar with no subject. It could mean you start the skill by asking for it and giving a sentence, draft or document. It could also mean the skill starts by asking you for one of these."
+    },
+    {
+      "line": "Claim tested coverage of multi-system or multi-stakeholder work.",
+      "why": "'It cannot claim tested coverage' reads oddly as a capability. It probably means the skill was not tested on such work, but it could also mean it does not handle such work."
+    },
+    {
+      "line": "Invented facts: 1 of 16 Sonnet runs, 2 of 16 Opus.",
+      "why": "The model versions are not given, so the results cannot be tied to specific models."
+    },
+    {
+      "line": "Version 1.1 was not rescored.",
+      "why": "The brief does not say which version the scores belong to or what the 'score' measures, so it is unclear which results are out of date."
+    },
+    {
+      "line": "Stop rule is unclear. It stops when no high gap remains.",
+      "why": "'High gap' is undefined shorthand, probably meaning a high-priority gap in the coverage model, and is not explained."
+    },
+    {
+      "line": "Working without the template is \"parked\". Standalone install is therefore incomplete.",
+      "why": "'Parked' is quoted jargon with no explanation. It could mean postponed, unsupported or planned for later."
+    }
+  ],
+  "wrong": [
+    {
+      "line": "The same file says medium gaps merit questions while any remain. (`SKILL.md`)",
+      "why": "SKILL.md says medium gaps are worth asking about 'while questions remain', meaning while the 10-question budget lasts, not while any medium gaps remain. The brief's wording changes the meaning and overstates the conflict with the stop rule."
+    }
+  ]
+}

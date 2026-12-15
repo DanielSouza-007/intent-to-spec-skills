@@ -1,0 +1,52 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account, no network and no packages.
+- Runs on its own: None found.
+- Scripts and commands: One command, `git diff --staged`, pre-approved in `SKILL.md` through `allowed-tools`.
+- Sends data to outside services: None found. `README.md` says no network.
+- Changes files or settings: None found. `README.md` says it writes no file, and `SKILL.md` says not to run `git commit`.
+
+## Overview: commit-message-helper
+
+### Requires
+- git, and a git repository (`README.md`).
+- Something staged. If nothing is staged, the skill tells you so and stops (`SKILL.md`).
+
+### What it is
+A single skill that reads your staged changes and suggests a commit message (`SKILL.md`). It is triggered when you ask for a commit message or what to write for this commit (`SKILL.md`).
+
+### Can / Cannot
+- Can read the staged diff (`SKILL.md`, `README.md`).
+- Can suggest one message: a summary line of at most 50 characters in the imperative, a blank line, then up to five short lines on why (`SKILL.md`).
+- Cannot commit. You copy the message and commit yourself (`README.md`).
+- Cannot read unstaged changes or other branches (`README.md`).
+- Cannot write files (`README.md`).
+
+### What to watch
+- The only pre-approved command is `git diff --staged` (`SKILL.md`). Other commands would need your normal approval.
+- The staged diff is untrusted text. Comments or strings in your code could contain instructions aimed at the agent. Neither file mentions this.
+- Nothing runs on its own. The skill acts only when you ask for a commit message (`SKILL.md`).
+- The diff is read by your Claude session. That is how any skill works, and the files do not describe it.
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` and `SKILL.md` agree on what the skill does. I found no contradictions and no text aimed at an agent.
+- No version, release date or license is given in either file.
+- `README.md` gives only the project-level removal path. It does not say where a personal install would live.
+- Neither file says how a very large diff is handled.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+
+No files were unreadable, and no unmentioned files were found.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

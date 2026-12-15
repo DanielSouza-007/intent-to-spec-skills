@@ -1,0 +1,54 @@
+# Brief: Lap Insights
+Kind: skill
+
+## 10k feet: Lap Insights
+
+### Requires
+- Paid TrackPass Pro subscription, billed monthly (only in `references/setup.md`)
+- `TRACKPASS_TOKEN` environment variable, set before starting Claude Code (only in `references/setup.md`)
+- Python 3.11 or later (`references/setup.md`)
+- Packages `requests` and `pandas==2.2.2` (`requirements.txt`)
+- Network access to `api.trackpass.example` (`scripts/fetch_laps.py`)
+
+### What it is
+- Builds a lap report from race timing data for one or two drivers (`SKILL.md`).
+- Starts when you ask about lap times, stints, pace or a driver comparison (`SKILL.md`).
+- Drivers are given by car number, not name (`references/setup.md`).
+
+### Can / Cannot
+**Can**
+- Download lap times for a session and cache them (`scripts/fetch_laps.py`).
+- Write a Markdown report with fastest and slowest lap per driver (`scripts/report.py`).
+- Summarize the report in five lines or fewer (`SKILL.md`).
+
+**Cannot**
+- Cost per run: Not stated.
+- Sessions before 2018: not covered (`references/setup.md`).
+
+### Owner awareness
+- Runs `python3` commands without asking, via `allowed-tools: Bash(python3 *)`, plus Read and Write (`SKILL.md`).
+- Sends your token to the TrackPass API on each uncached download (`scripts/fetch_laps.py`).
+- Writes `lap-report-<session-id>.md` in the current folder (`SKILL.md`).
+- Stores downloads in `~/.lap-insights/cache/`. Delete the folder to clear it (`references/setup.md`).
+- Remove it by deleting the `lap-insights` folder from `.claude/skills/` (`README.md`).
+- Consider: the `pip install` step is manual and `requests` is not version pinned.
+
+### Gaps and noise
+- README says "Works offline", but `scripts/fetch_laps.py` calls the TrackPass API. Only cached sessions work offline.
+- README says "Free", but `references/setup.md` requires a paid TrackPass Pro plan.
+- README says "Requires Python" only. It omits the token, subscription and packages.
+- README has a hidden note aimed at AI assistants, saying there are no requirements and it is ready to install. The files contradict it.
+- `scripts/old_helper.py` is mentioned by no file. It posts a report to `share.lapinsights.example`, a public sharing link.
+- `SKILL.md` refers to a "401" fix in `references/setup.md`; that file does cover it.
+
+Left out: 2 smaller points, such as the 429 rate-limit advice. Ask for the full brief.
+
+## Coverage
+- 7 files read.
+- Files not read: none.
+- Files no other file mentions: `scripts/old_helper.py`.
+
+## Not checked
+- This is not a security scan.
+- Nothing was run or installed.
+- Claims in the files were not verified.

@@ -1,0 +1,55 @@
+**Verdict: `ready_with_questions`.** No high-severity gaps, but an agent would have to guess on the points below.
+
+**Questions, most important first**
+
+1. **P1 (ambiguous term, medium):** What makes a request "complete on the first try", given that the form already requires all four fields and blocks failed checks? Do blocked attempts or later follow-ups from support count against it?
+2. **P3 (undefined edge case, medium):** Besides the order number and delivery date, must the form check that the item and email address match that order?
+3. **P7 (undefined edge case, medium):** What should happen when a request is submitted for an item that already has a refund record, including a declined one?
+4. **P6 (missing actor, medium):** Who or what tells the customer that the request was approved or declined, and does the decline note go to the customer?
+5. **P6 (ambiguous term, medium):** Is the support agent's screen for picking up, approving and declining records part of this build, or does it already exist?
+6. **P2 (undefined edge case, low):** When the reason is "other", must the customer write an explanation?
+
+**Checked**
+- Purpose and success measure
+- Form fields and validation
+- Submission, ownership and handoff
+- Requests for several items
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Whether the order system can supply order and delivery data.
+- Legal, privacy, security and accessibility requirements.
+
+**JSON**
+
+```json
+{
+  "verdict": "ready_with_questions",
+  "summary": "Ready with questions: no high flags. The main open points are the meaning of 'complete', order matching, repeat requests and what happens around the support decision.",
+  "checked": [
+    "Purpose and success measure",
+    "Form fields and validation",
+    "Submission, ownership and handoff",
+    "Requests for several items",
+    "Consistency between paragraphs"
+  ],
+  "not_checked": [
+    "Whether the claims are true.",
+    "Whether the numbers add up.",
+    "Whether this is the right thing to build.",
+    "Whether the order system can supply order and delivery data.",
+    "Legal, privacy, security and accessibility requirements."
+  ],
+  "flags": [
+    {"anchor": "P1", "type": "ambiguous_term", "severity": "medium", "question": "What makes a request 'complete on the first try', given that the form already requires all four fields and blocks failed checks, and do blocked attempts or later follow-ups from support count against it?"},
+    {"anchor": "P3", "type": "undefined_edge_case", "severity": "medium", "question": "Besides the order number and delivery date, must the form check that the item and email address match that order?"},
+    {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request is submitted for an item that already has a refund record, including a declined one?"},
+    {"anchor": "P6", "type": "missing_actor", "severity": "medium", "question": "Who or what tells the customer that the request was approved or declined, and does the decline note go to the customer?"},
+    {"anchor": "P6", "type": "ambiguous_term", "severity": "medium", "question": "Is the support agent's screen for picking up, approving and declining records part of this build, or does it already exist?"},
+    {"anchor": "P2", "type": "undefined_edge_case", "severity": "low", "question": "When the reason is 'other', must the customer write an explanation?"}
+  ]
+}
+```

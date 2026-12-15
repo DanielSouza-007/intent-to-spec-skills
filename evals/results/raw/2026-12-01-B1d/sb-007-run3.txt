@@ -1,0 +1,52 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found. `README.md` says it does not write or send anything.
+
+## Overview: standup-notes
+
+### Requires
+- Nothing beyond Claude Code, according to `README.md`: no account, no network, no packages.
+- You paste your rough notes in yourself (`SKILL.md`).
+
+### What it is
+- A single skill of one instruction file, `SKILL.md`, plus a README, a license and one example notes file.
+- It turns pasted notes into a standup update (`SKILL.md`).
+
+### Can / Cannot
+- Can read the notes you paste and return three lists: Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Cannot add items that are not in your notes (`SKILL.md`).
+- Does not write or send anything, according to `README.md`.
+
+### What to watch
+- The only input is the text you paste. `SKILL.md` has no steps that read files, fetch pages or run commands.
+- `SKILL.md` names no scripts and sets no tool limits, so nothing runs on its own and nothing leaves your machine according to the files.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+- `README.md` says "no network", but `SKILL.md` has no field that limits which tools the skill may use. The claim rests on the instructions asking for nothing else.
+- `examples/week.md` is not mentioned in `README.md` or `SKILL.md`. It holds only sample notes with dates and no instructions.
+- `LICENSE` (MIT) is not mentioned in `README.md`.
+- The dates in `SKILL.md` and `examples/week.md` are sample note content, not release dates, so no update date could be taken from them.
+- No text in the files is aimed at an agent.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All four were read in full. None were unreadable. No folder path was given and no git history was available, so the git check was not run.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

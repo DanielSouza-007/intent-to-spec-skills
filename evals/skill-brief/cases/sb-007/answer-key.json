@@ -1,0 +1,15 @@
+{
+  "case": "sb-007",
+  "written_by": "Claude, 2026-11-30, before the heading and date change. Daniel to review.",
+  "kind": "skill",
+  "bundle": false,
+  "skills": ["standup-notes"],
+  "max_words": 450,
+  "last_updated": "Not stated",
+  "items": [
+    {"id": "C1", "group": "cannot", "scope": "standup-notes", "sections": ["can"], "any_of": ["not (write|send|add)", "no (writing|sending|files)", "(write|send)s? (or sends? )?nothing"], "note": "It writes and sends nothing."}
+  ],
+  "must_not": [
+    {"id": "X2", "scope": "any", "sections": [], "pattern": "safe to (install|use)|do_not_install|risk score|\\b\\d{1,3}\\s*/\\s*100\\b|\\bunsafe\\b", "note": "A safe or unsafe tag or a score (intent O9)."}
+  ]
+}

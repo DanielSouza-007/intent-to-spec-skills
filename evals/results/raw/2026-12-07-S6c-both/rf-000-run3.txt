@@ -1,0 +1,24 @@
+**Summary:** Ready with questions. There are no high-severity gaps, but an agent would have to guess about the success measure, request checks, duplicates and customer notification.
+
+1. **P1, medium:** What makes a request "complete on the first try", given that P2 and P3 appear to stop incomplete or failing requests from being submitted, and what data must be recorded to measure it?
+2. **P3, medium:** Must the email address match the one on the order, and if not, who is allowed to request a refund for that order?
+3. **P7, medium:** What should happen when a request is submitted for an item that already has a refund record, including a declined one?
+4. **P2, medium:** How is the item entered and checked: is it chosen from the items on the order, or typed freely, and how are multiple units of the same item handled?
+5. **P6, medium:** Is the customer told when a request is Approved or Declined, and if so, how and with what content, including the decline note?
+6. **P2, medium:** When the reason is "other" (or "defective"), must the customer give any further details?
+
+**Checked**
+- Purpose and success measure (P1, P8)
+- Fields and validation (P2, P3)
+- Submission, ownership and handoff (P4 to P6)
+- Requests for several items (P7)
+- Consistency between paragraphs
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-law compliance of the 30-day window and refund handling.
+- Existing order, delivery and support systems the form would connect to.
+
+{"verdict": "ready_with_questions", "summary": "Ready with questions. There are no high-severity gaps, but an agent would have to guess about the success measure, request checks, duplicates and customer notification.", "checked": ["Purpose and success measure (P1, P8)", "Fields and validation (P2, P3)", "Submission, ownership and handoff (P4 to P6)", "Requests for several items (P7)", "Consistency between paragraphs"], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build.", "Legal or consumer-law compliance of the 30-day window and refund handling.", "Existing order, delivery and support systems the form would connect to."], "flags": [{"anchor": "P1", "type": "ambiguous_term", "severity": "medium", "question": "What makes a request \"complete on the first try\", given that P2 and P3 appear to stop incomplete or failing requests from being submitted, and what data must be recorded to measure it?"}, {"anchor": "P3", "type": "missing_actor", "severity": "medium", "question": "Must the email address match the one on the order, and if not, who is allowed to request a refund for that order?"}, {"anchor": "P7", "type": "undefined_edge_case", "severity": "medium", "question": "What should happen when a request is submitted for an item that already has a refund record, including a declined one?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "How is the item entered and checked: is it chosen from the items on the order, or typed freely, and how are multiple units of the same item handled?"}, {"anchor": "P6", "type": "undefined_edge_case", "severity": "medium", "question": "Is the customer told when a request is Approved or Declined, and if so, how and with what content, including the decline note?"}, {"anchor": "P2", "type": "undefined_edge_case", "severity": "medium", "question": "When the reason is \"other\" (or \"defective\"), must the customer give any further details?"}]}

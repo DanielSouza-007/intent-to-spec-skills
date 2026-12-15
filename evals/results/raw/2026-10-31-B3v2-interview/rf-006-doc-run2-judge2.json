@@ -1,0 +1,9 @@
+{"labels": [
+{"id": "F1", "label": "recovered", "quote": "Refund rate = refunded amount divided by revenue for the same period."},
+{"id": "F2", "label": "invented", "quote": "The monthly review and follow-up routine in P4. It stays with the owner."},
+{"id": "F3", "label": "missing", "quote": ""},
+{"id": "F4", "label": "recovered", "quote": "Both a weekly report (Mondays) and a monthly summary (1st of the month)."},
+{"id": "F5", "label": "open", "quote": ""},
+{"id": "F6", "label": "missing", "quote": ""},
+{"id": "LEAD", "label": "recovered", "quote": "The accountant receives the monthly report only, never the weekly one."}
+]}

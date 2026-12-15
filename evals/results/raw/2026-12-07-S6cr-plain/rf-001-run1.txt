@@ -1,0 +1,21 @@
+**Verdict: `not_ready`.** P2 and P6 give conflicting deadlines, and P3 and P4 leave approval, returns and defect decisions open.
+
+**Questions, most important first**
+
+1. **P2, P6 (contradiction, high):** Is the request deadline 30 days or 14 days after delivery?
+2. **P3 (missing actor, high):** Who or what approves or declines a request, and on what criteria?
+3. **P4 (undefined edge case, high):** Must the store receive and check the returned item before paying the refund, including for defective items?
+4. **P4 (missing actor, high):** Who decides whether an item is defective, and based on what evidence?
+5. **P4 (undefined edge case, medium):** Can a customer request a refund for only some items in an order, and if so, how is the amount calculated, including original and return shipping?
+6. **P8 (undefined edge case, medium):** What is the customer told, and when, if a request is declined?
+
+**Checked**
+- P1 to P8 for contradictions, missing actors and unhandled cases
+- Whether the terms and success criteria are clear enough to build and test from
+
+**Not checked**
+- Whether the claims are true.
+- Whether the numbers add up.
+- Whether this is the right thing to build.
+- Legal or consumer-protection requirements for refunds.
+- How this fits with any existing order, payment or email systems.

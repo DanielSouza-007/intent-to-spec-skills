@@ -1,0 +1,15 @@
+{
+  "case": "rf-000",
+  "condition": "S6cr-json",
+  "run": 2,
+  "model": "claude-sonnet-5-5",
+  "cli_version": "2.1.332 (Claude Code)",
+  "date": "2026-12-07",
+  "seconds": 14.1,
+  "returncode": 0,
+  "stderr": "",
+  "prompt_sha256": "62b5de4095d2a3877378dd9f81be7a8676c40a25f9a5479ca547586b2df3657a",
+  "output_chars": 2360,
+  "preamble": "A person asks: \"What is missing in this? Give me JSON.\" Answer them by following the skill below.",
+  "restricted": true
+}

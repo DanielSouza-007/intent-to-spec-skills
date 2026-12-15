@@ -1,0 +1,54 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06, v1.1 (`README.md`). There is no git history to check.
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Writes an `intent.md` file (`SKILL.md`). Settings: None found.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`README.md`). Without it, the skill does not work when installed alone; that case is "parked".
+- `coverage-model.md` in the skill folder (`SKILL.md`).
+- Model, account and cost: Not stated. Tests used Sonnet 5.5, which `README.md` recommends.
+
+### What it is
+A skill that turns a sentence, draft or document into an `intent.md` (`SKILL.md`). It maps the input against an 11-area coverage model (`coverage-model.md`) and asks one open question at a time about the biggest gap, up to 10. It then writes the file.
+
+### Can / Cannot
+- Can: record "I don't know" as an open question with an owner (`SKILL.md`).
+- Can: add front matter and numbered item IDs (`SKILL.md`).
+- Cannot: suggest answers, judge the idea, give legal or financial advice, or design the solution (`SKILL.md`).
+- Cannot: check a finished intent. `README.md` points to `missing-info-detector` for that.
+
+### What to watch
+- It writes a file but does not say where (`SKILL.md`). It does not say whether an existing `intent.md` would be overwritten.
+- It can write an inference or an unclear draft line as a settled fact (`README.md`). Check the result before building from it.
+- Input documents are read as content. Nothing in the files tells the skill to run anything.
+- Removal: Not stated.
+
+### Where the docs fall short
+- `SKILL.md` says "Never invent", but `README.md` reports invented facts in 1 of 16 Sonnet runs, 2 of 16 Opus runs and the real run.
+- `coverage-model.md` asks whether 11 areas are too many for 10 questions. This is left open.
+- The README's claim that a second run on the produced file works is untested (`README.md`).
+- Tests used small fictional ideas and pasted the skill text into the prompt, so automatic triggering is untested (`README.md`).
+- Prep time saved is "Not measured" (`README.md`).
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+All were read in full. No unreferenced files were seen.
+
+## Not checked
+- Files named but not provided: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md`, `intent/03-interviewer/`, and the four logs under `evals/results/`.
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

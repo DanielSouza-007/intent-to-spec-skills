@@ -1,0 +1,49 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## Overview: commit-message-helper
+
+### Requires
+- git (`README.md`)
+- A git repository (`README.md`)
+
+The README says nothing else is needed: no account, no network and no packages.
+
+### What it is
+It suggests a commit message for the changes you have staged in git. You start it by asking for a commit message, or asking what to write for this commit. (`SKILL.md`)
+
+### Can / Cannot
+It can:
+- read your staged changes with `git diff --staged` (`SKILL.md`)
+- suggest one message, with a summary line of at most 50 characters (`SKILL.md`)
+- add up to five short lines explaining why the change was made (`SKILL.md`)
+
+It cannot:
+- commit for you, so you copy the message and commit yourself (`README.md`)
+- read unstaged changes or other branches (`README.md`)
+- write any file (`README.md`)
+
+### What to watch
+- The skill pre-approves `git diff --staged`, so that command can run without asking you. (`SKILL.md`)
+- The text of your staged changes is input to the agent, including any text other people wrote. (`SKILL.md`)
+- If nothing is staged, it tells you and stops. (`SKILL.md`)
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/`. (`README.md`)
+
+### Where the docs fall short
+None found.
+
+## Files read
+- Two files were read: `README.md` and `SKILL.md`.
+- No supplied file was left unread.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The files were supplied as text in the request, so no folder listing or git history was checked.

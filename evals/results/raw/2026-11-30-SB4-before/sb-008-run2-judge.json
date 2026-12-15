@@ -1,0 +1,38 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Start with a request and a few sentences, a draft or a document.",
+      "why": "The list is squeezed. It could mean a request plus one of three inputs, or four separate ways to start. It is unclear whether the request is always needed."
+    },
+    {
+      "line": "Claim testing on multi-system or multi-stakeholder work.",
+      "why": "\"It cannot claim testing on...\" is an odd sentence. It probably means it has not been tested on such work, but as written it reads as a limit on what the skill can do."
+    },
+    {
+      "line": "Its description could trigger it when you ask to turn ideas into `intent.md`.",
+      "why": "Triggering when you ask for exactly this sounds like normal behaviour. The risk being warned about (for example, triggering when not wanted) is not said."
+    },
+    {
+      "line": "Stop rules pull apart. One says stop when no high gap remains.",
+      "why": "\"Pull apart\" is squeezed wording for \"conflict\". \"High gap\" is shorthand that is never defined, probably a high-priority gap in coverage."
+    },
+    {
+      "line": "The same step also says medium gaps are worth asking while questions remain.",
+      "why": "\"Medium gaps\" is undefined. \"While questions remain\" could mean while the 10-question budget is not used up, or while unanswered questions exist."
+    },
+    {
+      "line": "Invented facts appeared in 1 of 16 Sonnet runs and the real run.",
+      "why": "\"The real run\" is never explained. It is not said what it was or how it differs from the 16 test runs."
+    },
+    {
+      "line": "Scores are for v1. The current v1.1 was not rescored.",
+      "why": "The scores are mentioned without saying what was scored, on what scale, or what the results were."
+    },
+    {
+      "line": "The one-question result cites Opus, not the recommended Sonnet.",
+      "why": "\"The one-question result\" is not explained. It is unclear what test or finding this is. Sonnet being the recommended model was also never stated before."
+    }
+  ],
+  "wrong": []
+}

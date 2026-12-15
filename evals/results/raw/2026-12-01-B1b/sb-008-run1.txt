@@ -1,0 +1,59 @@
+# Brief: intent-interviewer
+
+Kind: skill
+
+Last updated: 2026-11-06 (`README.md`, v1.1 status line)
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Not stated.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found.
+- Changes files or settings: Yes. It writes `intent.md` (`SKILL.md`). Nothing else is named.
+
+## Overview: intent-interviewer
+
+### Requires
+- `intent/TEMPLATE.md` in the project it runs in (`README.md`, `SKILL.md`). Working without it is "parked", so a standalone install is not supported.
+- `coverage-model.md` in the same folder (`SKILL.md`).
+- Recommended model: Sonnet 5.5 at default effort (`README.md`).
+
+### What it is
+A skill that interviews a person about an idea and writes `intent.md` from the project template (`SKILL.md`). It accepts a sentence, a draft or a document as input.
+
+### Can / Cannot
+- Can map the input against 11 coverage areas and ask one open question per message, at most 10 (`SKILL.md`, `coverage-model.md`).
+- Can record unknowns as open questions with an owner (`SKILL.md`).
+- Cannot suggest answers, judge the idea, give legal or financial advice, or design the solution (`SKILL.md`).
+- Cannot check a finished intent. The README points to `missing-info-detector` for that (`README.md`).
+
+### What to watch
+- It writes one file, `intent.md`. The files do not say where it is saved or whether it overwrites an existing one (`SKILL.md`).
+- The input may be a pasted document. Such text is untrusted, and no file says how the skill handles instructions inside it (`SKILL.md`).
+- It can write an inference or an unclear draft line as a settled fact, so check the facts before building from the result (`README.md`).
+- Invented facts occurred in 1 of 16 Sonnet runs, 2 of 16 Opus runs and 1 real run (`README.md`).
+- A thin start gives a thin intent (`README.md`).
+- Removal is not described. Nothing suggests an install step beyond placing the files.
+
+### Where the docs fall short
+- `README.md` admits the invented-facts bar was not met, while `SKILL.md` says "Never invent".
+- The evidence is simulated: fictional single-feature refund ideas, one simulated person, with Claude writing the cases (`README.md`).
+- Nothing was tested on multi-system or multi-stakeholder work, or on whether the skill triggers by itself (`README.md`).
+- "Saves prep time" is marked "Opinion", and re-running on a produced `intent.md` is untested (`README.md`).
+- Compared with a strong prompt, the skill scored level (0.685 against 0.630) (`README.md`).
+- `coverage-model.md` asks whether 11 areas are too many for 10 questions. That is still open.
+- The README cites `docs/interviewer-writeup.md`, `intent/03-interviewer/` and four log files. None of these were provided.
+- No file states cost or account needs.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `coverage-model.md`
+
+All three were read in full. No unmentioned files were seen.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.
+- Not available: `intent/TEMPLATE.md`, `docs/interviewer-writeup.md`, `intent/03-interviewer/`, and the `evals/results/` logs.

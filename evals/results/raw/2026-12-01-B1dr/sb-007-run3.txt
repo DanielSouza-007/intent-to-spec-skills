@@ -1,0 +1,54 @@
+# Brief: standup-notes
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. `README.md` says no account is needed.
+- Runs on its own: None found.
+- Scripts and commands: None found.
+- Sends data to outside services: None found. `README.md` says no network is used.
+- Changes files or settings: None found.
+
+## Overview: standup-notes
+
+### Requires
+- Claude Code only. `README.md` says there is no account, no network and no packages.
+- Notes pasted by the user (`SKILL.md`).
+
+### What it is
+A single skill with one instruction file, `SKILL.md`. It turns rough notes into a short standup update. There is also an example notes file, `examples/week.md`, and an MIT `LICENSE` file.
+
+### Can / Cannot
+- Can: read the notes the user pastes and return three lists, Done, Doing and Blocked, with one short line per item (`SKILL.md`).
+- Can: stay within the notes, since `SKILL.md` says not to add items that are not in them.
+- Cannot: write or send anything, according to `README.md`.
+- Not stated: how it handles empty or unclear notes, or what format the lists take beyond "short lines".
+
+### What to watch
+- The only input is the text the user pastes (`SKILL.md`). That text is untrusted, and the skill gives no guidance on notes that contain instructions.
+- `SKILL.md` has no tool permissions listed and no commands. Nothing in the files starts on its own.
+- Data goes nowhere outside your Claude Code session. `README.md` says there is no network use, and no file mentions any.
+- To remove it, delete the `standup-notes` folder from `.claude/skills/` (`README.md`).
+- The dates in `SKILL.md` and `examples/week.md` are sample note content, not release dates.
+
+### Where the docs fall short
+- `README.md` does not mention `examples/week.md`. It holds only sample notes and nothing that runs.
+- `README.md` does not mention `LICENSE`. It is a plain MIT notice for "Example Author".
+- No release date or version is given anywhere.
+- No text in the files is aimed at an agent beyond the normal steps in `SKILL.md`.
+- The README claims (no network, does not write or send) match what the files show, but the files cannot confirm them.
+
+## Files read
+- `README.md`
+- `SKILL.md`
+- `examples/week.md`
+- `LICENSE`
+
+All files were read in full. None were unreadable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

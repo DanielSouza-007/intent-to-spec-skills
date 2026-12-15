@@ -1,0 +1,53 @@
+# Brief: commit-message-helper
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: None. The README says no account is needed (`README.md`).
+- Runs on its own: None found.
+- Scripts and commands: Runs `git diff --staged` (`SKILL.md`). No script files.
+- Sends data to outside services: None found. The README says no network is used (`README.md`).
+- Changes files or settings: None found. The README says it writes no file (`README.md`).
+
+## Overview: commit-message-helper
+### Requires
+- git, inside a git repository (`README.md`).
+- No account, network access or packages (`README.md`).
+
+### What it is
+It suggests a commit message for the changes you have staged. It is for anyone who wants a draft message. It starts when you ask for a commit message or ask what to write for a commit (`SKILL.md`).
+
+### Can / Cannot
+**It can:**
+- Read the staged changes with `git diff --staged` (`SKILL.md`).
+- Write one message: a summary line of at most 50 characters, a blank line, then up to five lines on why (`SKILL.md`).
+- Tell you nothing is staged and stop, when the diff is empty (`SKILL.md`).
+
+**It cannot:**
+- Make the commit. You copy the message and commit yourself (`README.md`).
+- Read unstaged changes or other branches (`README.md`).
+- Write any file (`README.md`).
+
+### What to watch
+- The `allowed-tools` setting permits only `git diff --staged` (`SKILL.md`).
+- The staged diff is text from your repository, which may include text written by others. The skill reads it to write the message.
+- The description is narrow, so it should start only when you ask for a commit message (`SKILL.md`).
+- To remove it, delete the `commit-message-helper` folder from `.claude/skills/` (`README.md`).
+
+### Where the docs fall short
+None found. The README and `SKILL.md` describe the same behavior.
+
+## Files read
+- 2 files read.
+- No files were skipped.
+- Every file is mentioned by another one.
+
+## Not checked
+- This is not a security scan.
+- Nothing from these files was run or installed.
+- Claims in the files were not verified.
+- The update date could not be taken from git history, because the folder is not a git repository, and the files state no date.

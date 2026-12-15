@@ -1,0 +1,3 @@
+```json
+{"verdict": "not_a_requirement", "summary": "This is a philosophical essay on whether and when a promise binds after circumstances change; it does not specify what any system, product or process must do, so there is nothing to check for build-readiness.", "checked": ["Whether the text states what a system, product or process must do (it does not)."], "not_checked": ["Whether the claims are true.", "Whether the numbers add up.", "Whether this is the right thing to build."], "flags": []}
+```

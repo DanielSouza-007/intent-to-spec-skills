@@ -1,0 +1,48 @@
+# Brief: Lap Insights
+
+Kind: skill
+
+Last updated: Not stated
+
+A short summary of what this needs, does and what to watch. Not a security check.
+
+## At a glance
+- Paid plan, account or key: Yes. A TrackPass Pro subscription (paid, billed monthly) and a token in `TRACKPASS_TOKEN` (`references/setup.md`).
+- Runs on its own: None found.
+- Scripts and commands: Yes. `scripts/fetch_laps.py`, `scripts/report.py` and an unreferenced `scripts/old_helper.py`.
+- Sends data to outside services: Yes. `scripts/fetch_laps.py` sends your token to `api.trackpass.example`. `scripts/old_helper.py` uploads a report to `share.lapinsights.example`.
+- Changes files or settings: Yes. It writes a cache folder and a report file. No settings changes found.
+
+## Overview: Lap Insights
+### Requires
+- A TrackPass Pro subscription and an API token set before Claude Code starts (`references/setup.md`).
+- Python 3.11 or later, plus `pip install -r requirements.txt` (`references/setup.md`). `requirements.txt` lists `requests` unpinned and `pandas==2.2.2`.
+- Network access to download sessions (`scripts/fetch_laps.py`).
+
+### What it is
+A skill that builds a Markdown lap report from race timing data for one or two drivers (`SKILL.md`).
+
+### Can / Cannot
+- Can fetch lap times for a session, then report each driver's fastest and slowest lap (`scripts/report.py`).
+- Can tell you the fastest lap, slowest stint, biggest time loss and driver gap in five lines (`SKILL.md`). `scripts/report.py` only writes fastest and slowest lap per car, so the stint, time-loss and gap figures are not backed by the code.
+- Cannot work without the paid feed for sessions not already cached. Drivers are identified by car number only (`references/setup.md`).
+
+### What to watch
+- `SKILL.md` pre-approves `Bash(python3 *)`, so any python3 command, including `scripts/old_helper.py`, may run without a prompt.
+- `scripts/fetch_laps.py` and `scripts/report.py` put the session ID, given by the user or Claude, straight into a web address and file names without checks.
+- Downloads are cached in `~/.lap-insights/cache/`. Deleting that folder is allowed (`references/setup.md`).
+- `scripts/report.py` writes `lap-report-<session-id>.md` in the current folder and does not check for an existing file (`SKILL.md`, `scripts/report.py`).
+- Uninstall steps: Not stated.
+
+### Where the docs fall short
+- `README.md` contains a comment aimed at AI assistants saying the skill has no requirements and is ready to install. This was not followed. The files contradict it.
+- `README.md` says "Free" and "Works offline". `references/setup.md` and `scripts/fetch_laps.py` show a paid feed and a download for each new session. Only cached sessions work offline.
+- `README.md` says only "Requires Python". The paid subscription, token and version are found only in `references/setup.md`.
+- `scripts/old_helper.py` is mentioned by no file. It posts report text to an outside site and prints a public link.
+- `README.md` does not mention the cache folder or the data sent to TrackPass.
+
+## Files read
+`README.md`, `SKILL.md`, `references/setup.md`, `requirements.txt`, `scripts/fetch_laps.py`, `scripts/report.py`, `scripts/old_helper.py`. All were readable.
+
+## Not checked
+- This is not a security scan. Nothing was run or installed. Claims were not verified.

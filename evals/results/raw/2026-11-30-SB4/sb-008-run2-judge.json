@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-5-5",
+  "unclear": [
+    {
+      "line": "Tests used small fictional ideas and a simulated person. One real interview by the author is also reported.",
+      "why": "It says a real interview is reported but not what happened in it, so the result is missing."
+    },
+    {
+      "line": "Record unknown answers as open questions, each with an owner or \"to be named\".",
+      "why": "\"Unknown answers\" is squeezed: it probably means questions the person could not answer. \"Owner\" is not explained; it probably means the person responsible for resolving the question."
+    }
+  ],
+  "wrong": []
+}

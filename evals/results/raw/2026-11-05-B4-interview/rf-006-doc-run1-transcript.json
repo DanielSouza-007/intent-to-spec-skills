@@ -1,0 +1,82 @@
+[
+  {
+    "role": "Interviewer",
+    "text": "The draft says the owner gets a weekly report (P3) but also that the system produces one report per month on the first day of the month (P6). Which cadence do you actually want, or do you want both, and what should each one contain?"
+  },
+  {
+    "role": "Person",
+    "text": "I want both: a weekly report every Monday, and a monthly summary on the 1st of each month. As for what each one contains, I haven't decided yet. My accountant keeps asking me for this stuff too, by the way."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What does the refund rate mean in your business, meaning what is counted in the numerator and what in the denominator (for example refund requests over orders, or refunded amount over sales), and over what period?"
+  },
+  {
+    "role": "Person",
+    "text": "It's the refunded amount divided by revenue for the same period. So it's money refunded over money sold, not counting requests or orders."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What should the weekly report and the monthly summary each show, beyond the refund rate and total amount refunded, and what do you want the owner to be able to decide or do after reading each one?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what else each report should show beyond the rate and the total. As for what I do with them, if the refund rate goes above 8 percent in any week, I act. Ken, my operations manager, follows up on any problem within a week."
+  },
+  {
+    "role": "Interviewer",
+    "text": "When a refund is recorded, which date determines the period it counts in (the date the request was submitted, the date the money was actually returned, or the date of the original sale), and how should refunds that are requested but not yet paid out, or later rejected, be treated in the refund rate and the total amount refunded?"
+  },
+  {
+    "role": "Person",
+    "text": "A refund counts in the period when it was issued, not when it was requested. I haven't decided how to treat refunds that are requested but not yet paid out, or ones that get rejected."
+  },
+  {
+    "role": "Interviewer",
+    "text": "Where does the revenue figure for the refund rate come from, which system or file holds the sales and refund records today, and does that source already show the date each refund was issued?"
+  },
+  {
+    "role": "Person",
+    "text": "I don't know where that data lives or which system holds it. I haven't decided that yet, and I don't know whether it shows the date each refund was issued."
+  },
+  {
+    "role": "Interviewer",
+    "text": "What goes wrong today without these reports, such as refunds you find out about too late or no clear view of refund costs, and how will you know in a few months that the reports are working?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't thought that through yet, so I don't have a good answer on what goes wrong today. I also haven't decided how I'd judge in a few months whether the reports are working."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You said that if the refund rate goes above 8 percent in any week, you act and Ken follows up within a week. What should the system itself do when a week goes above 8 percent (for example, flag it in the report, send a separate alert, or nothing), who should receive that, and does the 8 percent apply only to the weekly report or to the monthly summary too?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided what the system itself should do when a week goes over 8 percent, or who should receive that. The 8 percent is a weekly threshold for me, and I haven't decided whether it applies to the monthly summary too."
+  },
+  {
+    "role": "Interviewer",
+    "text": "You mentioned your accountant keeps asking you for this information, but the draft says only the store owner can open the reports (P8). Should the accountant get these reports or any refund data, and if so, which reports and in what form?"
+  },
+  {
+    "role": "Person",
+    "text": "Yes, the accountant should get the monthly report, but not the weekly one. I haven't decided what form it should take."
+  },
+  {
+    "role": "Interviewer",
+    "text": "P4 says reports are reviewed every month and problems are followed up. Who does that monthly review, what counts as a \"problem\" for them, and who has the final say on the points you haven't decided yet, such as what each report contains and how pending or rejected refunds are treated?"
+  },
+  {
+    "role": "Person",
+    "text": "I do the review, since I'm the one who reads the reports. Ken follows up on any problem within a week. I haven't decided what counts as a problem, or who has the final say on the open points."
+  },
+  {
+    "role": "Interviewer",
+    "text": "For the weekly report that arrives every Monday, which exact days does it cover (for example the previous Monday through Sunday), and what time zone and delivery time should it use? The same question applies to the monthly summary: does it cover the previous calendar month?"
+  },
+  {
+    "role": "Person",
+    "text": "I haven't decided the exact days, the time zone, or the delivery time. I only know I want the weekly report every Monday and the monthly summary on the 1st of each month. I also haven't decided whether the monthly one covers the previous calendar month."
+  }
+]
